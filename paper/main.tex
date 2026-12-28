@@ -1,0 +1,144 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage{float,microtype,booktabs,graphicx,caption,enumitem,titlesec,xcolor,tikz}
+\usepackage[numbers,sort&compress]{natbib}\usepackage[colorlinks,allcolors=black,urlcolor=blue!50!black,citecolor=blue!50!black]{hyperref}
+\usetikzlibrary{positioning,arrows.meta}
+\captionsetup{font=small,labelfont=bf,skip=5pt}\setlist{nosep,leftmargin=1.4em}\setlength{\parskip}{2pt}\titlespacing*{\section}{0pt}{12pt plus 2pt}{4pt}\titlespacing*{\subsection}{0pt}{8pt plus 2pt}{2pt}\titlespacing*{\paragraph}{0pt}{5pt plus 1pt}{.6em}
+\input{numbers}
+\title{\vspace{-1.2cm}\bfseries The Voice or the Recording Chain?\\ A Paired Test of Speech-Clone Detectors}
+\author{Carlos Ramos\\[1pt]\small Independent Researcher}
+\date{\small Preprint, December 2026}
+\begin{document}\maketitle
+\input{abstract}
+
+\section{Introduction}
+A detector of cloned speech is trained on two piles of audio: recordings of people, and the output of synthesis systems. The piles
+rarely differ only in who, or what, is speaking. People are recorded on phones, compressed by platforms and re-encoded by editors.
+Synthetic clips come straight from a model, at the model's sample rate and loudness. A classifier can separate the piles by
+learning the second difference and never learn the first. This is shortcut learning \citep{geirhos2020}, and spoofing research has
+documented it repeatedly: leading silence \citep{muller2021}, clip length, loudness and content \citep{muller2026}, and
+non-speech intervals \citep{rubio2026}.
+
+Two kinds of evidence are usually offered about this problem. Robustness studies corrupt the test audio and report how much the
+error rate grows \citep{li2025robust,ali2024,proteus2026}. Shortcut studies plant or remove a cue and report whether the model
+follows it \citep{shim2023,rubio2026,muller2026}. Neither says how large the influence of the recording chain is \emph{relative to the thing
+the detector is supposed to detect}, because the genuine and synthetic clips are different speakers saying different sentences,
+and because an error rate mixes two failures: scores that move, and classes that overlap.
+
+We measure both influences on one scale. Every genuine sentence is cloned by three current zero-shot systems, in the same voice
+and with the same words. All four versions then go through the same recording chains: an editing pipeline, MP3, Opus, a telephone
+line and a room. In this grid, moving along one axis changes the voice and nothing else, and moving along the other changes the
+chain and nothing else (Figure~\ref{fig:design}). We ask three questions:
+\begin{enumerate}
+\item How far does a change of chain move a detector's score, compared with replacing the person by a clone?
+\item What does that do to a detector whose threshold was set on clean audio, as deployed detectors' thresholds are?
+\item If training data link chain and label, how many counter-examples are needed before the detector listens to the voice?
+\end{enumerate}
+\input{contributions}
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[x=1.52cm,y=.62cm,font=\small,>={Stealth[length=4pt]}]
+\definecolor{gb}{HTML}{257de0}\definecolor{co}{HTML}{f47230}
+\foreach \c [count=\i] in {clean,pipeline,mp3,opus,phone,room} \node[font=\small] at (\i,0.1) {\c};
+\foreach \r/\n/\k in {1/genuine recording/gb,2/Chatterbox clone/co,3/F5-TTS clone/co,4/Qwen3-TTS clone/co}{
+ \node[anchor=east] at (.45,-\r) {\n};
+ \foreach \i in {1,...,6} \fill[\k!28,rounded corners=1.5pt] (\i-.44,-\r-.38) rectangle (\i+.44,-\r+.38);}
+\draw[->,gb,line width=1pt] (1,-1)--(6,-1) node[midway,fill=gb!28,inner sep=1.5pt,text=black,font=\footnotesize]{chain effect $C$: same voice, same words, other chain};
+\draw[<->,co,line width=1pt] (6.75,-1)--(6.75,-3.9);\node[anchor=west,align=left,font=\footnotesize] at (6.85,-2.45) {voice effect $V$:\\same chain, same\\words, cloned voice};
+\end{tikzpicture}
+\caption{The design for one sentence. Each row is the same speaker reading the same text. Each column is the same processing, with
+the same random settings. The grid is repeated for \nTest{} test sentences by \N{spk.test} speakers who appear in no training or tuning step of this
+study, and scored by \nDet{} detectors.}\label{fig:design}\end{figure}
+
+\section{Related work}
+\paragraph{Shortcuts in spoofing data.} \citet{muller2021} showed that the length of leading silence alone predicts the label in
+ASVspoof data. \citet{muller2026} audited 20 corpora and found that duration, silence, loudness or content separate the classes far
+better than chance in many of them; a commercial detector's false alarms on real speech rose from 2.1\% to 20.1\% when clips
+were cut from four seconds to one. \citet{rubio2026} perturb test audio to find which property a model relies on. Closest to
+our third question, \citet{shim2023} planted cues such as MP3 or noise in one class, swapped them at test time and
+modelled the resulting scores; some detectors fell below chance. \citet{watermark2026} did the same with watermarks, and showed that marking both
+classes removes the cue. Both studied the extremes, a cue on every clip of a class or on none. Real collections sit in between, and we found
+no study of spoofing detectors that varies the share, so we do.
+
+\paragraph{Robustness.} ASVspoof 2021 \citep{asvspoof2021} brought telephone and media codecs into the standard benchmark. \citet{ali2024} re-processed ASVspoof 2019 with noise, reverberation and codecs.
+\citet{li2025robust} tested ten detectors under 18 corruptions and found neural codecs especially harmful. \citet{proteus2026}
+search for sequences of ordinary transformations that flip a production detector. Two studies concern rooms directly. \citet{luong2024} added reverberation to synthetic clips only and doubled the error rate of a leading system; training with simulated rooms improved results on both reverberant and original clips. \citet{replay2025} played and re-recorded clips over 109 pairs of loudspeaker and microphone. The best of six detectors went from 4.7\% to 18.2\% EER, and to 11.1\% after training with room responses. For the detector they analysed, only the synthetic clips suffered.
+These studies establish that error rates grow and, for replay, on which side. We
+add the scale: the same sentences, the same speakers, and the effect of the voice itself as the unit.
+
+\paragraph{Generalisation and augmentation.} Detectors that do well on ASVspoof 2019 \citep{asvspoof2019} often fail on audio from
+elsewhere \citep{muller2022,li2024survey}. Large self-supervised encoders \citep{wav2vec2,xlsr,mms} and waveform augmentation such as
+RawBoost \citep{rawboost,tak2022} are the usual remedies. The AntiDeepfake release \citep{antideepfake} trains six such encoders
+on about 74{,}000 hours of speech, each with and without augmentation. That gives us six matched pairs for testing what augmentation
+buys.
+
+\section{Method}
+\subsection{Speech and clones}
+Genuine speech comes from LibriSpeech \citep{librispeech}: \texttt{dev-clean} and \texttt{dev-other} for development (73 speakers), and
+\texttt{test-clean} and \texttt{test-other} for testing (73 other speakers). For each speaker we drew one reference of 8 to 15 seconds and six
+other sentences of 5 to 11 seconds, 438 sentences per split. The reference comes from the same chapter as the sentences for all
+development speakers and for 436 of 438 test sentences, so a clone inherits the microphone and room of the recording it is compared with.
+LibriSpeech was distributed as MP3 before it was a corpus. As a control we added 160 sentences by 40 VCTK speakers
+\citep{vctk}, recorded in a studio and never coded with MP3.
+
+Three systems read every sentence in the speaker's voice from that reference: Chatterbox \citep{chatterbox}, F5-TTS v1
+\citep{f5} and Qwen3-TTS 1.7B Base \citep{qwen3tts}, with their published default settings. Chatterbox normally adds an inaudible watermark. We
+disabled it and studied it as a separate chain. A sentence was dropped, in all four versions, if any clone was misread
+(Whisper medium.en \citep{whisper} word error rate more than 0.30 above that of the genuine recording) or had an implausible length (below half or above twice the original).
+\keptText{} Most exclusions are due to F5-TTS (\N{drop.f5} of \N{drop.test} on the test split). The kept test sentences come from \N{spk.test} speakers.
+
+\subsection{Recording chains}
+Every version is first levelled: 16~kHz mono, silence at the edges trimmed, and the same average level ($-23$~dBFS). It then passes one chain, and is levelled again. This
+removes the crude cues (rate, padding, loudness), so what remains of a chain is what it does to the signal. The six everyday chains are:
+\begin{itemize}
+\item \textbf{clean}: levelling only.
+\item \textbf{pipeline}: a content-editing pass with a tempo change of 0.92 to 1.07, loudness normalisation and a trip through 44.1~kHz. Its padding is removed again by the second levelling.
+\item \textbf{mp3} at 32~kbps and \textbf{opus} at 16~kbps in voice mode.
+\item \textbf{phone}: 300 to 3400~Hz, 8~kHz sampling, $\mu$-law coding, as on a landline.
+\item \textbf{room}: synthetic reverberation (0.25 to 0.6~s) and pink noise at 15 to 25~dB.
+\end{itemize}
+Random settings are drawn per sentence and shared by its four versions. Six further chains are exploratory. Three are neural: EnCodec at
+6~kbps \citep{encodec}, a round trip through the Vocos vocoder \citep{vocos}, and Chatterbox's Perth watermark. Three take the room apart, and were added after
+the development scores showed how much the room chain mattered: its reverberation without the noise, its noise without the reverberation, and reverberation drawn from a survey of 270 real places \citep{traer2016}, without noise.
+Detectors receive the same central 4.04 seconds.
+
+\subsection{Detectors}
+A score is the model's log-odds that a clip is synthetic. Positive scores lean synthetic, negative ones genuine, and zero is the model's own even point, which we call its zero threshold. We test 13 public models: AASIST trained on ASVspoof 2019 \citep{aasist}, and the six AntiDeepfake
+encoders with and without RawBoost augmentation, from 95 million to 2.2 billion parameters. We re-implemented the inference code and
+checked it on 1{,}000 random clips of In-the-Wild \citep{muller2022}, for which error rates are published (Appendix~\ref{app:check}). We also train four detectors on
+the development speakers: logistic regression on 50 signal features (cepstral statistics, bandwidth, spectral tilt,
+modulation); logistic regression on mean-pooled features from three layers of a frozen XLS-R-300M; AASIST, fine-tuned; and XLS-R-300M, fine-tuned.
+
+\subsection{Quantities}
+\paragraph{Voice effect $V$.} The mean score of the clones minus the mean score of the genuine versions of the same sentences,
+averaged over chains and systems.
+\paragraph{Chain effect $C$.} The standard deviation, across the six everyday chains, of the mean score of the same genuine sentences. We subtract the
+spread that sampling noise alone would produce (the usual variance-component estimate: chain mean square minus residual mean square, over the number of sentences), so that noise is not counted as an effect.
+\paragraph{Chain-to-voice ratio $C/V$.} At 0 the detector ignores the chain. At 1 a typical change of chain moves the score as far as cloning
+the voice does. The ratio has no unit, so detectors with different logit scales can be compared.
+\paragraph{Errors at a fixed threshold.} The threshold gives 5\% false alarms on clean genuine \emph{development} speech and is then
+left alone. We count false alarms and missed clones on every chain, beside the equal error rate (EER) that would result from re-tuning the threshold on each chain. The gap
+separates scores that moved from classes that overlap. We also report both errors at each model's own zero threshold.
+\paragraph{Worst mix.} The lowest AUC over the 36 combinations of a chain for genuine clips and a chain for clones. It is what a detector meets when
+people and clones arrive by different routes.
+\paragraph{Confounded training.} For a pair of chains $A$ and $B$, a share $\rho$ of training clips follows the rule ``genuine through $A$,
+clones through $B$'', and the rest follow the reverse. We test with the rule kept, with both classes on one chain, and with the rule reversed. The
+two linear detectors use all 30 ordered pairs of everyday chains; the two fine-tuned networks use three pairs (mp3/opus, clean/room, clean/phone) and three seeds.
+
+\subsection{Protocol and inference}\label{sec:protocol}
+The first protocol was written before any clone of this study was scored, and revised after an adversarial review.
+All analysis code was developed on the development split. Development scores also led to one more hypothesis, H4, which we mark as such. We then recorded SHA-256 hashes
+of the protocol and code, and only after that opened the test scores. The same batch job had already written those scores on the GPU machine, and no outside party time-stamped the hashes, so the order rests on our own record. Intervals come from 10{,}000 bootstrap draws over speakers. For fixed-threshold results the development speakers that set the
+threshold are resampled too. Results on VCTK, on the six exploratory chains and at the models' own zero threshold are exploratory and carry no tests. The analysis by room strength, the linear probe of Section~\ref{sec:probe}, the comparison at equal false alarms, the check on whole clips (Appendix~\ref{app:full}), the score shifts and the exploratory chains on VCTK were added after the test scores were opened. $p$-values are two-sided and Holm-corrected \citep{holm1979} over the seven hypotheses:
+\begin{itemize}
+\item \textbf{H1a--d}: for each trained detector, AUC under the reversed rule is lower after training with $\rho=0.95$ than with $\rho=0.5$. In words, 5\% counter-examples do not remove the shortcut.
+\item \textbf{H2}: with the threshold fixed on clean audio, the six augmented AntiDeepfake models raise more false alarms on the other five chains than on clean audio.
+\item \textbf{H3}: augmentation lowers $C/V$, averaged over the six matched pairs.
+\item \textbf{H4} (added from development data): with the same threshold, the six augmented models miss more clones on mp3, phone and room than on clean audio.
+\end{itemize}
+\input{results}
+\input{discussion}
+
+\bibliographystyle{unsrtnat}\bibliography{refs}
+\appendix\input{appendix}
+\end{document}

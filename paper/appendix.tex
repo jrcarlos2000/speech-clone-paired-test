@@ -1,0 +1,44 @@
+\section{Check of the re-implemented detectors}\label{app:check}
+We drew 500 genuine and 500 fake clips of In-the-Wild at random. Scored at full length, as in the original evaluation \citep{antideepfake}, the six augmented models reach \N{itwfull.min} to \N{itwfull.max}\% EER (Table~\ref{tab:itw}; we ran the other models with the window only). Each value is \N{itwgap.min} to \N{itwgap.max} points below the published one. That is within the sampling error of 1{,}000 clips, and since all six models heard the same clips, one easy draw lowers them together. The order of the models is the published one. We take the re-implementation to be sound.
+Our 4.04-second window costs accuracy on this corpus, because \N{itwlen.short}\% of its clips are shorter than that and are repeated to fill it. This is rare in our test set (Appendix~\ref{app:impl}), and the main result also holds on whole clips (Appendix~\ref{app:full}).
+\begin{table}[H]\centering\small\input{tab_itw}\caption{EER (\%) on In-the-Wild: published for the whole corpus, and ours on 1{,}000 clips at full length, with the 4.04-second window, and with the window after levelling.}\label{tab:itw}\end{table}
+
+\section{Whole clips instead of a window (exploratory)}\label{app:full}
+We scored every second test sentence again with nothing cut and nothing repeated (\N{full.n} sentences after exclusions), on clean audio and in the room. The threshold again gives 5\% false alarms, now on whole clean development clips.
+Averaged over the six augmented models, hearing the whole clip lowers the misses on clean audio from \N{full.window.clean.miss}\% to \N{full.whole.clean.miss}\% and in the room from \N{full.window.room.miss}\% to \N{full.whole.room.miss}\% (Table~\ref{tab:full}). Longer clips help, but the room still hides most clones. The models miss \N{full.whole.clean.miss_chatterbox}\% of whole Chatterbox clips on clean audio and \N{full.whole.room.miss_chatterbox}\% in the room.
+\begin{table}[H]\centering\small\input{tab_full}\caption{False alarms and missed clones (\%) at a fixed threshold with the 4.04-second window and with whole clips, on the same sentences.}\label{tab:full}\end{table}
+
+\section{Clone quality}\label{app:quality}
+Table~\ref{tab:quality} describes the test clones after levelling. Speaker similarity is the cosine between WavLM speaker embeddings \citep{wavlm} of a clip
+and of the speaker's reference; the next column compares the clip with a fixed sample of other speakers' references.
+\begin{table}[H]\centering\small\input{tab_quality}\caption{Quality of the test material (sentences kept in the analysis).}\label{tab:quality}\end{table}
+
+\section{Discrimination by chain and by synthesis system}\label{app:auc}
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4.5pt}\input{tab_auc}\caption{Test AUC when genuine and cloned clips share a chain.}\label{tab:auc}\end{table}
+
+\section{Exploratory chains}\label{app:neural}
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4.5pt}\input{tab_neural}\caption{False alarms and misses at the fixed threshold when both classes pass a neural codec, a vocoder round trip, a watermark, or one part of the room chain. ``Measured'' is reverberation recorded in real places.}\label{tab:neural}\end{table}
+
+\section{The probe, system by system (exploratory)}\label{app:probe}
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}\input{tab_probe}\caption{False alarms\,/\,missed clones (\%) for each cloning system. Each probe was trained on the other two systems. ``Vocos'' is genuine or cloned speech after the vocoder round trip.}\label{tab:probe}\end{table}
+
+\section{Confounded training, all values}\label{app:train}
+\begin{table}[H]\centering\small\input{tab_train}\caption{Test AUC [95\% CI] behind Figure~\ref{fig:confounded}.}\label{tab:train}\end{table}
+
+\section{Do the findings depend on MP3-born speech or on the exclusions?}\label{app:repl}
+\begin{table}[H]\centering\small\input{tab_repl}\caption{The seven primary contrasts on the test split, on the test split with every sentence kept, and on VCTK (\N{kept.vctk} sentences kept,
+\N{spk.vctk} speakers, exploratory). For H1 the entry is the AUC under the reversed rule after 50\% training minus the same after 95\% training.}\label{tab:repl}\end{table}
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4.5pt}\input{tab_vctk}\caption{Public detectors on VCTK. Same columns as Table~\ref{tab:detectors}. The threshold still comes from LibriSpeech development speech.}\label{tab:vctk}\end{table}
+
+\section{Implementation notes}\label{app:impl}
+\begin{itemize}
+\item All chains were rendered on one machine with one build of ffmpeg (4.4.2), because encoder versions differ and a version difference between classes would be a new shortcut.
+\item Chatterbox was decoded in batches for speed. Against the original one-sentence decoder, over 120 steps, the largest difference in a logit was $3\times10^{-5}$ and every greedy choice agreed.
+The first \cbxOrig{} clips were made with the original decoder.
+\item The AntiDeepfake checkpoints were run through a re-implementation of the wav2vec~2.0 inference graph, with strict one-to-one loading of every weight.
+\item Detectors take 4.04 seconds. A shorter clip is repeated to fill the window, which happens for 4 to 18\% of the test clones and no genuine test clip, but for most VCTK sentences (only \N{win.vctk.full} of \N{win.vctk.kept} fill the window in all four versions). On the \N{win.test.full} test sentences in which all four versions fill the window, the augmented models miss \N{win.test.full.clean.miss}\% of clones on clean audio and \N{win.test.full.room.miss}\% in the room,
+against \N{win.test.kept.clean.miss}\% and \N{win.test.kept.room.miss}\% on all kept sentences.
+\item AASIST was fine-tuned for 6 epochs at $10^{-4}$ and XLS-R-300M for 3 epochs at $3\times10^{-5}$ for the encoder and $10^{-3}$ for the output layer (feature extractor frozen, mean pooling, one linear layer), with AdamW, batches of 32 and class weights 3:1. There was no early stopping. AASIST learned slowly when the chains were balanced: its final training loss was \N{loss.aasist.50.min} to \N{loss.aasist.50.max}, against \N{loss.aasist.95.min} to \N{loss.aasist.95.max} on linked data, so its AUC there (\N{aasist-ft.50.same} with both classes on one chain, \N{aasist-ft.50.swapped} with the pairing reversed) is not its ceiling. Both schedules were settled from training loss alone, after one trial run each, before any test score existed for a trained model that we had looked at.
+\item Generation, scoring and training took one NVIDIA L40S for \gpuHours{} hours, about \gpuCost{} US dollars.
+\end{itemize}
+

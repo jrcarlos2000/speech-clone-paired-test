@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+ & \multicolumn{6}{c}{everyday chain (three systems pooled)} & \multicolumn{3}{c}{system (six chains)} \\ \cmidrule(lr){2-7}\cmidrule(l){8-10}
+Detector & clean & pipeline & mp3 & opus & phone & room & Chatterbox & F5 & Qwen3 \\ \midrule
+AASIST & 0.554 & 0.563 & 0.552 & 0.555 & 0.569 & 0.560 & 0.520 & 0.672 & 0.484 \\
+\addlinespace[2pt]\multicolumn{10}{@{}l}{\emph{AntiDeepfake, with augmentation}}\\
+wav2vec2-small & 0.914 & 0.906 & 0.880 & 0.880 & 0.865 & 0.559 & 0.873 & 0.914 & 0.715 \\
+wav2vec2-large & 0.905 & 0.914 & 0.885 & 0.893 & 0.901 & 0.628 & 0.923 & 0.982 & 0.658 \\
+MMS-300M & 0.869 & 0.886 & 0.871 & 0.898 & 0.846 & 0.609 & 0.930 & 0.969 & 0.590 \\
+MMS-1B & 0.910 & 0.911 & 0.900 & 0.912 & 0.888 & 0.771 & 0.963 & 0.990 & 0.692 \\
+XLS-R-1B & 0.918 & 0.930 & 0.926 & 0.941 & 0.921 & 0.765 & 0.963 & 0.994 & 0.744 \\
+XLS-R-2B & 0.927 & 0.939 & 0.927 & 0.965 & 0.925 & 0.773 & 0.963 & 0.993 & 0.772 \\
+\addlinespace[2pt]\multicolumn{10}{@{}l}{\emph{AntiDeepfake, without augmentation}}\\
+wav2vec2-small & 0.906 & 0.904 & 0.882 & 0.871 & 0.860 & 0.560 & 0.869 & 0.918 & 0.704 \\
+wav2vec2-large & 0.890 & 0.898 & 0.867 & 0.874 & 0.857 & 0.604 & 0.906 & 0.969 & 0.620 \\
+MMS-300M & 0.899 & 0.889 & 0.885 & 0.902 & 0.841 & 0.576 & 0.933 & 0.961 & 0.602 \\
+MMS-1B & 0.868 & 0.874 & 0.861 & 0.881 & 0.848 & 0.705 & 0.947 & 0.979 & 0.593 \\
+XLS-R-1B & 0.905 & 0.917 & 0.919 & 0.927 & 0.898 & 0.780 & 0.965 & 0.994 & 0.714 \\
+XLS-R-2B & 0.937 & 0.939 & 0.943 & 0.954 & 0.941 & 0.786 & 0.972 & 0.995 & 0.782 \\
+\bottomrule\end{tabular}

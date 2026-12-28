@@ -1,0 +1,11 @@
+\subsection{Limitations}
+\begin{itemize}
+\item \textbf{The public detectors have probably heard these people.} The AntiDeepfake training list includes 586 hours of LibriTTS \citep{libritts}, which is derived
+from LibriSpeech, and corpora built on VCTK. Our test sentences may be among its genuine examples. That would raise $V$ and lower $C/V$, so
+for these models our estimates of chain influence are more likely too low than too high. The detectors we trained saw labels from other speakers only, though XLS-R itself was pre-trained, without labels, on speech that includes audiobooks.
+\item \textbf{Read English only,} from audiobooks and a studio, mostly in 4-second windows (whole clips gave the same picture for the room, Appendix~\ref{app:full}). Conversational speech and other languages may differ.
+\item \textbf{Three synthesis systems, all zero-shot and all from 2024 to 2026.} $V$ is defined relative to them. A system that is easier to spot has a larger $V$ and a smaller $C/V$.
+\item \textbf{Simulated chains.} The phone line has no packet loss. The rooms, including the measured ones, are applied by convolution, without a loudspeaker or a second microphone, unlike the recordings of \citet{replay2025}. $C$ also depends on which chains are in the set.
+\item \textbf{A ratio of means.} $C/V$ describes how far scores move. It does not describe how classes overlap, which is why we report AUC, EER and fixed-threshold errors beside it.
+\item \textbf{One augmentation recipe.} H3 concerns the AntiDeepfake pairs, not augmentation in general.
+\end{itemize}

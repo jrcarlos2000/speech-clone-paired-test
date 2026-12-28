@@ -1,0 +1,13 @@
+{
+ "utc": "2026-12-27T19:56:03+00:00",
+ "sha256": {
+  "PROTOCOL.md": "90cefd5827feb29dc67d721d0576459b6e639474056ca5d8fef9fa06daf43e5c",
+  "src/analysis.py": "957fa91cafefd07fe758e6b46d4ba4d5f0c3b3e190b4b6f3fdc77a042f0883a7",
+  "src/stats.py": "d95405c1c475b7fb672003405201ed0fa181c7242f93b2df020a7d1cf7fb1659",
+  "box/train.py": "ee92b96156f9e2225c89b5f3cdb70ae28e03f7b1c9c55e8c3d01c754d939848e",
+  "box/render.py": "88daa17f11544025344cf840e3779d1aca7cf7d4971a90cdcc76b852924a237a",
+  "box/chains.py": "0df6bd4b9c140223fb399049dfd6508f462d83a815058159a69162dd16cd1277",
+  "box/score.py": "98448ee41dfdf01a39b291f49eed950ad75c9a0e4531283f1f0f3711f791d7ae",
+  "box/detectors.py": "4dc368565d0289823b8862f05b3c3c7293a09e6d85ea218baf6e9adc1fa1042f"
+ }
+}

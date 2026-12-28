@@ -1,0 +1,25 @@
+\section{Discussion}
+\paragraph{What the scores mean.} The four versions of a sentence allow a simple reading. The detectors respond to the trace that a neural generator leaves in the waveform, in the form in which training showed it to them. When the trace is there, the clip is called synthetic even if a person spoke it (genuine speech after Vocos). When a room has changed its form,
+the clip is often called genuine even if nobody spoke it. ``Was this waveform generated?'' and ``Did this person say this?'' are different questions, and these models answer the first, under good acoustic conditions. The probe experiment suggests that their training data explain part of the loss in a room, and leaves open whether more or better training would recover the rest. We cannot tell from scores alone why a room lowers them and Opus raises
+them. One plausible reason is that a room spreads each instant over hundreds of milliseconds, while MP3 and Opus work on short frames and leave the local structure of the waveform in place.
+
+\paragraph{How this relates to earlier findings.} Robustness studies have reported that reverberation and codecs raise error rates \citep{ali2024,li2025robust}. For replay, \citet{replay2025} found that the error falls on the synthetic side only, and that training with room responses repairs part of it. Our results agree on both points for simulated rooms, with other detectors and cloning systems. The paired design adds the size of the shift relative to the voice, and a limit: genuine scores held still on LibriSpeech but not on VCTK. A test that only
+checks whether audiobook recordings still pass after MP3, a phone line or a simulated room would find these detectors stable. On the training side, \citet{shim2023} showed that a cue on every clip of one class ruins a detector. We find that it does not take every clip.
+
+\paragraph{Recommendations.}
+\begin{itemize}
+\item \textbf{Report both errors by chain, at one threshold chosen elsewhere.} An EER with a re-tuned threshold hides the shift, and an average over chains hides the room.
+\item \textbf{Set the threshold on recordings from the place of use,} and check it again when the source changes. A threshold from audiobooks failed completely on studio speech.
+\item \textbf{Do not read ``genuine'' as evidence when the clip is reverberant.} The amount of reverberation can be estimated from the clip, and a system can decline to answer.
+\item \textbf{Add rooms to training, for both classes.} RawBoost does not include them. In our probe, codecs and a phone line in training did not substitute for them. Synthetic rooms helped with measured ones, but far from the level of clean audio.
+\item \textbf{Balance the chains rather than sprinkling exceptions.} Send every genuine and synthetic training clip through the same processing in the same proportions. A detector's score on data with the training link intact says nothing about whether this was done.
+\item \textbf{Decide what a neural codec means.} If calls and platforms adopt neural codecs, more genuine speech will carry the trace that detectors now treat as proof of synthesis.
+\end{itemize}
+\input{limitations}
+
+\subsection{Conclusion}
+Holding speaker, sentence and chain fixed in turn shows something that error rates on mixed collections do not. On audiobook speech, current detectors are steadier on people than on clones. A clone that is caught on clean audio is often accepted after a room, a person is flagged after a vocoder, and a detector trained on linked data can look perfect while following the link. Some of the evidence is still there. A linear probe finds more clones in the room once its training data include one, but at 5\% false alarms it still misses \N{mfa.six.room.5}\%, with uneven results across cloning systems.
+The test costs little: three open cloning systems, a public corpus, a few standard filters and \gpuHours{} hours on one GPU. We suggest running it before a detector is trusted with real recordings.
+
+\subsection*{Data, code and use of AI}
+The protocol with its hashes, all code, the sentence list and every score will be released with the final version. No cloned audio will be released; the scripts regenerate it from public corpora. The experiments use only public corpora. An AI assistant (Claude, Anthropic) wrote much of the code and helped draft the text under the author's direction. The author is responsible for the content.

@@ -1,0 +1,113 @@
+"""Every number quoted in the text, as \\N{key}. usage: macros.py <results dir> <paper dir> [--gpu hours cost]"""
+import sys, json, pathlib, numpy as np
+RD, P = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2]); L = lambda k: json.load(open(RD / f"{k}.json")) if (RD / f"{k}.json").exists() else None
+R, DEV, NX, VC, IH, I = (L(k) for k in ("test", "dev", "test_noex", "vctk", "inhouse", "itw")); D = R["det"]; BB = ["w2vS", "w2vL", "mms300", "mms1b", "xlsr1b", "xlsr2b"]; N = {}
+EV = ["clean", "pipeline", "mp3", "opus", "phone", "room"]; SY = ["chatterbox", "f5", "qwen"]; HARD = [2, 4, 5]
+p0 = lambda x: f"{100 * x:.0f}"; p1 = lambda x: f"{100 * x:.1f}"; f2 = lambda x: f"{x:.2f}"; f3 = lambda x: f"{x:.3f}"
+def put(k, e, f): N[k] = f(e["est"]); N[k + ".ci"] = f"{f(e['ci'][0])} to {f(e['ci'][1])}"
+def rng(k, v, f): v = [x for x in v if x is not None]; N[k + ".min"], N[k + ".max"], N[k + ".mean"] = f(min(v)), f(max(v)), f(float(np.mean(v)))
+def block(tag, J):
+    for g, G in J["group"].items():
+        for ch, q in G["flagged"].items():
+            for c, e in q.items():
+                put(f"{tag}{g}.{ch}.{c}", e, p0)
+                m = dict(est=1 - e["est"], ci=[1 - e["ci"][1], 1 - e["ci"][0]]); put(f"{tag}{g}.{ch}.{c}.miss", m, p0)
+        A = [b + "-" + g for b in BB if b + "-" + g in J["det"]]; X = J["det"]
+        rng(f"{tag}{g}.auc", [X[d]["auc_mean"]["est"] for d in A], f2); rng(f"{tag}{g}.aucclean", [X[d]["auc_chain"][0]["est"] for d in A], f2); rng(f"{tag}{g}.cvr", [X[d]["CVR"]["est"] for d in A], f2)
+        rng(f"{tag}{g}.cvrclone", [X[d]["CVR_clone"]["est"] for d in A], f2); rng(f"{tag}{g}.worst", [np.min(X[d]["cross"]) for d in A], f2); rng(f"{tag}{g}.eer", [np.mean(X[d]["eer"]) for d in A], p1)
+        for i, s in enumerate(SY):
+            rng(f"{tag}{g}.auc.{s}", [np.mean(X[d]["auc"][i]) for d in A], f2); rng(f"{tag}{g}.zero.{s}", [X[d]["above_zero"][i + 1][0] for d in A], p0); rng(f"{tag}{g}.cvr.{s}", [X[d]["CVR_system"][i]["est"] for d in A], f2)
+        rng(f"{tag}{g}.zero.genuine", [X[d]["above_zero"][0][0] for d in A], p0); rng(f"{tag}{g}.ratio", [X[d]["C_clone"]["est"] / X[d]["C"]["est"] for d in A], lambda x: f"{x:.0f}")
+        rng(f"{tag}{g}.fa5", [np.mean([q["est"] for q in X[d]["fa"][1:]]) for d in A], p0); rng(f"{tag}{g}.miss.clean", [X[d]["miss"][0]["est"] for d in A], p0); rng(f"{tag}{g}.miss.room", [X[d]["miss"][5]["est"] for d in A], p0)
+        for k in X[A[0]]["explore"]["chains"]:
+            for w in ("fa", "miss"): rng(f"{tag}{g}.{w}.{k}", [X[d]["explore"][w][X[d]["explore"]["chains"].index(k)] for d in A if k in X[d]["explore"]["chains"]], p0)
+        for ch, i in zip(EV, range(6)):
+            rng(f"{tag}{g}.fa.{ch}", [X[d]["fa"][i]["est"] for d in A], p0); rng(f"{tag}{g}.eer.{ch}", [X[d]["eer"][i] for d in A], p0); rng(f"{tag}{g}.aucch.{ch}", [X[d]["auc_chain"][i]["est"] for d in A], f2)
+            for j, c in enumerate(["genuine"] + SY): rng(f"{tag}{g}.zero.{c}.{ch}", [X[d]["above_zero"][j][i] for d in A], p0)
+            rng(f"{tag}{g}.zero.clones.{ch}", [np.mean([X[d]["above_zero"][j][i] for j in (1, 2, 3)]) for d in A], p0)
+        for k in X[A[0]]["explore"]["chains"]:
+            E = [X[d]["explore"] for d in A if k in X[d]["explore"]["chains"]]
+            for j, c in enumerate(["genuine"] + SY): rng(f"{tag}{g}.zero.{c}.{k}", [e["above_zero"][j][e["chains"].index(k)] for e in E], p0)
+    a = J["det"]["aasist"]; put(tag + "aasist.cvr", a["CVR"], f2); put(tag + "aasist.auc", a["auc_mean"], f2); N[tag + "aasist.fa5"] = p0(np.mean([q["est"] for q in a["fa"][1:]])); N[tag + "aasist.worst"] = f2(np.min(a["cross"]))
+    for h, e in J["hyp"].items(): put(tag + h, e, p1 if h in ("H2", "H4") else f3); N[tag + h + ".neg"] = (p1 if h in ("H2", "H4") else f3)(-e["est"]); N[tag + h + ".negci"] = " to ".join((p1 if h in ("H2", "H4") else f3)(-x) for x in e["ci"][::-1])
+    for t, T in J["train"].items():
+        for r, q in T.items():
+            if r == 'conditions': N[f'{tag}{t}.runs'] = str(len(q['0.95'])); continue
+            for k in ("aligned", "same", "swapped"): put(f"{tag}{t}.{round(100 * float(r))}.{k}", q[k], f3)
+            N[f"{tag}{t}.{round(100 * float(r))}.runmin"], N[f"{tag}{t}.{round(100 * float(r))}.runmax"] = f2(min(q["runs"])), f2(max(q["runs"]))
+block("", R)
+for t, J in (("dev:", DEV), ("vctk:", VC), ("noex:", NX)):
+    if J: block(t, J)
+for c, q in R["quality"].items(): N[f"wer.{c}"], N[f"sim.{c}"], N[f"simother.{c}"] = p1(q["wer"]), f2(q["sim"]), f2(q["sim_other"])
+for J, t in ((R, "test"), (DEV, "dev"), (VC, "vctk")):
+    if J: N[f"kept.{t}"], N[f"all.{t}"] = map(str, J["kept"][t]); N[f"spk.{t}"] = str(J["speakers"]); N[f"drop.{t}"] = str(J["kept"][t][1] - J["kept"][t][0])
+RM = L("remedy"); RF = L("remedy_full")
+for TT, RR in (("probe", RM), ("probefull", RF)):
+    for k, v in (RR or {}).items():
+        if k == "n_dev": continue
+        for h, C in v.items():
+            if h == "models": continue
+            for c, q in C.items():
+                for n, e in q.items(): put(f"{TT}.{k.replace(' ', '')}.{h}.{c}.{n}", e, f2 if n == "auc" else p0)
+if RF: N["probefull.n"] = str(RF["n_dev"])
+if RM: N["probe.clean.qwen.test:clean.caught"] = p0(1 - RM["clean"]["qwen"]["test:clean"]["miss"]["est"])
+SH = L("shift")
+if SH:
+    for c, v in SH["shift"].items():
+        for k, e in v.items(): N[f"shift.{c}.{k}"] = f"${e['est']:+.2f}$"
+    for c, e in SH["start"].items(): N[f"start.{c}"] = f2(e["est"])
+    N["shift.corpus"] = f"${SH['corpus']:+.2f}$"
+    N["shift.halfwidth"] = f2(max((e["ci"][1] - e["ci"][0]) / 2 for v in SH["shift"].values() for e in v.values())); rng("itwfa", [v for d, v in SH["itw_flagged"].items() if d.endswith("-da")], p0)
+    if "itw_full" in SH: rng("itwfull", [v / 100 for v in SH["itw_full"].values()], p1); N["itwlen.median"], N["itwlen.short"] = f"{SH['itw_len'][0]:.1f}", p0(SH["itw_len"][1])
+for g in ("da", "nda"):
+    for q in ("V", "C"): N[f"{g}.{q}.mean"] = f2(np.mean([D[b + "-" + g][q]["est"] for b in BB]))
+QC = {(q["uid"], q["cls"]): q for q in map(json.loads, open(RD.parent / "cache/box/qc.jsonl"))}
+def bad(u, c): g, x = QC[u, "genuine"], QC[u, c]; return x["wer"] - g["wer"] > .3 or not .5 <= x["dur"] / g["dur"] <= 2
+import csv
+TU = [r["uid"] for r in csv.DictReader(open(RD.parent / "manifest.csv")) if r["role"] == "target" and r["split"] == "test"]; N["drop.f5"] = str(sum(bad(u, "f5") for u in TU)); print("dropped by system", {c: sum(bad(u, c) for u in TU) for c in SY})
+WI = L("window")
+if WI:
+    for a, v in WI.items():
+        N[f"win.{a}.kept"], N[f"win.{a}.full"] = map(str, v["n"])
+        for t in ("kept", "full"):
+            for c, q in v[t].items(): N[f"win.{a}.{t}.{c}.fa"], N[f"win.{a}.{t}.{c}.miss"] = p0(q["fa"]), p0(q["miss"])
+    for t, v in WI["vctk"].get("genuine_fa", {}).items(): N[f"win.vctk.g{t}.n"] = str(v[0]); rng(f"win.vctk.g{t}", v[1:], p0)
+MF = L("matched_fa")
+if MF:
+    for n, v in MF.items():
+        for k, q in v.items():
+            for fa, e in q.items(): put(f"mfa.{n.replace(' ', '')}.{k}.{round(100 * float(fa))}", e, p0)
+SV = L("shift_vctk")
+if SV:
+    for c, v in SV["vctk"].items():
+        for k, e in v.items(): N[f"vshift.{c}.{k}"] = f"${e['est']:+.2f}$"
+DO = L("dose")
+if DO:
+    for c, v in DO["caught"].items():
+        for j, e in enumerate(v): N[f"dose.{c}.{j}"], N[f"dose.{c}.{j}.ci"] = p0(e[0]), f"{p0(e[1])} to {p0(e[2])}"
+    for j, x in enumerate(DO["drr"]): N[f"drr.{j}"] = f"{x:.0f}"
+    for j, x in enumerate(DO["t60"]): N[f"t60.{j}"] = f"{x:.1f}"
+import itertools
+PM = list(itertools.permutations(range(6), 2)); T3 = [PM.index(x) for x in ((2, 3), (0, 5), (0, 4))]   # the three ordered pairs of the fine-tuned networks
+for t in ("signal", "xlsr-frozen"): N[f"pairs3.{t}"] = f3(float(np.mean([R["train"][t]["0.95"]["runs"][i] for i in T3])))
+if "xlsr-ft" in R["train"]:
+    FT = [(c[0], v) for t in ("aasist-ft", "xlsr-ft") for c, v in zip(R["train"][t]["conditions"]["0.95"], R["train"][t]["0.95"]["runs"])]
+    rng("ft.95.aligned", [R["train"][t]["0.95"]["aligned"]["est"] for t in ("aasist-ft", "xlsr-ft")], f2); rng("ftpair.near", [v for c, v in FT if c == "mp3-opus"], f2); rng("ftpair.far", [v for c, v in FT if c != "mp3-opus"], f2); N["ft.95.swapped"] = f2(np.mean([R["train"][t]["0.95"]["swapped"]["est"] for t in ("aasist-ft", "xlsr-ft")]))
+for t in ("aasist", "xlsr"):
+    for r in ("0.5", "0.95"):
+        LS = [float(np.mean(np.load(f)["loss"][-54:])) for f in sorted((RD.parent / "cache/box/train" / t).glob(f"*rho{r}__*.npz"))]
+        if LS: rng(f"loss.{t}.{round(100 * float(r))}", LS, f2)
+FL = L("fulllen")
+if FL:
+    N["full.n"] = str(FL["sentences"])
+    for k, e in FL.items():
+        if isinstance(e, dict): put(f"full.{k}", e, f2 if k.endswith("auc") else p0)
+if I:
+    rng("itw.fake", [I[d]["zero"][1] for d in I if d.endswith("-da")], p0); rng("itw.genuine", [I[d]["zero"][0] for d in I if d != "aasist"], p1)
+if I and SH and "itw_full" in SH: rng("itwgap", [I[d]["published"] - v for d, v in SH["itw_full"].items()], lambda x: f"{x:.1f}")
+if VC: N["vctk:da.fa.clean.floor"] = str(int(float(N["vctk:da.fa.clean.min"]) // 5 * 5))
+QT = f"This left {N['kept.test']} of {N['all.test']} test sentences and {N['kept.dev']} of {N['all.dev']} development sentences" + (f", and {N['kept.vctk']} of {N['all.vctk']} from VCTK" if VC else "") + "; Appendix~\\ref{app:repl} repeats the tests without exclusions."
+G = json.load(open(RD / "gpu.json")) if (RD / "gpu.json").exists() else dict(hours="??", cost="??")
+OLD = dict(nTest=N["kept.test"], nDet="17", keptText=QT.replace("\\\\", "\\"), cbxOrig="56", gpuHours=G["hours"], gpuCost=G["cost"])
+(P / "numbers.tex").write_text("".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in OLD.items()) + "\\makeatletter\\newcommand{\\N}[1]{\\@ifundefined{n@#1}{\\PackageError{numbers}{no value for #1}{}\\textbf{??}}{\\@nameuse{n@#1}}}\n"
+    + "\n".join(f"\\@namedef{{n@{k}}}{{{str(v).replace('-', '$-$') if str(v).startswith('-') else v}}}" for k, v in N.items()) + "\n\\makeatother\n"); json.dump(N, open(RD / "numbers.json", "w"), indent=0); print(len(N), "numbers")

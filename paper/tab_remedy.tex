@@ -1,0 +1,8 @@
+\begin{tabular}{@{}lr@{\,/\,}lr@{\,/\,}lr@{\,/\,}lr@{\,/\,}lr@{\,/\,}lr@{\,/\,}l@{}}\toprule
+ & \multicolumn{8}{c}{LibriSpeech test} & \multicolumn{4}{c}{VCTK} \\ \cmidrule(lr){2-9}\cmidrule(l){10-13}
+Detector & \multicolumn{2}{c}{clean} & \multicolumn{2}{c}{phone} & \multicolumn{2}{c}{room} & \multicolumn{2}{c}{measured} & \multicolumn{2}{c}{clean} & \multicolumn{2}{c}{room} \\ \midrule
+Public, six augmented models & 6 & 25 & 8 & 29 & 9 & 72 & 18 & 50 & 99 & 2 & 8 & 82 \\
+Probe, trained on clean audio & 9 & 1 & 41 & 4 & 1 & 82 & 30 & 19 & 12 & 6 & 0 & 87 \\
+Probe, trained on five chains, no room & 8 & 6 & 17 & 11 & 1 & 87 & 12 & 39 & 4 & 11 & 0 & 87 \\
+Probe, trained on six chains & 6 & 6 & 14 & 12 & 20 & 14 & 20 & 15 & 2 & 18 & 4 & 21 \\
+\bottomrule\end{tabular}

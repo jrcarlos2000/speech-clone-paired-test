@@ -1,0 +1,10 @@
+\begin{tabular}{@{}llrll@{}}\toprule
+ & Contrast & Estimate [95\% CI] & Holm $p$ & Verdict \\ \midrule
+H1a & reversed-pairing AUC, 50\% minus 95\%: Signal features + LR & 0.415 {\scriptsize[0.403, 0.427]} & 0.001 & supported \\
+H1b & reversed-pairing AUC, 50\% minus 95\%: Frozen XLS-R + LR & 0.229 {\scriptsize[0.207, 0.251]} & 0.001 & supported \\
+H1c & reversed-pairing AUC, 50\% minus 95\%: AASIST, fine-tuned & 0.624 {\scriptsize[0.599, 0.649]} & 0.001 & supported \\
+H1d & reversed-pairing AUC, 50\% minus 95\%: XLS-R, fine-tuned & 0.750 {\scriptsize[0.731, 0.769]} & 0.001 & supported \\
+H2 & false alarms (points), other chains minus clean & 4.9 {\scriptsize[3.4, 6.6]} & 0.001 & supported \\
+H3 & $C/V$, without minus with augmentation & $-$0.008 {\scriptsize[$-$0.014, $-$0.002]} & 0.008 & reversed \\
+H4 & misses (points), mp3, phone and room minus clean & 17.8 {\scriptsize[16.0, 19.7]} & 0.001 & supported \\
+\bottomrule\end{tabular}

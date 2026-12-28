@@ -1,0 +1,20 @@
+\begin{tabular}{@{}llr@{\,/\,}lr@{\,/\,}lr@{\,/\,}lr@{\,/\,}lr@{\,/\,}lr@{\,/\,}lr@{\,/\,}l@{}}\toprule
+ & & \multicolumn{10}{c}{LibriSpeech test} & \multicolumn{4}{c}{VCTK} \\ \cmidrule(lr){3-12}\cmidrule(l){13-16}
+Detector & Tested on & \multicolumn{2}{c}{clean} & \multicolumn{2}{c}{phone} & \multicolumn{2}{c}{room} & \multicolumn{2}{c}{measured} & \multicolumn{2}{c}{vocos} & \multicolumn{2}{c}{clean} & \multicolumn{2}{c}{room} \\ \midrule
+Public, augmented & Chatterbox & 6 & 2 & 8 & 7 & 9 & 81 & 18 & 49 & 100 & 0 & 99 & 0 & 8 & 93 \\
+ & F5-TTS & 6 & 2 & 8 & 2 & 9 & 41 & 18 & 20 & 100 & 0 & 99 & 0 & 8 & 56 \\
+ & Qwen3-TTS & 6 & 73 & 8 & 78 & 9 & 94 & 18 & 80 & 100 & 0 & 99 & 5 & 8 & 96 \\
+\addlinespace[2pt]
+Probe, clean audio & Chatterbox & 8 & 0 & 40 & 1 & 2 & 68 & 28 & 12 & 84 & 0 & 15 & 0 & 0 & 77 \\
+ & F5-TTS & 9 & 1 & 35 & 5 & 0 & 83 & 14 & 35 & 37 & 6 & 12 & 1 & 0 & 85 \\
+ & Qwen3-TTS & 11 & 2 & 49 & 7 & 0 & 94 & 50 & 12 & 98 & 0 & 9 & 18 & 0 & 98 \\
+\addlinespace[2pt]
+Probe, five chains & Chatterbox & 8 & 1 & 14 & 3 & 1 & 77 & 9 & 27 & 42 & 1 & 5 & 2 & 0 & 79 \\
+ & F5-TTS & 9 & 6 & 16 & 15 & 0 & 86 & 5 & 61 & 3 & 46 & 3 & 1 & 0 & 82 \\
+ & Qwen3-TTS & 7 & 11 & 22 & 15 & 0 & 97 & 23 & 29 & 85 & 0 & 3 & 30 & 0 & 99 \\
+\addlinespace[2pt]
+Probe, six chains & Chatterbox & 7 & 2 & 12 & 6 & 18 & 10 & 18 & 9 & 54 & 0 & 2 & 2 & 5 & 10 \\
+ & F5-TTS & 7 & 7 & 13 & 15 & 19 & 15 & 8 & 28 & 8 & 28 & 2 & 6 & 5 & 12 \\
+ & Qwen3-TTS & 5 & 10 & 17 & 14 & 24 & 18 & 34 & 8 & 88 & 0 & 1 & 47 & 2 & 42 \\
+\addlinespace[2pt]
+\bottomrule\end{tabular}

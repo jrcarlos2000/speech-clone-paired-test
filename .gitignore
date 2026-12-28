@@ -1,0 +1,24 @@
+__pycache__/
+.venv/
+tectonic
+# machine access and private or third-party material
+box/g.sh
+src/inhouse*.py
+inhouse_manifest.csv
+reviews/baraa/
+reviews/draft*
+paper/*.log
+paper/*.aux
+# caches: only scores and quality checks are kept; features are a release asset, audio is never stored here
+cache/*
+!cache/ir.csv
+!cache/box/
+cache/box/*
+!cache/box/qc.jsonl
+!cache/box/score/
+cache/box/score/xlsr300-frozen/
+!cache/box/score_fulllen/
+!cache/box/score_itw/
+!cache/box/score_itw_full/
+!cache/box/train/
+!cache/box/feat/

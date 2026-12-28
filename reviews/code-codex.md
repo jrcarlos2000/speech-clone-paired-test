@@ -1,0 +1,14 @@
+## Ranked findings
+
+1. **The remedy probe can succeed on duration and padding cues, so its held-out-system result does not establish cloning evidence.** [box/detectors.py:5-8] tiles any clip shorter than 4.04 s; [src/remedy.py:11,16-29] keeps duration variation and tests the held-out clone against genuine clips without duration matching or a duration-only control. A probe could distinguish loop boundaries or duration-linked features and score a held-out TTS system well. RMS leveling also has a peak-dependent exception: [box/chains.py:8-10] leaves peak-limited clips below the target RMS. The held-out system is excluded from training, but these shared genuine-versus-synthetic cues remain available.
+
+2. **The remedy’s reported 5% threshold is calibrated on different fitted models than the test model.** [src/remedy.py:19-25] gets cross-validated genuine scores from two half-data fits, then uses the pooled quantile on a model fit to all development data. Changes in scaler and logit scale can move that cutoff, so the test false-alarm rate need not be 5%. A failing case is a feature whose standardized scale or fitted margin changes materially when training-set size doubles.
+
+3. **The remedy does not rule out a LibriSpeech source-recording shortcut.** Its “clean” genuine clips retain the corpus recording path, while clones come from TTS; the held-out-system split does not hold out that source cue. If genuine clips carry MP3-derived artifacts absent from clones, a probe can separate source type without identifying voice cloning. The requested files do not establish whether that cue is present, so this is an unresolved interpretation risk rather than a demonstrated code defect.
+
+## Checked and found consistent
+
+- **H1–H4 directions and averaging:** score comparisons use clone versus genuine; H1 is swapped AUC at 0.5 minus 0.95, H2 averages augmented models and non-clean everyday chains, H3 uses non-augmented CVR minus augmented CVR, and H4 averages the specified models, systems, and chains.
+- **Bootstrap and C:** the threshold is recomputed from resampled development speakers; test speakers are resampled separately. `chain_sd` implements the stated chain mean-square minus residual mean-square component, divided by sentence count and floored at zero.
+- **Training allocation and AUCs:** `train.py` assigns exactly `round(rho*n)` clips per class to the majority chain, with clones’ majority chain reversed from genuine. `analysis.py` evaluates aligned and swapped scores on the corresponding chains and uses same-pair/seed comparisons for fine-tuned models.
+- **Ordering and Holm:** manifest ordering is shared by render, filtering, and score loading; Holm adjustment is monotone over the hypotheses present. The seven primary test hypotheses are represented when all four training results exist.
