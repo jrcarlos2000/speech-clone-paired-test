@@ -1,0 +1,736 @@
+split,subset,speaker,sex,role,uid,same_chapter,dur,text
+ears,reference,9001,M,ref,9001-00,1,12.26,That coworker who is one of the coworkers who is part of that movie club actually has an arts degree and has like a massively good list of movies that I all have never seen before.
+ears,unscripted,9001,M,target,9001-01,1,5.75,"private appointments. I mean, that would be handy, but on the other hand, Ah, come on, that feels like"
+ears,unscripted,9001,M,target,9001-02,1,5.91,yet in terms of meetings. I can still keep a pretty good track about that myself.
+ears,unscripted,9001,M,target,9001-03,1,6.42,"office earlier. So I think having an administrative assistant to handle that is, oh, so"
+ears,unscripted,9001,M,target,9001-04,1,7.59,"much overhead to like talk to someone whenever I want to do something. I'm like, oh, you want to go climbing today? You better make an appointment with, or like, you know,"
+ears,read,9001,M,target,9001-05,1,11.35,"The lawyer was right about that. You are fond of fighting. Every word is so deep. So you were never in London before? Death is now, perhaps, striking a fourth blow."
+ears,read,9001,M,target,9001-06,1,11.75,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,reference,9002,F,ref,9002-00,1,13.15,"So I just kept running, added more mileage, so I would do two, then up to four. My husband and I did our first half marathon without even training and ended up injured of course for a while."
+ears,unscripted,9002,F,target,9002-01,1,8.54,"what is it, not Skid Row, but that kind of music, you know what I mean? Def Leppard. Oh gosh, I'll always like that music."
+ears,unscripted,9002,F,target,9002-02,1,5.16,"no reply. I don't know if he just doesn't realize what he's doing or what, but no biggie I guess."
+ears,unscripted,9002,F,target,9002-03,1,10.62,"every Every time I go to get in that car, I have to add my phone again. And I've asked him before, why don't you just add your phone instead of deleting my phone, you can add up to three, three or four."
+ears,unscripted,9002,F,target,9002-04,1,9.15,I don't know. There's too much out there and CDs and everything. We have so many CDs at home and to listen to them I don't...
+ears,read,9002,F,target,9002-05,1,10.44,"The lawyer was right about that. You are fond of fighting. Every word is so deep. So you were never in London before? Death is now, perhaps, striking a fourth blow."
+ears,read,9002,F,target,9002-06,1,8.06,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9003,F,ref,9003-00,1,13.26,with real actors. So I think it's very iconic for that reason and for the reason that my parents saw it on their first date.
+ears,unscripted,9003,F,target,9003-01,1,11.03,there's a lot of drama and war going on but I think once you're into it you're really stuck. I remember I binged the heck out of that show and
+ears,unscripted,9003,F,target,9003-02,1,8.03,mean the dragons definitely kept me involved because it makes you want a even though obviously that wouldn't be very good.
+ears,unscripted,9003,F,target,9003-03,1,10.16,"Yeah. Just because it's like, who doesn't want to be the Mother of Dragons? Like, that's pretty cool. But I found the spinoff to just be not"
+ears,unscripted,9003,F,target,9003-04,1,6.77,I found it to be quite a lot to keep up with. I think you really have to pay attention to the characters to
+ears,read,9003,F,target,9003-05,1,8.95,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,read,9003,F,target,9003-06,1,11.02,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,reference,9004,M,ref,9004-00,1,14.3,which is typically in your mouth and kept moist by the saliva You can pull saliva out or add more to pull the color further or make it a shorter blend.
+ears,unscripted,9004,M,target,9004-01,1,9.58,"If they do a similar medium to me, there's also something called a split sheet where you'll start a sheet, you'll do half of it and send it to that person."
+ears,unscripted,9004,M,target,9004-02,1,8.4,"wasn't aware that this was a thing before joining and presenting my stuff to people, because I used to just draw my own time and"
+ears,unscripted,9004,M,target,9004-03,1,6.81,The art trading thing is something that I've recently gotten into and I've been trading with people from different states through the mail.
+ears,unscripted,9004,M,target,9004-04,1,6.28,"So I have an Instagram account and people will find my art and if they like it, they might ask me to do an art trade"
+ears,read,9004,M,target,9004-05,1,9.12,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9004,M,target,9004-06,1,11.51,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9005,M,ref,9005-00,1,11.48,"last year, it was my first time traveling to the U.S. and I went to Washington, D.C. And I love"
+ears,unscripted,9005,M,target,9005-01,1,7.45,are so different kinds of ramen actually like the slim one the flat one
+ears,unscripted,9005,M,target,9005-02,1,7.36,"I watched those videos and learn how to draw, learn how to paint but actually my"
+ears,unscripted,9005,M,target,9005-03,1,7.32,back to my junior high school I started to love ramen and like
+ears,unscripted,9005,M,target,9005-04,1,7.57,the internet and I learned to draw with my my pencil so actually after I come
+ears,read,9005,M,target,9005-05,1,10.03,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9005,M,target,9005-06,1,11.4,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,reference,9006,F,ref,9006-00,1,11.83,garbanzo beans. And some of the stuff that we use is very easy and common to find. We try medium rice. The medium rice that we like to have is the goya rice
+ears,unscripted,9006,F,target,9006-01,1,10.95,your flan You're gonna use two cans of your coconut cream milk and then two cans of your carnation milk
+ears,unscripted,9006,F,target,9006-02,1,10.55,about one cup of distilled water to two cups of sugar. I like to use the cane sugar and for about four or five drops of
+ears,unscripted,9006,F,target,9006-03,1,7.71,That's how you're gonna make your simple syrup You're gonna boil it until it becomes a syrup and you're gonna put it in your bottom of your pan
+ears,unscripted,9006,F,target,9006-04,1,8.6,"there, you're gonna leave it about 40 minutes in that water baked bath After the 40 minutes are up. You're going to take it out."
+ears,read,9006,F,target,9006-05,1,13.66,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9006,F,target,9006-06,1,13.43,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9007,M,ref,9007-00,1,14.86,"The guy who owns it is a pretty weird guy, but I've been nice to him, and he's like me, and I've tried to help him out and stuff. And so after the people who lived there"
+ears,unscripted,9007,M,target,9007-01,1,8.13,"how to lay the house out and what makes sense from a renovation standpoint. You know, it's tough"
+ears,unscripted,9007,M,target,9007-02,1,8.11,"100 years ago, one bathroom would be fine for the entire house that had 12 people in it or whatever it happened to have. So,"
+ears,unscripted,9007,M,target,9007-03,1,6.22,involving just code and zoning and things like that that we have to try and
+ears,unscripted,9007,M,target,9007-04,1,8.26,"So, yeah, you know, some of the big, big challenges with it are really how to divide the house up into multiple units."
+ears,read,9007,M,target,9007-05,1,11.4,"People look, but no one ever finds it. When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow. Throughout the centuries people have explained the rainbow in various ways."
+ears,read,9007,M,target,9007-06,1,10.33,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,reference,9008,M,ref,9008-00,1,13.42,"others. Over the last week we've seen a big upheaval in the AI industry as Sam Altman, the head of OpenAI, was"
+ears,unscripted,9008,M,target,9008-01,1,7.17,"of these platforms have done a lot of work to take out the porn, every now and then"
+ears,unscripted,9008,M,target,9008-02,1,6.67,"of human anatomy, and you know, as I say, unfortunate because the training data"
+ears,unscripted,9008,M,target,9008-03,1,8.7,"Initially, the images created were okay, but they all had issues. For example,"
+ears,unscripted,9008,M,target,9008-04,1,6.38,remove that material from the training set. The progression of
+ears,read,9008,M,target,9008-05,1,11.84,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9008,M,target,9008-06,1,13.06,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9009,M,ref,9009-00,1,13.13,"angels aren't really like his, his bodies and demons aren't really meant to specifically be bad. They're just two races in this, in this universe. Basically aliens more like it. You could think about it that way."
+ears,unscripted,9009,M,target,9009-01,1,7.91,"and that basically summons war, specifically war to Earth, and he doesn't know what's going on. He just gets summoned"
+ears,unscripted,9009,M,target,9009-02,1,10.26,they then create a pact with the angels and demons and the humans. The humans aren't really aware. The humans are basically just like us.
+ears,unscripted,9009,M,target,9009-03,1,7.26,"and three of them are given to the angels, three of them were given to the demons and one is to be kept with the council and it turns out"
+ears,unscripted,9009,M,target,9009-04,1,10.55,the reason humans are so important is because the creator said so like the creator literally said like humans are important to the balance so that's a big reason why they're cared about so much.
+ears,read,9009,M,target,9009-05,1,10.49,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9009,M,target,9009-06,1,9.02,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9010,M,ref,9010-00,1,13.71,"Gaza. I've seen the waterfalls in the Philippines. I've seen the mountains of Antarctica, and I've seen the deserts of Madagascar. I've been around the world and I love it. And I'm getting ready to go on a trip again with my family in a couple of days."
+ears,unscripted,9010,M,target,9010-01,1,9.51,I can talk about food. Well my experience with food has been quite extensive. I did go to school briefly to be
+ears,unscripted,9010,M,target,9010-02,1,8.14,"You know but a good steak good potatoes you can't go wrong with that Now, most people want"
+ears,unscripted,9010,M,target,9010-03,1,6.29,you know dealing with angry people who just food just ain't right no matter what you do but
+ears,unscripted,9010,M,target,9010-04,1,5.79,"he's not a fan of cooking, but he's a fan of eating. And now"
+ears,read,9010,M,target,9010-05,1,10.65,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9010,M,target,9010-06,1,10.25,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9011,F,ref,9011-00,1,12.79,"That was the most recent trip. That was like two weeks ago, and then for Thanksgiving. I was here with my partner's Family came up, so I stayed in Pittsburgh, so it was not a trip, but they made a trip to us"
+ears,unscripted,9011,F,target,9011-01,1,10.97,"scary, kind of, and also boring. One of my friends, she like was with this guy for a long time, for four years. um, because they were like,"
+ears,unscripted,9011,F,target,9011-02,1,10.16,"for the walls and like the windows and stuff of this house he was building on the farm. Cause he's like rich. Cause his dad is like inherits his farm, but they have to be farmers their whole life. And like"
+ears,unscripted,9011,F,target,9011-03,1,5.58,"closest Dunkin Donuts or like any type of fast food, I don't really like Dunkin Donuts or"
+ears,unscripted,9011,F,target,9011-04,1,5.32,I was just like yeah I knew we're not gonna move there because that sounds horrible kind
+ears,read,9011,F,target,9011-05,1,10.67,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9011,F,target,9011-06,1,10.79,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9012,F,ref,9012-00,1,14.35,"love that with anything, especially fried chicken. Fried chicken in any way that is exceptionally seasoned, oh, it's the best thing ever. And I love to eat that most nights of the week."
+ears,unscripted,9012,F,target,9012-01,1,7.14,And it is the most essential thing from seasoning my chicken. I will also add
+ears,unscripted,9012,F,target,9012-02,1,10.88,"is by far the weirdest one I've ever seen. But for me, I just strictly am chicken, rice, beans, boom, the perfect combination of"
+ears,unscripted,9012,F,target,9012-03,1,9.06,"Don't ask me why, that's just her thing. I think everybody has their own foods that they really like go to and are comforting to them, but"
+ears,unscripted,9012,F,target,9012-04,1,8.26,"Seriously, that is my go-to. I also add garlic, minced garlic is a must. Garlic is like"
+ears,read,9012,F,target,9012-05,1,13.95,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9012,F,target,9012-06,1,11.36,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9013,F,ref,9013-00,1,13.13,"country, it was super super easy and I really love that this like driving testing central they created bunch of PDF files with all rules and they actually did that in bunch"
+ears,unscripted,9013,F,target,9013-01,1,8.49,a little bit unclear and it's weird like for example in country I am from usually it's the opposite so
+ears,unscripted,9013,F,target,9013-02,1,9.15,unique for example back in my own country we always if we have like crossing rods and we don't really know
+ears,read,9013,F,target,9013-03,1,11.58,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9013,F,target,9013-04,1,10.95,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9014,F,ref,9014-00,1,12.53,"doing something. But she's just so cute! And the light in my apartment is really nice, and it just like falls on her sweet little face. And I just am like, this is a living being and you should stop,"
+ears,unscripted,9014,F,target,9014-01,1,8.85,"If I were trusting myself and the universe and my cat, I would say, hey, you should probably leave because my cat thinks you're a not nice person."
+ears,unscripted,9014,F,target,9014-02,1,9.35,Like so bad. I can make certain things like I can make a pretty mean steak and I can do pasta I can do basic stuff.
+ears,unscripted,9014,F,target,9014-03,1,8.48,"boyfriends over, she will sit at the stop- top of the steps and just... And then I'm"
+ears,unscripted,9014,F,target,9014-04,1,8.54,because she had a pink nose and she kind of looked like a cow but that's why loved her because she looks like a little baby dairy cow.
+ears,read,9014,F,target,9014-05,1,12.86,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9014,F,target,9014-06,1,13.52,"The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases. The actual primary rainbow observed is said to be the effect of super-imposition of a number of bows."
+ears,reference,9015,F,ref,9015-00,1,13.44,"we went to school, we would have field trips like going out and going arrowhead hunting at a friend's farm or you"
+ears,unscripted,9015,F,target,9015-01,1,10.95,is it pork and sauerkraut yuck sauerkraut warm yuck down south we eat cornbread black-eyed peas
+ears,unscripted,9015,F,target,9015-02,1,7.42,up here or at least with my husband's family all of the presents were always wrapped so
+ears,unscripted,9015,F,target,9015-03,1,6.74,it's fun down there as well. Each place has different traditions.
+ears,unscripted,9015,F,target,9015-04,1,9.0,cornbread is for gold so there are different traditions up here such as when
+ears,read,9015,F,target,9015-05,1,13.53,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9015,F,target,9015-06,1,12.02,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9016,M,ref,9016-00,1,13.3,what is also difficult but fun whitewater so I joined became an officer in the club and incorporated whitewater rafting into the part of the club on that trip and now in the past two years we've had trips on a new river and the galley
+ears,unscripted,9016,M,target,9016-01,1,10.53,because there's so much that goes into the game It's really a team e-sport. I guess I'd word it where the whole team has to work well together You know one person can't just win the game on their own
+ears,unscripted,9016,M,target,9016-02,1,5.39,"I just guess hobbies of mine that I've been falling out of recently, but need to get back into her board games and reading"
+ears,unscripted,9016,M,target,9016-03,1,5.89,part of a counter-strike really cool is that it's very strategic So I can take advantage of like my
+ears,unscripted,9016,M,target,9016-04,1,8.41,me very good at it despite not being great at aiming So I really am obsessed with that game And that was nice to do over Thanksgiving break
+ears,read,9016,M,target,9016-05,1,9.24,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9016,M,target,9016-06,1,10.54,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,reference,9017,M,ref,9017-00,1,12.54,"When we were driving to Florida we stopped in North Carolina to visit some family. We ate dinner at a restaurant, slept the night, and then continued our journey"
+ears,unscripted,9017,M,target,9017-01,1,8.78,We sat for around an hour in traffic but we thought that there would probably be a lot of traffic on
+ears,unscripted,9017,M,target,9017-02,1,8.37,When we arrived we parked in a grassy and walked down to the concert.
+ears,unscripted,9017,M,target,9017-03,1,10.65,did not have enough time to check out Shakedown Street but my wife wanted to look around and see what was there but unfortunately
+ears,unscripted,9017,M,target,9017-04,1,9.72,was lots of people everywhere dancing and having a good time. I bought a bottle of water and
+ears,read,9017,M,target,9017-05,1,9.92,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9017,M,target,9017-06,1,13.6,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,reference,9018,F,ref,9018-00,1,13.87,"And we got there, you know, drove up plenty early. It was really kind of ridiculous, the traffic. I mean, we were a mile away from the exit for Star Lake and it was already bumper to bumper. It took three and a half hours for us to get"
+ears,unscripted,9018,F,target,9018-01,1,9.82,"and then I also looked up, I found another like baking site specific with a sweet potato pie. Now I'm not gonna try"
+ears,unscripted,9018,F,target,9018-02,1,7.15,I do have my great grandmother's Crisco pie crust recipe very specific
+ears,unscripted,9018,F,target,9018-03,1,5.49,"Okay, so I mentioned that Billy Strings, he's gonna be at the Peterson"
+ears,unscripted,9018,F,target,9018-04,1,8.49,"make a homemade crust first. So I'm gonna run out today, I'm gonna do a test run on sweet potato pie since I haven't made it before and"
+ears,read,9018,F,target,9018-05,1,13.81,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,read,9018,F,target,9018-06,1,9.15,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9019,M,ref,9019-00,1,12.1,"naturally the world of business changes. The premise of the book is a sort of, I or I think it's supposed to be for a plethora of audiences,"
+ears,unscripted,9019,M,target,9019-01,1,6.84,about sort of his 25 principles for 25 strongest principles for human misjudgment and
+ears,unscripted,9019,M,target,9019-02,1,9.74,"him the ability to become exceedingly rich. But I don't think money was the sort of name of the game for him, he was always about learning. and part,"
+ears,unscripted,9019,M,target,9019-03,1,5.25,"I think Charlie Munger is also the vice president of Berkshire Hathaway, which is sort of"
+ears,unscripted,9019,M,target,9019-04,1,6.16,"it's, I think, part business manual and part like philosophy book. He wrote a wonderful essay called the"
+ears,read,9019,M,target,9019-05,1,10.23,"I always had a value for him. He is a deceiver and a villain. But those tears were pleasant to them both. She conquered her fears, and spoke. Oh, he couldn't overhear me at the door."
+ears,read,9019,M,target,9019-06,1,8.75,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9020,M,ref,9020-00,1,11.95,"It's grayish, not grayish, between white and gray I think. I would say milk, something, I don't know. I'm not good at colors."
+ears,unscripted,9020,M,target,9020-01,1,9.11,"20 degree centigrade I don't need that in Fahrenheit probably 40, 46 oh that's cold"
+ears,unscripted,9020,M,target,9020-02,1,9.45,and there's a few a few cameras. I think there's a Kinect camera and some other RGB cameras yes
+ears,unscripted,9020,M,target,9020-03,1,7.54,on the floor is very interesting the floor is made of cable ties arranged in
+ears,unscripted,9020,M,target,9020-04,1,9.47,eleven twelve thirteen. There's thirteen rings and there's microphone on each one. I think there's yeah
+ears,read,9020,M,target,9020-05,1,14.15,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,read,9020,M,target,9020-06,1,11.65,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9021,F,ref,9021-00,1,14.1,like to spend a lot of time with them. I try to teach them tricks and most of all I just try. I don't even try because I love them so so much and I
+ears,unscripted,9021,F,target,9021-01,1,9.44,"of my favorite things is, and it's pretty simple, my youngest son and always made his birthday very simple for me. He"
+ears,unscripted,9021,F,target,9021-02,1,10.93,I did my thing with the dogs and I saw her and she wasn't there the week before and she had the most magnificent blue eyes you've ever seen. she was a golden retriever husky mix.
+ears,unscripted,9021,F,target,9021-03,1,10.03,"2006 and it just happened to my day there happened to fall on Christmas Eve. So I was you know, going to my cousin's and I went in"
+ears,unscripted,9021,F,target,9021-04,1,8.02,it's very good. I love it. And he recently passed away and on his birthday this year
+ears,read,9021,F,target,9021-05,1,10.44,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,read,9021,F,target,9021-06,1,11.4,Your sister is given to government. Water was being sprinkled on his face. The clumsy things are dear. He jumped up and sat on the sofa. How do you know her?
+ears,reference,9022,M,ref,9022-00,1,12.38,"Oh, I would love to swear about the Steeler game. So Sunday we played the Arizona Cardinals and the biggest frightening thing about that game is that the Cardinals are terrible this year."
+ears,unscripted,9022,M,target,9022-01,1,11.1,"you know, just from the beginning of the season to the end. And it's not a matter of, you know, having talent. It's a matter of having a deep roster"
+ears,unscripted,9022,M,target,9022-02,1,7.64,"destroyed. You know, staying healthy is number one and it's not something you can control."
+ears,unscripted,9022,M,target,9022-03,1,7.17,"it's over. You might as well just hang up the towel. I mean, we see some of these other teams around the league."
+ears,unscripted,9022,M,target,9022-04,1,5.76,"I, you know, I feel like the Penguins have seen, you know, kind of the same thing, you know, there's"
+ears,read,9022,M,target,9022-05,1,10.98,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9022,M,target,9022-06,1,9.89,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,reference,9023,M,ref,9023-00,1,14.0,"wasn't super original, but it was pretty good. it was a decent soundtrack and yeah so I saw that movie I also saw Anatomy of a Fall a few months or a few weeks back"
+ears,unscripted,9023,M,target,9023-01,1,8.61,Just like a little five day road trip there and back. Doing some gigs along the way which should be fun.
+ears,unscripted,9023,M,target,9023-02,1,8.37,"Um, yeah. But work can be fun. So that'd be, you know... I don't think I have any vacations"
+ears,unscripted,9023,M,target,9023-03,1,7.22,I'm also going to my hometown for the holidays before the end of the year. So
+ears,unscripted,9023,M,target,9023-04,1,7.99,"and then I'll probably go to Alabama for a week or so after that. More excited about Chicago, but"
+ears,read,9023,M,target,9023-05,1,9.35,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9023,M,target,9023-06,1,11.04,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9024,F,ref,9024-00,1,11.29,"some not so good trails. Depending on the frame of mind that you're in, it's sometimes better to go on the not so good trails. If you're trying to relax, the best thing to do is, you know, give your mind a chance to"
+ears,unscripted,9024,F,target,9024-01,1,10.77,have to really balance your experience in ways that sometimes you don't want to. Giving a lot more to the team and a lot more to the sport than sometimes it feels like is the best
+ears,unscripted,9024,F,target,9024-02,1,7.84,that sort of camaraderie that you feel like on a high school team or a middle school team or a college team comes back to you
+ears,unscripted,9024,F,target,9024-03,1,7.79,"to spend time away from the stressors in my life, to sometimes work out solutions to problems and sometimes just escape from those problems."
+ears,unscripted,9024,F,target,9024-04,1,8.58,"have made some good friends. Runners tend to be particularly trail runners now that I'm older and I have found them in my life,"
+ears,read,9024,F,target,9024-05,1,8.3,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9024,F,target,9024-06,1,10.5,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,reference,9025,M,ref,9025-00,1,11.29,"Like the X-Files, I like the X-Files, I mean it started when I was young I was a teenager Loved redhead scali."
+ears,unscripted,9025,M,target,9025-01,1,9.72,I got all kind of ground venison. I got like 30 pounds of ground venison. So I've been making all kinds of burgers and hamburger helpers with it.
+ears,unscripted,9025,M,target,9025-02,1,6.03,I was just all paranoid about what I had just seen. I ended up sleeping on the couch that night.
+ears,unscripted,9025,M,target,9025-03,1,10.16,"When I was a kid, I used to go hunting. My dad was a big time hunter, man. I'm very, I loved deer steak. When I was young, I had deer steak. And dear Jerky, dear Jerky's the best."
+ears,unscripted,9025,M,target,9025-04,1,5.28,"was able to move. I remember I jumped up, I ran down the steps."
+ears,read,9025,M,target,9025-05,1,10.13,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9025,M,target,9025-06,1,14.02,"People look, but no one ever finds it. When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow. Throughout the centuries people have explained the rainbow in various ways."
+ears,reference,9026,F,ref,9026-00,1,13.49,I've had Fred for three years. I got him in 2020 during COVID after my other beagle had passed away at the beginning of COVID. Fred came from a beagle rescue and
+ears,unscripted,9026,F,target,9026-01,1,10.1,think in May of this coming year. So in the next few months it would be nice if I could arrange a trip to get New York just so I could see the musical on Broadway.
+ears,unscripted,9026,F,target,9026-02,1,5.95,"The day that they went back into the future, it was I think sometime in November,"
+ears,unscripted,9026,F,target,9026-03,1,5.35,"and laughed hysterically at some of the scenes, especially with Doc and his expressions."
+ears,unscripted,9026,F,target,9026-04,1,8.11,"I did not like the sequels to Back to the Future. Back to the Future 2 and 3, I thought they were really kind of dumb, and they just didn't live up to the first movie."
+ears,read,9026,F,target,9026-05,1,12.35,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,read,9026,F,target,9026-06,1,11.71,Your sister is given to government. Water was being sprinkled on his face. The clumsy things are dear. He jumped up and sat on the sofa. How do you know her?
+ears,reference,9027,F,ref,9027-00,1,14.4,"And this dirty ass kitchen with all these cats laying on the porch. She's been doing it since before I was born. And uh, when we first started getting them they were $2 a pizza. and now there are six dollars pizza"
+ears,unscripted,9027,F,target,9027-01,1,6.32,"Uh, seafood, of course, because you're at the beach, so you have to. But pizza's my go-to for everything."
+ears,unscripted,9027,F,target,9027-02,1,5.37,labriolas with Isley's chipped ham and Lay's potato chips.
+ears,read,9027,F,target,9027-03,1,11.29,"I always had a value for him. He is a deceiver and a villain. But those tears were pleasant to them both. She conquered her fears, and spoke. Oh, he couldn't overhear me at the door."
+ears,read,9027,F,target,9027-04,1,9.53,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9028,F,ref,9028-00,1,12.27,"seriously the sweetest dog ever. Um, he hates getting baths, so that's really annoying because it's really hard to wash him. Especially because he loves going to the dog park."
+ears,unscripted,9028,F,target,9028-01,1,10.47,off leash down there since um i mean it's it's a dog beach nobody cares as long as you clean up after them. My parents dog loves to play in the water there she likes whenever
+ears,unscripted,9028,F,target,9028-02,1,8.6,"something that's just like so calming about going to the beach. Um, you just, I mean, maybe it's because I'm on vacation every time I go there, but"
+ears,unscripted,9028,F,target,9028-03,1,5.83,you just get to go there and lay in the sun and not do anything until you get really bad sunburn because
+ears,unscripted,9028,F,target,9028-04,1,7.02,"But I will, I would rather it was like 80 to 90 degrees and I could just lay on the beach all day and fry myself and"
+ears,read,9028,F,target,9028-05,1,11.96,Some have accepted it as a miracle without physical explanation. To the Hebrews it was a token that there would be no more universal floods. The Greeks used to imagine that it was a sign from the gods to foretell war or heavy rain.
+ears,read,9028,F,target,9028-06,1,10.45,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9029,F,ref,9029-00,1,11.63,I was actually really good at this stuff. So now every time for holidays I gotta do decorations galore.
+ears,unscripted,9029,F,target,9029-01,1,7.86,and I have this little tiny bench and I did like fake snow and that stuff on the bottom and then I also do these snow sheets and I put
+ears,unscripted,9029,F,target,9029-02,1,9.28,"not completed because I got to figure out and watch a video on how to make bows because I want them to look Nice, and I don't want to just like stick something on there"
+ears,unscripted,9029,F,target,9029-03,1,8.27,"two little trees with a bench and then a snowman and then I also am uh, stacking up a bunch of"
+ears,unscripted,9029,F,target,9029-04,1,9.96,modge podge on it and I'll do the like iridescent like snow sprinkle flakes and all that stuff on it and I glue it onto my wall
+ears,read,9029,F,target,9029-05,1,11.67,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9029,F,target,9029-06,1,12.1,"The lawyer was right about that. You are fond of fighting. Every word is so deep. So you were never in London before? Death is now, perhaps, striking a fourth blow."
+ears,reference,9030,F,ref,9030-00,1,13.03,"I've been to Miami twice now so this will be my third time. We're going for my daughter's birthday. So she's bringing a friend, her sister's coming. Her sister's bringing a friend. So nice little girls trip."
+ears,unscripted,9030,F,target,9030-01,1,5.6,Yeah it's easier. less work none of the bosses are there yeah
+ears,unscripted,9030,F,target,9030-02,1,7.02,"Yeah. I'm Ocean City. Me and my daughter did it like a couple. I used to do it like every summer,"
+ears,unscripted,9030,F,target,9030-03,1,5.81,usually just hang around the house clean up if I need to do anything my kids want to do
+ears,unscripted,9030,F,target,9030-04,1,5.45,Definitely night off. I work nights turns so I guess it just is I'm used to it.
+ears,read,9030,F,target,9030-05,1,11.14,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9030,F,target,9030-06,1,13.41,"The lawyer was right about that. You are fond of fighting. Every word is so deep. So you were never in London before? Death is now, perhaps, striking a fourth blow."
+ears,reference,9031,M,ref,9031-00,1,11.88,"which is something that really appeals to me because I really enjoy writing like plays and stuff. But it's great in setups and then payoffs, which is the idea of like, you know, you're setting up this"
+ears,unscripted,9031,M,target,9031-01,1,7.09,"Deadpool. He was in Deadpool 2. He was also the writer. And then, well, the writer actually, that's an interesting point. Cause now Deadpool 3,"
+ears,unscripted,9031,M,target,9031-02,1,9.84,then That would breach the strike which also has problems for the acting I don't know how we got into acting without writing and then if they're both on strike
+ears,unscripted,9031,M,target,9031-03,1,10.16,And then they were filming Deadpool 3 and Ryan Reynolds wasn't allowed to make like improv bits because it would technically count as writing and
+ears,unscripted,9031,M,target,9031-04,1,6.36,and he had a three-second cameo in Deadpool 2 because the joke was like what if we got a big-name actor
+ears,read,9031,M,target,9031-05,1,9.62,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9031,M,target,9031-06,1,8.39,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9032,F,ref,9032-00,1,11.45,"They still believe and, you know, my kids are grown so, you know, them not believing kind of really takes the fun out of it. So you know, they sit on Santa's lap"
+ears,unscripted,9032,F,target,9032-01,1,8.82,you know if one person out of 50 listens to that and becomes successful and listens in school it's free education I went to a public school
+ears,unscripted,9032,F,target,9032-02,1,6.97,the time no one's gonna listen to you hopefully there's like I said one in 50 but it's hard to get through to
+ears,unscripted,9032,F,target,9032-03,1,10.32,know what happens is you don't look at your future and realize that the decisions that you made are going to come out in your future but
+ears,unscripted,9032,F,target,9032-04,1,6.34,but I was selfishly making my decision for myself. I would never want to be that
+ears,read,9032,F,target,9032-05,1,11.11,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9032,F,target,9032-06,1,11.34,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9033,F,ref,9033-00,1,11.46,item and then when they unwrap it and see what it is they're very disappointed and want to switch back with the person that they took it from.
+ears,unscripted,9033,F,target,9033-01,1,6.12,"I always have hummus, so I put that down to kind of hold it all together."
+ears,unscripted,9033,F,target,9033-02,1,9.8,"And even if there aren't enough herbs in the dressing, you can add extra herbs, a shake here or there. but that's the secret ingredient"
+ears,unscripted,9033,F,target,9033-03,1,6.48,like to use fresh ingredients. So probably one of the
+ears,unscripted,9033,F,target,9033-04,1,6.67,I have good intentions. I pick books up at stores. I have a bookshelf
+ears,read,9033,F,target,9033-05,1,12.87,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9033,F,target,9033-06,1,13.62,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9034,F,ref,9034-00,1,12.7,memorable occasions for people because what I do is I find old pictures because I've had a camera since I was in second grade. So I take old pictures from
+ears,unscripted,9034,F,target,9034-01,1,7.96,"cow logs, corn flakes, or any type of corn flakes, but it's butterscotch, corn flakes, and peanut butter."
+ears,unscripted,9034,F,target,9034-02,1,10.88,"The other baking, I do little cakes like I'll do little Christmas cakes and holiday cakes like"
+ears,unscripted,9034,F,target,9034-03,1,6.1,And I mix that all together and then I let it set and then I roll them dip them in chocolate but
+ears,unscripted,9034,F,target,9034-04,1,10.12,"cooker, and I melt the peanut butter and the butterscotch chips together, and then I keep adding corn flakes. And then I just lay them out on parchment paper, and"
+ears,read,9034,F,target,9034-05,1,13.88,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9034,F,target,9034-06,1,12.51,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9035,F,ref,9035-00,1,13.68,And then touch and proprioception is the other ascending tract. These are called afferent fibers meaning they are going towards the central nervous system. and the central nervous system contains your brain and spinal cord.
+ears,unscripted,9035,F,target,9035-01,1,9.32,for planning and impulse control. Maybe you've heard before that your brain isn't fully developed until a certain age
+ears,unscripted,9035,F,target,9035-02,1,9.97,central nervous system and the other is just leaving. So now let's talk about the brain. So I mentioned the cortex so you have five major lobes.
+ears,unscripted,9035,F,target,9035-03,1,10.42,somatic sensation is behind the central sulcus or posterior and all motor is before the central circus or anterior.
+ears,unscripted,9035,F,target,9035-04,1,8.35,"And then you have the thoracic, which is the next level down, gonna be basically your back and your trunk. And then"
+ears,read,9035,F,target,9035-05,1,11.54,"The lawyer was right about that. You are fond of fighting. Every word is so deep. So you were never in London before? Death is now, perhaps, striking a fourth blow."
+ears,read,9035,F,target,9035-06,1,8.42,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9036,F,ref,9036-00,1,11.13,"I'm not the biggest fan of old movies, but I do like new movies. So I saw The Batman and it's like,"
+ears,unscripted,9036,F,target,9036-01,1,5.97,alright you guys are all just superheroes like where's the underdog where is the regular person who
+ears,unscripted,9036,F,target,9036-02,1,10.81,and then just starts beating up people on the street cuz they doing wrong things. I prefer DC. They're much more relatable.
+ears,unscripted,9036,F,target,9036-03,1,9.09,wonder why specifically out of all the comic books like America focuses on like Superman and Batman the most.
+ears,unscripted,9036,F,target,9036-04,1,8.99,really Marvel like Marvel's too perfect it's like Superman it's like they all have these un these godly powers and then they're all fighting each other and I'm like
+ears,read,9036,F,target,9036-05,1,12.71,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9036,F,target,9036-06,1,14.07,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9037,F,ref,9037-00,1,12.04,it's more open and you don't have neighbors sitting on top of you. You have neighbors down the street that you see once a day. You don't hear them yelling at their kids. You don't hear their dogs barking.
+ears,unscripted,9037,F,target,9037-01,1,6.29,"I get so much done in the two hours I'm awake by myself than I do the entire day,"
+ears,unscripted,9037,F,target,9037-02,1,5.62,"Night out, I don't think I've ever even been in night out before. I could stay up"
+ears,unscripted,9037,F,target,9037-03,1,8.92,"up in the morning, like this morning I got up at six. I was able to clean the house, clean the bathroom. I put the dishes away, took a shower,"
+ears,unscripted,9037,F,target,9037-04,1,7.04,"I was by myself and it was nice and quiet. There was no one bothering me, asking me for food. It's just, it's like,"
+ears,read,9037,F,target,9037-05,1,10.7,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9037,F,target,9037-06,1,11.63,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9038,M,ref,9038-00,1,13.47,that's his jam. He has coffee every day very very basic and he's like he's like he always feels like there's meant to be something more right something more and Then one day he sees this girl
+ears,unscripted,9038,M,target,9038-01,1,6.11,"Also, I just like orange juice a lot. So that too and vodka gets me drunk. So it makes sense. You know, it's adding up"
+ears,unscripted,9038,M,target,9038-02,1,7.97,So that's lots of fun. And then after ceramics I had dinner
+ears,unscripted,9038,M,target,9038-03,1,6.42,"And then I went to this pottery class or like ceramics class, which was amazing made some ornaments"
+ears,unscripted,9038,M,target,9038-04,1,9.2,"And I got some books that I have to read. I don't know when I'm going to have time to read them, but I'm looking forward to reading those. And I feel like"
+ears,read,9038,M,target,9038-05,1,10.54,"The lawyer was right about that. You are fond of fighting. Every word is so deep. So you were never in London before? Death is now, perhaps, striking a fourth blow."
+ears,read,9038,M,target,9038-06,1,8.58,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9039,M,ref,9039-00,1,12.44,After the crisis of emissions and fuel not being as widely available or affordable was starting to subside by the mid to late 80s the Corvette started getting a better engine.
+ears,unscripted,9039,M,target,9039-01,1,8.9,The next most powerful thing you could find would have been I believe Mercedes AMG C63 which was still down by about 100 horsepower.
+ears,unscripted,9039,M,target,9039-02,1,7.92,Now for 2006 this was insane. There were no other cars that could touch that kind of power and performance in
+ears,unscripted,9039,M,target,9039-03,1,8.45,and it was just a slightly better version in all aspects compared to the C5. It got an LS2 engine that was a 6.0L instead of a 5.7L.
+ears,unscripted,9039,M,target,9039-04,1,10.97,truly amazing what you could get with a factory warranty and all. As the Z06 started dominating every racetrack in the world it started dominating highways too.
+ears,read,9039,M,target,9039-05,1,9.81,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9039,M,target,9039-06,1,10.67,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9040,M,ref,9040-00,1,13.89,"had started about my sophomore year in college. At that time though, I wasn't really like super committed or anything. I started when I was here at home during winter break. So"
+ears,unscripted,9040,M,target,9040-01,1,8.89,"February, March day. It's like 29 degrees outside. It was like a Sunday morning so the night before I was kind of like"
+ears,unscripted,9040,M,target,9040-02,1,9.22,"He's a bit older than me like about 10 years older than me but I went to like school with his younger brother, but"
+ears,unscripted,9040,M,target,9040-03,1,8.24,"I didn't have any of that, so wouldn't really be able to climb without any of that just for the sake of safety. But on like a"
+ears,unscripted,9040,M,target,9040-04,1,9.97,"walk out with a pair of jeans on, like UGG booties with no socks, I have like T-shirt on and like this huge puffer jacket. I was"
+ears,read,9040,M,target,9040-05,1,10.51,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9040,M,target,9040-06,1,10.17,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9041,F,ref,9041-00,1,12.19,"I mean I have both. There's really no comparison. It's just one's a little bit newer, a little bit faster. The PS5, it has more"
+ears,unscripted,9041,F,target,9041-01,1,9.87,"would I wanna drive one day? Like, when you know, like, my car, cause I don't wanna like, show people that I have money I'd rather just show you like, within like, the things that I have. So"
+ears,unscripted,9041,F,target,9041-02,1,8.9,"I would be personally, if I didn't have everything in disc, I wouldn't mind it online, but at the same time, I do."
+ears,unscripted,9041,F,target,9041-03,1,5.53,"We'll play it again because we have a ps3 still so we have ps3 games So if I wanna play those games,"
+ears,unscripted,9041,F,target,9041-04,1,9.53,a McLaren and once I made like my first sale and like real estate like big sale I was gonna get like a custom G-Wagen
+ears,read,9041,F,target,9041-05,1,10.83,"I never could guess a riddle in my life. The expression of her face was cold. Besides, what on earth could happen to you? Allow me to give you a piece of advice. This must be stopped at once."
+ears,read,9041,F,target,9041-06,1,10.62,"I always had a value for him. He is a deceiver and a villain. But those tears were pleasant to them both. She conquered her fears, and spoke. Oh, he couldn't overhear me at the door."
+ears,reference,9042,M,ref,9042-00,1,11.44,"think that's very interesting, you know, just creating shorts, creating posts on social media, you know, promoting stuff. I feel like that's pretty nice. And you know,"
+ears,unscripted,9042,M,target,9042-01,1,10.23,"I mean you have the time to make these really good meals, you might as well make them, you can make like a huge bowl and have like food for the next 4 days and that feeling is just super nice to not have to worry about food."
+ears,unscripted,9042,M,target,9042-02,1,8.0,know I think cooking is really an art that's sometimes underappreciated you know because is an essential part of survival.
+ears,unscripted,9042,M,target,9042-03,1,10.65,"And yeah like I also think cooking is very nice, I think you can cook a lot of good meals if you really put yourself up to it."
+ears,unscripted,9042,M,target,9042-04,1,5.38,"So yeah, I mean I'm not really a breakfast guy but I know some people can make killer breakfasts."
+ears,read,9042,M,target,9042-05,1,12.07,"People look, but no one ever finds it. When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow. Throughout the centuries people have explained the rainbow in various ways."
+ears,read,9042,M,target,9042-06,1,9.37,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9043,F,ref,9043-00,1,12.29,"My dentist killed his wife. I know that sounds terrifying, but he was a nice guy when he was in my mouth."
+ears,unscripted,9043,F,target,9043-01,1,7.43,why haven't we done an autopsy now if she didn't do that he probably would have got away no he probably wouldn't have because then he
+ears,unscripted,9043,F,target,9043-02,1,8.2,"and she clearly knew how to handle a gun. Apparently he was like, no more. She shot herself. She just didn't know what she was doing this time. Um,"
+ears,unscripted,9043,F,target,9043-03,1,7.19,"And I'm on a cremator, but her, her sister, like, I guess they were Catholic. So her sister was like, we don't,"
+ears,unscripted,9043,F,target,9043-04,1,6.38,"So then he managed to get back to the States. He was like, oh, well, I don't have time for this."
+ears,read,9043,F,target,9043-05,1,14.02,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9043,F,target,9043-06,1,11.16,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9044,F,ref,9044-00,1,11.31,"I was just really, really shocked at how they each treated each other. Instead of just doing this sport to teach other people that didn't know anything about this sport,"
+ears,unscripted,9044,F,target,9044-01,1,5.89,"And for everyone's birthday, they get to pick their own little trip."
+ears,unscripted,9044,F,target,9044-02,1,5.69,going to be very exciting. there's some places that we have not been and
+ears,unscripted,9044,F,target,9044-03,1,7.26,"So it is just nice to go different places, see different things. I've heard so many things about Bermuda,"
+ears,unscripted,9044,F,target,9044-04,1,10.58,just it's just gonna be so exciting to go to we'll be going to one part in Bermuda and one in the Bahamas
+ears,read,9044,F,target,9044-05,1,10.59,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9044,F,target,9044-06,1,11.47,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9045,F,ref,9045-00,1,13.97,"it's been turning me for a whirlwind. I try to continue reading, but I just have to take those pauses to recap and get myself together due to the sadness and traumatic events."
+ears,unscripted,9045,F,target,9045-01,1,9.6,"meatloaf. It's hard but easy it says, but I just feel like mine just doesn't turn out right."
+ears,unscripted,9045,F,target,9045-02,1,10.81,soaked bread. I know that was another option I saw on the Food Network. But also trying to figure out the perfect sauce because I see people who do ketchup
+ears,unscripted,9045,F,target,9045-03,1,7.15,"Yes, I dibble and dabble. Recently, I've been trying to perfect"
+ears,unscripted,9045,F,target,9045-04,1,5.43,versus gravy. And I just can't pick which one is my favorite so far.
+ears,read,9045,F,target,9045-05,1,13.14,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,read,9045,F,target,9045-06,1,11.33,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9046,M,ref,9046-00,1,12.91,"would say probably I'm more into city life just because it seems like there's a lot more Things to do in and around the city even like the city limits country life, it's just"
+ears,unscripted,9046,M,target,9046-01,1,8.48,"And then before you realize it, you've gone out and you're just fallen and then you're just like, well there's nothing I can do now. Just along for the ride."
+ears,unscripted,9046,M,target,9046-02,1,8.16,I went skydiving in Florida a couple of years ago. And it was
+ears,unscripted,9046,M,target,9046-03,1,8.21,"even in Norway, Finland, Sweden. I would just love to explore that whole part of the world and"
+ears,unscripted,9046,M,target,9046-04,1,9.15,often like at least once a year because she's vacation club and she's got all that fun stuff so and I love it down there it's just a lot of fun
+ears,read,9046,M,target,9046-05,1,12.23,"People look, but no one ever finds it. When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow. Throughout the centuries people have explained the rainbow in various ways."
+ears,read,9046,M,target,9046-06,1,9.37,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9047,F,ref,9047-00,1,12.15,"and I don't understand why they continue to date these people when there's so many other good guys and girls out there, but I think people get stuck and they don't know how to"
+ears,unscripted,9047,F,target,9047-01,1,9.55,"That's why I rarely ever go to see bands. I go out to socialize and talk to people. I listen to music loud, mostly in my car or when I'm cleaning,"
+ears,unscripted,9047,F,target,9047-02,1,7.42,Getting hurt by someone you love is the second reason for most songs There's not a lot of political things out
+ears,unscripted,9047,F,target,9047-03,1,8.14,"There's some music that can't believe is even allowed anymore. I mean there is rap that has the most raunchy, nasty, disgusting lyrics in"
+ears,unscripted,9047,F,target,9047-04,1,5.61,"know there's a heart song, but all I want to do is make love to you. She picks a stranger up in a car"
+ears,read,9047,F,target,9047-05,1,11.94,"I will not stay here. God, we simply must dress the character. Stay, stay, I will go myself. May one ask what it is for. He rushed to the window and opened the movable pane."
+ears,read,9047,F,target,9047-06,1,11.62,"It is, nevertheless, conclusive to my mind. Give this to the countess. It is only a question of a few hours. No, we don't keep a cat. The cool evening air refreshed him."
+ears,reference,9048,F,ref,9048-00,1,14.85,I'm working different jobs. It depends on the day. I have to look at my calendar every day just to see where I'm going. I always said that if I lost my calendar I might as well not even get up in the morning because I'll have no idea where I'm going.
+ears,unscripted,9048,F,target,9048-01,1,7.69,"first year that I retired, I traveled extensively. I was on the road three weeks. I was home for a week."
+ears,unscripted,9048,F,target,9048-02,1,8.8,inexpensive I just pretty much have to pay for meals and any of the sites that I go to see I've been
+ears,unscripted,9048,F,target,9048-03,1,10.18,"Then I'd get back out on the road for another three weeks. Come home for a week, you know, do my laundry, do my, you know,"
+ears,unscripted,9048,F,target,9048-04,1,10.6,"I make pretty decent money at it, but it's just a lot of running around going from here to there but it's all 1099 jobs so again"
+ears,read,9048,F,target,9048-05,1,12.67,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,read,9048,F,target,9048-06,1,10.91,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9049,M,ref,9049-00,1,11.79,"So we got through all this process. We get the flight down there. We get to Florida. And it was immaculate. I don't know if you've ever been on a cruise before. If you've ever been on one, it's definitely worth the trip. The trip was a three-day cruise"
+ears,unscripted,9049,M,target,9049-01,1,6.33,That sounds like a beautiful idea. And the ambiance of this place is just immaculate. And so
+ears,unscripted,9049,M,target,9049-02,1,9.01,"Why don't you give us the ring? And then when you guys come in, we're going to put it on our plate under a napkin. And we go to put our napkin on her lap, she'll pick it up and see the ring. And I'm like, that is absolutely perfect."
+ears,unscripted,9049,M,target,9049-03,1,7.68,"She was more than happy than anything else. The entire restaurant clapped. Best decision of my life so far. That was actually a really good idea. However,"
+ears,unscripted,9049,M,target,9049-04,1,8.21,"And then we got all dressed up, went upstairs to get dinner and we walked in, exactly what happened, what they said."
+ears,read,9049,M,target,9049-05,1,10.58,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9049,M,target,9049-06,1,11.56,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,reference,9050,F,ref,9050-00,1,13.11,"dishes and there's cleaning supplies. Well, you know, we're gonna have to use some of that anyway. And oh, let's see, oh clothing and bedding and pillows and towels and sheets and"
+ears,unscripted,9050,F,target,9050-01,1,10.32,"in the summertime and early fall, I have a friend who's trying to sell a house closer to the main city suburb"
+ears,unscripted,9050,F,target,9050-02,1,5.26,"don't know what they're going to do with that other house. It's going to be spring, I'm sure. Summer maybe.ady."
+ears,unscripted,9050,F,target,9050-03,1,8.56,"on his mind and on his plate, and he doesn't need to be dealing with this house. But I have nothing to do with it. I'm just a friend who's trying to help out."
+ears,unscripted,9050,F,target,9050-04,1,6.81,"know how dangerous it is to have a house just sitting abandoned for a long period of time. Plus, he's got a lot of other stuff"
+ears,read,9050,F,target,9050-05,1,8.29,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9050,F,target,9050-06,1,11.27,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,reference,9051,F,ref,9051-00,1,13.17,surprised me with this little kitten. And she was probably about five weeks old. A feral barn kitten that was caught
+ears,unscripted,9051,F,target,9051-01,1,9.58,she also talks Constantly to the point where it's really really annoying like non-stop
+ears,unscripted,9051,F,target,9051-02,1,6.7,living room but just this past month she has been coming around where she's
+ears,unscripted,9051,F,target,9051-03,1,6.58,okay with each other there's definitely no fighting but they're not cuddled up on the cat
+ears,unscripted,9051,F,target,9051-04,1,8.02,if it gets lost that I can just go ahead and order another six pack. And
+ears,read,9051,F,target,9051-05,1,12.43,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,read,9051,F,target,9051-06,1,11.89,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9052,F,ref,9052-00,1,12.6,I'm excited to go to a lot of places. there are a lot of places I want to go. I've not been outside of the country. So it's definitely something I want to do. I do have to get my passport first.
+ears,unscripted,9052,F,target,9052-01,1,9.72,seen the pictures I've seen are pretty. I really just want to see the world. I think it'd be a waste not to get outside of
+ears,unscripted,9052,F,target,9052-02,1,6.27,"I want to see the way the rest of the world lives, different places, because nowhere else is like this."
+ears,unscripted,9052,F,target,9052-03,1,9.04,Maybe I'm making that up. I could be making that up. I don't know. But it's a giant waterfall. That's pretty. And rainbows.
+ears,unscripted,9052,F,target,9052-04,1,5.54,I think I mean I've seen pictures I've never seen it in person but from the pictures I've seen it's beautiful
+ears,read,9052,F,target,9052-05,1,9.47,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9052,F,target,9052-06,1,9.81,Your sister is given to government. Water was being sprinkled on his face. The clumsy things are dear. He jumped up and sat on the sofa. How do you know her?
+ears,reference,9053,F,ref,9053-00,1,13.37,"are four total in the household. Uh, the first, the oldest one's name is Cheddar. Uh, he's a big ginger cat. and I got him when he was just a little kitten,"
+ears,unscripted,9053,F,target,9053-01,1,6.62,"They're much higher than the other two, but they're both very cuddly, which is nice."
+ears,unscripted,9053,F,target,9053-02,1,7.54,"But they're both super sweet, and they'll come sleep in my bed or my sister's bed with us,"
+ears,unscripted,9053,F,target,9053-03,1,6.79,"so they both like to explore the backyard a little bit, um, they can only do so"
+ears,unscripted,9053,F,target,9053-04,1,6.32,He is also the most adventurous. He likes to go out in the backyard.
+ears,read,9053,F,target,9053-05,1,10.02,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9053,F,target,9053-06,1,12.18,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9054,M,ref,9054-00,1,8.08,"well see what I'm gonna do today, I Got up quite early. I had it had to run out of the day start take my dog out of five in the morning"
+ears,unscripted,9054,M,target,9054-01,1,10.93,"Yeah, they're all interesting I guess you know in particular I do a lot of detailed metal work Yeah, I do a lot of custom woodwork"
+ears,unscripted,9054,M,target,9054-02,1,5.38,"Yeah, I gotta get my car fixed. Gotta get my dump truck"
+ears,unscripted,9054,M,target,9054-03,1,5.58,"Every year people are saying it's going to be a bad winter, but they seem to be getting less,"
+ears,unscripted,9054,M,target,9054-04,1,6.29,"Yeah, I just, now I know what kind of ballpark is playing in this."
+ears,read,9054,M,target,9054-05,1,9.56,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9054,M,target,9054-06,1,10.92,"People look, but no one ever finds it. When a man looks for something beyond his reach, his friends say he is looking for the pot of gold at the end of the rainbow. Throughout the centuries people have explained the rainbow in various ways."
+ears,reference,9055,F,ref,9055-00,1,11.26,"do things outside, but as I've gotten older I truly enjoy the fall a little bit more. The summer weather gets to me and in the fall"
+ears,unscripted,9055,F,target,9055-01,1,6.28,I like to swim. I think you should be a strong swimmer if you consider kayaking.
+ears,unscripted,9055,F,target,9055-02,1,10.56,"a good guide, it's not as dangerous as might think it is. I enjoy kayaking the most in any as for any water sport."
+ears,unscripted,9055,F,target,9055-03,1,5.61,then it's fun at sunset as well but you have to get out of there before it gets dark in most
+ears,unscripted,9055,F,target,9055-04,1,6.51,I found that I didn't go as much as I do when I have a truck because it's easy to just throw
+ears,read,9055,F,target,9055-05,1,9.96,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9055,F,target,9055-06,1,10.61,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9056,F,ref,9056-00,1,13.08,like the the whole groundhog thing I think that's a little peculiar unfortunate for the groundhog but my hopes are high that that tradition will change.
+ears,unscripted,9056,F,target,9056-01,1,8.36,"is, you know, it's like where more people I know are and then there's also Boston and that's kind"
+ears,unscripted,9056,F,target,9056-02,1,8.59,I like meeting people who speak very different languages and learning about it. but when I was in France it also...
+ears,unscripted,9056,F,target,9056-03,1,9.87,"I don't really like to be on vacation for that long. So if I were to travel, it'd be nice to go and travel for work or for school or something."
+ears,unscripted,9056,F,target,9056-04,1,6.0,and I really liked going places where people spoke very different
+ears,read,9056,F,target,9056-05,1,12.21,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,read,9056,F,target,9056-06,1,13.17,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9057,M,ref,9057-00,1,13.51,It was a race between the Seahawks the Saints and the Packers All three teams actually won and the Packers ended up getting that seventh seed So they'll go to Dallas on
+ears,unscripted,9057,M,target,9057-01,1,10.45,"Bills have looked pretty good. Allen, yes, he's been throwing an interception a game, but that's just what you're gonna get. He's a ballsy quarterback. You"
+ears,unscripted,9057,M,target,9057-02,1,5.55,"both teams are gonna just run the ball. If most of it's healthy and A-Chain's healthy,"
+ears,unscripted,9057,M,target,9057-03,1,8.82,It is Tyree Kill's revenge game too which is unfortunate because I don't think they'll be passing the ball much with negative 30.
+ears,unscripted,9057,M,target,9057-04,1,6.65,Taylor Swift's tour. He's been horrible since then. It's really gonna be an interesting game.
+ears,read,9057,M,target,9057-05,1,9.11,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9057,M,target,9057-06,1,9.0,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9058,F,ref,9058-00,1,11.74,It's impossible to resist them. And then it's still sunny but it's not overwhelmingly hot like the summer is because sometimes that's honestly impossible to deal with.
+ears,unscripted,9058,F,target,9058-01,1,10.92,"before 7 o'clock every day. Um, normally a lot earlier. Today was seven, that's why seven is in my head. Um, but normally it's like six, sometimes it's"
+ears,unscripted,9058,F,target,9058-02,1,11.0,maybe I have an astigmatism slightly or not. I don't really know. I've never looked into it that much but it seems like that might be the case all the lights the car lights the street lights etc just kind of like
+ears,unscripted,9058,F,target,9058-03,1,10.78,"five, when the, uh, weather, not weather change, but the time change happened. Oh man, I was happy if I got to wake up at five. Um,"
+ears,unscripted,9058,F,target,9058-04,1,5.85,am absolutely a morning person. I cannot hang at night.
+ears,read,9058,F,target,9058-05,1,11.99,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,read,9058,F,target,9058-06,1,10.52,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9059,F,ref,9059-00,1,11.14,"I've been drinking coffee for a long time. Probably longer than I should have. Um, because, you know, I"
+ears,unscripted,9059,F,target,9059-01,1,8.6,"not just giving them a coffee, but you're really giving them like a really good experience, and you're making them feel welcomed and happy."
+ears,unscripted,9059,F,target,9059-02,1,5.39,I do like oat milk a lot. That's probably my favorite non-dairy milk. I think it tastes the best.
+ears,unscripted,9059,F,target,9059-03,1,5.62,"different milk too. Um, like there's almond milk, oat milk, soy milk,"
+ears,unscripted,9059,F,target,9059-04,1,5.69,be the worst one for you. I think that it has a higher
+ears,read,9059,F,target,9059-05,1,13.45,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,read,9059,F,target,9059-06,1,10.06,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9060,M,ref,9060-00,1,13.14,"I've been doing that for a little bit over three years. I have a blue belt and I also love recovery. So like sauna, massage therapy."
+ears,unscripted,9060,M,target,9060-01,1,5.41,a few years before I started jujitsu. And that kind of bothers me a little sometimes. But
+ears,unscripted,9060,M,target,9060-02,1,5.51,"it comes to injuries at jiu-jitsu, the worst thing I've had is like a rib injury."
+ears,unscripted,9060,M,target,9060-03,1,10.15,"pushed down on my chest and it was like this loud sound. And he thought he tore my gi, which is the uniform. It's a really thick fabric. To tear it, that would have to be super loud."
+ears,unscripted,9060,M,target,9060-04,1,10.21,"in it. It's still, I still have a lot of tension in my ribs and stuff sometimes, cause I'm kind of a little bit on the smaller side. A lot of people are a little,"
+ears,read,9060,M,target,9060-05,1,10.21,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9060,M,target,9060-06,1,11.37,"The lawyer was right about that. You are fond of fighting. Every word is so deep. So you were never in London before? Death is now, perhaps, striking a fourth blow."
+ears,reference,9061,F,ref,9061-00,1,12.04,-hour sitcoms. I watch a lot of the reruns. My favorites are The Big Bang's theory. I love old friends shows.
+ears,unscripted,9061,F,target,9061-01,1,7.76,dead walkers who come and they're going to take over the world there's really no way of killing them but
+ears,unscripted,9061,F,target,9061-02,1,7.56,were hooked well it's it's based on I don't know how to describe it
+ears,unscripted,9061,F,target,9061-03,1,9.81,was it the third episode I think it was the third episode or the second in the in the first series or
+ears,unscripted,9061,F,target,9061-04,1,7.12,"Like I said, it never interested me. I never watched it while it was on but"
+ears,read,9061,F,target,9061-05,1,12.9,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9061,F,target,9061-06,1,11.66,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,reference,9062,F,ref,9062-00,1,13.08,"Me, I'm just trying to think really quick. Like yeah, I mean I guess I could talk about video games. Okay I'll just start talking about it. Okay so people are getting back into Fortnite."
+ears,unscripted,9062,F,target,9062-01,1,9.41,"compassionate. And And it's a very heartfelt series because it talks about friendship, found family, because Harry doesn't really have a family, and"
+ears,unscripted,9062,F,target,9062-02,1,6.34,"he's having a great life. Well then he realizes that some evil strange man wants to kill him, and he's only 11."
+ears,unscripted,9062,F,target,9062-03,1,9.9,"that when Harry was a small child, his world was taken over by this evil wizard and he comes to kill Harry and"
+ears,unscripted,9062,F,target,9062-04,1,9.48,in general before the writer became an absolute asshole the series was awesome and I loved it. So yeah I'm just rereading that right
+ears,read,9062,F,target,9062-05,1,10.53,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9062,F,target,9062-06,1,11.6,"I always had a value for him. He is a deceiver and a villain. But those tears were pleasant to them both. She conquered her fears, and spoke. Oh, he couldn't overhear me at the door."
+ears,reference,9063,F,ref,9063-00,1,12.34,"from my family. It took a couple years, um, my husband, his mother, um, has always made fantastic collard greens, um, and we kept trying to crack her recipe"
+ears,unscripted,9063,F,target,9063-01,1,9.3,So pretty much she just cleaned and cut up a bunch of leafy collard greens and threw them in a pot
+ears,unscripted,9063,F,target,9063-02,1,10.84,"mine did and they did not taste like mine, so I started asking her, you know, what did you put in them and She didn't use like half of the ingredients that I used so"
+ears,unscripted,9063,F,target,9063-03,1,6.73,You know you're just telling them. It's a little of this and you know a handful of this and a pinch of this and
+ears,unscripted,9063,F,target,9063-04,1,6.65,You'll know it's done when it looks right you know when it When it looks the way mine looks
+ears,read,9063,F,target,9063-05,1,13.68,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,read,9063,F,target,9063-06,1,10.91,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9064,F,ref,9064-00,1,12.83,big white fluffy they're like Russia from Russia you know they can be out they love when it's cold she can't get her in. Hours and hours she'll lay in the snow.
+ears,unscripted,9064,F,target,9064-01,1,6.5,"Yeah, I mean I don't lose any sleep over it you know but I think enough's enough."
+ears,unscripted,9064,F,target,9064-02,1,8.93,"I don't think this team is like, you know, I grew up with Heinz Ward and and Paula Malou and I mean they were just so fun to watch. It's just it's just"
+ears,unscripted,9064,F,target,9064-03,1,5.48,"Yeah, my husband's scry, the whole game he's yelling."
+ears,unscripted,9064,F,target,9064-04,1,5.33,"Yeah, it was fun but I mean I bought that I guess you know He's getting it from every which end."
+ears,read,9064,F,target,9064-05,1,10.64,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9064,F,target,9064-06,1,9.57,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9065,M,ref,9065-00,1,12.52,a small solid propellant rocket motor that could be used for hobby use. It was a black powder motor. It was compressed gunpowder basically.
+ears,unscripted,9065,M,target,9065-01,1,7.05,"California, PA. There's a landowner down there that gives us permission to use some vacant"
+ears,unscripted,9065,M,target,9065-02,1,7.39,"Oh, my daughter brought me a rocket kit. And that was,"
+ears,unscripted,9065,M,target,9065-03,1,9.24,"rocket clubs. One club has a field up in Grove City. We use a farm, a big dairy farm up there."
+ears,unscripted,9065,M,target,9065-04,1,6.28,"I've been able to get up to my level 2 certification. and that's about as far as I really want to go, because"
+ears,read,9065,M,target,9065-05,1,13.45,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9065,M,target,9065-06,1,13.21,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,reference,9066,F,ref,9066-00,1,14.26,So you just take your 180 grit nail file very lightly and go over the entire surface of the nail. And then you push the cuticle back when you're finished with that. And you want to take your time and make sure that you get all that dead skin
+ears,unscripted,9066,F,target,9066-01,1,8.76,the nail bed. So you want to blend that line in and get it nice and smooth and almost invisible. You'll be amazed at how it kind of just
+ears,unscripted,9066,F,target,9066-02,1,5.56,dehydrator. It is also it will melt that nail tip a little bit. So you
+ears,unscripted,9066,F,target,9066-03,1,7.45,we're gonna dust that off really well. I like to use one of those little baby suction things that
+ears,unscripted,9066,F,target,9066-04,1,5.56,"But first, we just have to make sure that we get all the dust and everything off that nail plate again to"
+ears,read,9066,F,target,9066-05,1,9.71,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9066,F,target,9066-06,1,12.71,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9067,F,ref,9067-00,1,14.57,"favorite book of all time. So I'm into fictional books. I've read books from different authors and my favorite one personally is Leigh Bardugo. I really like her books, especially a sequel of her books called"
+ears,unscripted,9067,F,target,9067-01,1,6.4,"how, what things they have done in the past and how they have become the person they are at the moment."
+ears,read,9067,F,target,9067-02,1,8.94,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9067,F,target,9067-03,1,11.85,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,reference,9068,F,ref,9068-00,1,12.7,out in Paris for like two nights and then my one friend and I we kind of ventured off and went to Switzerland to do a ton of hiking and it was probably the coolest place I've ever been it was absolutely gorgeous
+ears,unscripted,9068,F,target,9068-01,1,9.83,and I start to get really sweaty and overheated so I think spring is like a really happy medium and it's always just everybody switches from like the
+ears,unscripted,9068,F,target,9068-02,1,9.8,"would say that my favorite season is probably the springtime. It's always nice after like being stuck in the winter, especially the"
+ears,unscripted,9068,F,target,9068-03,1,7.48,"yeah, I guess winter definitely has its perks. I think it's fun and Christmas time is awesome, but I always wanted to be really good at skiing,"
+ears,unscripted,9068,F,target,9068-04,1,8.21,Seasonal depression into like I don't know starts to feel very hopeful everyone's just so glad to be getting out of the winter and
+ears,read,9068,F,target,9068-05,1,9.58,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9068,F,target,9068-06,1,9.61,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9069,F,ref,9069-00,1,13.85,bell rings and I'm running down the hall and I tripped and fell in the middle of the hallway And I had never been so embarrassed in my entire life because it was course I
+ears,unscripted,9069,F,target,9069-01,1,5.44,"I applied for this place where I work, it was actually"
+ears,unscripted,9069,F,target,9069-02,1,5.66,So never in a million years as applying for a job through a TEP agency
+ears,unscripted,9069,F,target,9069-03,1,7.74,"You know, or it's or it's time to retire. It's funny because when I started 30 years ago in my department,"
+ears,unscripted,9069,F,target,9069-04,1,10.81,"the past 18 and a half years. So when 2020 hit, it really didn't affect my day-to-day life"
+ears,read,9069,F,target,9069-05,1,11.78,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9069,F,target,9069-06,1,12.49,Your sister is given to government. Water was being sprinkled on his face. The clumsy things are dear. He jumped up and sat on the sofa. How do you know her?
+ears,reference,9070,F,ref,9070-00,1,9.72,counting down the days until it opens because she just can't wait to go to this new place to eat. We also do a lot of crafting.
+ears,unscripted,9070,F,target,9070-01,1,11.01,"coming up with new ideas of what we want to do planning making shopping lists. if we need to go out and buy some things, going and doing the shopping,"
+ears,unscripted,9070,F,target,9070-02,1,10.04,"It's mostly going out to eat. She's not really into baking or cooking, although we do that every now and again, but it's mostly us going out to eat. And"
+ears,unscripted,9070,F,target,9070-03,1,10.62,and we just really have a good time. I think she loves being able to have that stimulation and that companionship.
+ears,unscripted,9070,F,target,9070-04,1,8.0,"Otherwise, she just gets bored. She doesn't really have a lot of skills to kind of be functional in the world. So"
+ears,read,9070,F,target,9070-05,1,13.85,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9070,F,target,9070-06,1,13.59,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9071,M,ref,9071-00,1,12.13,famous saying that the world is an oyster because that saying does not make any sense. And yeah I just talked about that but I won't talk about that today because
+ears,unscripted,9071,M,target,9071-01,1,9.76,just every person in the world felt like 15 years ago when they were coming out for the first time and Now I am like 23 24 or something like that
+ears,unscripted,9071,M,target,9071-02,1,6.29,"whatever, probably like rum or something every single day and just surviving. What"
+ears,unscripted,9071,M,target,9071-03,1,10.62,Dafoe. Which it's just funny how these two kind of came together and made this super strange movie that is so far from
+ears,unscripted,9071,M,target,9071-04,1,9.46,"a surprise. He was in Twilight, which I think everybody knows him from Twilight, but I feel like most people probably didn't know that he was actually,"
+ears,read,9071,M,target,9071-05,1,10.68,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9071,M,target,9071-06,1,11.25,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9072,P,ref,9072-00,1,13.04,"partner and then my brother's fiance recommended that I watch is called American Nightmare. So, this is a four-part docu-series and"
+ears,unscripted,9072,P,target,9072-01,1,5.49,"Mexico, US and so that's a whole like conspiracy in itself"
+ears,unscripted,9072,P,target,9072-02,1,6.33,"So I'm just, in general, I'm just into like nonfiction"
+ears,unscripted,9072,P,target,9072-03,1,10.99,cool because it kind is a big history lesson it starts off with because it takes like former DEA agent
+ears,unscripted,9072,P,target,9072-04,1,10.42,I think 15 years he was working in all of these different positions getting moved around as the cartels
+ears,read,9072,P,target,9072-05,1,10.16,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9072,P,target,9072-06,1,10.88,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9073,F,ref,9073-00,1,11.66,when I was traveling and I was a bit dehydrated and the lady on the plane apparently could not
+ears,unscripted,9073,F,target,9073-01,1,7.35,So this is really new for me. Like all my relationships are really peaceful and I'm very happy with my life right now. Like
+ears,unscripted,9073,F,target,9073-02,1,8.53,"made a best friend, which is very interesting because I haven't had like,"
+ears,unscripted,9073,F,target,9073-03,1,5.65,She's very smart with her spending. I'm trying to learn from her because I definitely want some wealth
+ears,unscripted,9073,F,target,9073-04,1,5.28,Don't work out more than five days a week. Oh! I recently
+ears,read,9073,F,target,9073-05,1,10.82,"It is, nevertheless, conclusive to my mind. Give this to the countess. It is only a question of a few hours. No, we don't keep a cat. The cool evening air refreshed him."
+ears,read,9073,F,target,9073-06,1,7.89,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9074,M,ref,9074-00,1,12.8,"this is within the same major. So I don't, I feel like that just shows there's no oversight into curriculum development. You know, one of those classes is taught by the department head. So she should be aware,"
+ears,unscripted,9074,M,target,9074-01,1,6.15,"we've changed a similar amount where like us getting a zero and then other groups getting hundreds,"
+ears,unscripted,9074,M,target,9074-02,1,9.07,it was just kind of absurd. And so then I've got testimonies from somebody in each group also saying we only changed
+ears,unscripted,9074,M,target,9074-03,1,7.98,like kind of gets me going. I think it's really fun to do this. So right now I'm just drafting a
+ears,unscripted,9074,M,target,9074-04,1,9.18,"like, I don't know, this kind of behavior from somebody in the department, like so high up in the department, I think is just like"
+ears,read,9074,M,target,9074-05,1,10.77,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9074,M,target,9074-06,1,11.47,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9075,F,ref,9075-00,1,11.26,"Stay at home traveler. And recently I just came back from Turks and Caicos, Bahamas, and Half Moon Cay."
+ears,unscripted,9075,F,target,9075-01,1,10.66,"and I don't know. I don't have kids so I'm just out here young and tired, let them I'm"
+ears,unscripted,9075,F,target,9075-02,1,5.7,"Not heavy on fish, but I like seafood. But like when it comes to fish in general, I'm not really big on fish."
+ears,unscripted,9075,F,target,9075-03,1,7.45,"But like, it's not like anything, like, you have to do this by a dismeasure or anything like that. It's just like, get certain seasonings,"
+ears,unscripted,9075,F,target,9075-04,1,8.63,"Um Germany, I don't know people were cool in Germany, that's probably why I would pick that as being my"
+ears,read,9075,F,target,9075-05,1,10.29,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,read,9075,F,target,9075-06,1,11.12,"It seemed that sleep and night had resumed their empire. The snowstorm was still raging. But we'll talk later on. Take the baby, Mum, and give me your book. The doctor gave him his hand."
+ears,reference,9076,M,ref,9076-00,1,14.33,"At that point in the movie I thought I was hallucinating because I just could not believe that they did such a crazy stupid like a big decision right there, so you know despite my best judgment stayed in the theater and"
+ears,unscripted,9076,M,target,9076-01,1,9.91,"go on and they do the shows. Which, the Mandalorian was cool, I'll give it that, but that gave us Boba Fett, which was just ten episodes of just pure garbage."
+ears,unscripted,9076,M,target,9076-02,1,8.14,"He could have been a Jedi, he could have been a Luke Skywalker type character. But they just let these directors just"
+ears,unscripted,9076,M,target,9076-03,1,5.91,"it. Palpatine's back. So here he is. How did he come back? Oh, yeah, there's the dagger."
+ears,unscripted,9076,M,target,9076-04,1,5.4,the writers and the directors just ruined her. Same with John Boyka. Finn.
+ears,read,9076,M,target,9076-05,1,11.32,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,read,9076,M,target,9076-06,1,10.17,"It seemed that sleep and night had resumed their empire. The snowstorm was still raging. But we'll talk later on. Take the baby, Mum, and give me your book. The doctor gave him his hand."
+ears,reference,9077,M,ref,9077-00,1,13.8,this little podcast TV show that we're going to be doing. So we'll be doing this four times a year and we've come up with a band name. The band name is The X-Ray Dead.
+ears,unscripted,9077,M,target,9077-01,1,6.97,"I would really like to try to hit 2,000 miles on my bike on my bicycle this year. So I got this Nordic Track"
+ears,unscripted,9077,M,target,9077-02,1,8.8,rides that I take part in every year and there's also just general group rides that
+ears,unscripted,9077,M,target,9077-03,1,6.05,"you can keep your energy levels up because you do end up you do end up burning on a hundred mile day,"
+ears,unscripted,9077,M,target,9077-04,1,6.52,I will end up burning the better part of about six to seven thousand calories on a ride like that.
+ears,read,9077,M,target,9077-05,1,13.16,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9077,M,target,9077-06,1,11.89,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9078,P,ref,9078-00,1,12.64,"and TV shows and stuff. Uh, we both like cats a lot, so we each have two cats so um thank god we have a big house because the fur is insane and then"
+ears,unscripted,9078,P,target,9078-01,1,5.92,"Lately, I've been reading this book about LGBTQ plus history, and"
+ears,unscripted,9078,P,target,9078-02,1,10.65,Some because of COVID and some a little bit before that. But it's kind of a quiet place. So
+ears,unscripted,9078,P,target,9078-03,1,10.76,an entry-level HR job within the next few months while she's also still taking classes. And then she's also a server
+ears,unscripted,9078,P,target,9078-04,1,9.38,"So she's pretty happy there for now, but she does wanna move on eventually to a job with benefits and more"
+ears,read,9078,P,target,9078-05,1,11.67,"I always had a value for him. He is a deceiver and a villain. But those tears were pleasant to them both. She conquered her fears, and spoke. Oh, he couldn't overhear me at the door."
+ears,read,9078,P,target,9078-06,1,10.52,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,reference,9080,F,ref,9080-00,1,11.21,I really just love taking care of my hair. It's just a hobby. I believe that everybody should take care of their hair at one point.
+ears,unscripted,9080,F,target,9080-01,1,9.98,That would be the shortest I would ever go because if I go shorter than that then I will be I feel I will feel embarrassed because I have a big head.
+ears,unscripted,9080,F,target,9080-02,1,5.57,"you know, just whatever society accepts. But it is nice to put a pop of color in every now and then."
+ears,unscripted,9080,F,target,9080-03,1,5.97,with their hair. It just also gives off a form of an expression.
+ears,unscripted,9080,F,target,9080-04,1,5.95,"can walk, you can walk down the street and you can see somebody with purple hair and be like, wow, they must have a"
+ears,read,9080,F,target,9080-05,1,12.56,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9080,F,target,9080-06,1,10.83,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9081,M,ref,9081-00,1,12.56,"So I was homeschooled. Shocker, right? But I was homeschooled, and I didn't get in, I didn't fit in a whole lot with people growing up. And I have terrible ADHD."
+ears,unscripted,9081,M,target,9081-01,1,10.91,"misdirection, and switch. And you can check out the Penn & Teller's explanation of sleight of hand. They have a trick that uses a cigarette. And it is"
+ears,unscripted,9081,M,target,9081-02,1,7.1,"these magicians from all around the world, some famous magicians, I get to hang out with them, talk to them,"
+ears,unscripted,9081,M,target,9081-03,1,7.19,"you have to make a move to do a, you have to go somewhere or do something to make a secret move happen,"
+ears,unscripted,9081,M,target,9081-04,1,10.68,"you know, misdirect people and to use your physical dexterity, and if you don't have the required physical dexterity, just to use"
+ears,read,9081,M,target,9081-05,1,10.42,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,read,9081,M,target,9081-06,1,10.78,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,reference,9082,F,ref,9082-00,1,11.12,"And let me tell you, I actually liked it. You know, a lot of people are like, that's not really my kind of movie. And I'm like, okay, well, that's fine. Sure, whatever. I like what I like, you like what you like."
+ears,unscripted,9082,F,target,9082-01,1,9.71,"I'm deeply offended by anyone that goes and doesn't invite me for free, of course. So, yeah, yeah. I need more entertainment."
+ears,unscripted,9082,F,target,9082-02,1,7.36,"that was pretty good. That was pretty good, and I read that a long time ago. Um, so, yeah."
+ears,unscripted,9082,F,target,9082-03,1,9.96,"Um, definitely want to get into some thrillers, something to keep me turning the pages. Can't reread Harry Potter for like the seventh time. It's"
+ears,unscripted,9082,F,target,9082-04,1,7.4,"I just want more, want more interesting movies to come out. More from A24."
+ears,read,9082,F,target,9082-05,1,11.27,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,read,9082,F,target,9082-06,1,9.3,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,reference,9083,F,ref,9083-00,1,14.35,to go there pretty often. I was supposed to go here today but I didn't make it before I got here. So I'll be going right after I leave to get some Starbucks. It's life. Starbucks life to me.
+ears,unscripted,9083,F,target,9083-01,1,5.51,It all goes by my mute though. I'll listen to anything. I love pop.
+ears,unscripted,9083,F,target,9083-02,1,5.58,I think that's like part of my creative side. I'll just do something.
+ears,unscripted,9083,F,target,9083-03,1,7.83,And I feel like cooking does that for me. and starting from scratch so I created from
+ears,unscripted,9083,F,target,9083-04,1,7.79,I try to eat better. I lost a lot of weight because of that honestly.
+ears,read,9083,F,target,9083-05,1,13.95,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9083,F,target,9083-06,1,13.93,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9084,F,ref,9084-00,1,12.38,"most of the boys all play football, we have a couple granddaughters into dance and gymnastics, so there's always something going on, always something to see."
+ears,unscripted,9084,F,target,9084-01,1,7.67,"So we rented a truck, took everything up. The kids had a wonderful time."
+ears,unscripted,9084,F,target,9084-02,1,8.62,"that and of course clothes. Older kids always want clothes. Sometimes they'll give me ideas, sometimes they"
+ears,unscripted,9084,F,target,9084-03,1,9.98,as many gifts as maybe some of the younger ones did. I got the twins these motorized excavators which was
+ears,unscripted,9084,F,target,9084-04,1,5.85,ideas I ask them I have because I have 17 I have to start somewhere
+ears,read,9084,F,target,9084-05,1,9.32,Your sister is given to government. Water was being sprinkled on his face. The clumsy things are dear. He jumped up and sat on the sofa. How do you know her?
+ears,read,9084,F,target,9084-06,1,9.72,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,reference,9085,M,ref,9085-00,1,11.86,"So, growing up, I used to bowl in school. Well, it wasn't for school. It was for a... it was a youth league, but it was not school-related. I did it with school friends."
+ears,unscripted,9085,M,target,9085-01,1,6.49,And I may still have them somewhere. I have at least one of them because a friend of mine turned it into a lamp.
+ears,unscripted,9085,M,target,9085-02,1,8.46,"It's... I don't know. It's tarnished. It's seen some action. It's been hit by many a ball, I would think."
+ears,unscripted,9085,M,target,9085-03,1,5.46,Apparently you can also get these things for the
+ears,unscripted,9085,M,target,9085-04,1,5.53,"And me and my friends, we were like, oh, well you guys just throwing these away? And they were. And so we each took a"
+ears,read,9085,M,target,9085-05,1,11.08,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,read,9085,M,target,9085-06,1,11.7,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9086,M,ref,9086-00,1,12.08,"guess, job on a film set. So on a film set you have basically a lighting crew and so that lighting crew is responsible for"
+ears,unscripted,9086,M,target,9086-01,1,7.38,"enforcing the timeline that you're supposed to be shooting on. So let's say you have 12 hours in the day to shoot three, four scenes."
+ears,unscripted,9086,M,target,9086-02,1,8.25,"there's a lot of weird like entrepreneurial things that you can do with it like owning your own equipment, renting out your truck"
+ears,unscripted,9086,M,target,9086-03,1,5.61,"I'm basically just like grunt physical labor, which is fine and it makes me like learn a lot and it pays well,"
+ears,unscripted,9086,M,target,9086-04,1,8.98,"some of the images that I've been able to help make. I've also been accidentally like stepped into an AD role on that set,"
+ears,read,9086,M,target,9086-05,1,13.34,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9086,M,target,9086-06,1,9.74,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,reference,9087,M,ref,9087-00,1,13.17,"one hobby that I do have that I really don't do all that often, well, I guess it would be, I've got a 1991 Mazda Miata"
+ears,unscripted,9087,M,target,9087-01,1,8.83,the by going too fast and letting the back end of your go-kart out go out from behind you
+ears,unscripted,9087,M,target,9087-02,1,6.12,and that is a lot of fun. If you've never been on a really good
+ears,unscripted,9087,M,target,9087-03,1,10.7,and Furious or the drift or when it was whatever it was called but that's one of the things that they did a lot in that movie although I never saw it I saw that I saw the previews of
+ears,unscripted,9087,M,target,9087-04,1,6.44,you kind of like slide sideways and you kind of look to your side and there they are like right behind you
+ears,read,9087,M,target,9087-05,1,14.1,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9087,M,target,9087-06,1,11.69,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9088,M,ref,9088-00,1,14.3,"You're like, oh wow, that's cool. But he gets like picked on. I think that's kind of odd. I don't know why he gets picked on for that. I think that'd be kind of cool. See an episode where people are even acting like, oh wow, a talking teddy bear, that's sweet, but he still gets picked on. It's just like that."
+ears,unscripted,9088,M,target,9088-01,1,8.21,"But, I don't know. Why don't people talk about comedy shows anymore? Why is it always like, really like drama? I always hear people be like, hey watch Breaking Bad, but"
+ears,unscripted,9088,M,target,9088-02,1,8.52,"Dude has a wonderful singing voice. Yeah good. Definitely, you know, same same voice coach as Frank Sinatra, which is"
+ears,unscripted,9088,M,target,9088-03,1,9.27,"Like, uh, had multiple people come up to me back in like, 2018 to watch Riverdale and 13 reasons why. I never watched that."
+ears,unscripted,9088,M,target,9088-04,1,5.58,bad. He he wastes on the talking dog show. That's a family guy
+ears,read,9088,M,target,9088-05,1,9.47,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9088,M,target,9088-06,1,9.74,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9089,F,ref,9089-00,1,11.06,is amazing and then you take it straight to your room and then you're free to go around the ship and there's so many things to do they don't talk about how many restaurants there are
+ears,unscripted,9089,F,target,9089-01,1,7.36,"I don't think that I would ever go on like Disney cruise ship, probably because it's"
+ears,unscripted,9089,F,target,9089-02,1,6.12,"is on our list of places to go and things to see, which is"
+ears,unscripted,9089,F,target,9089-03,1,10.11,"were already pretty crowded as it is, and that was probably the only downfall that we had was that"
+ears,unscripted,9089,F,target,9089-04,1,10.0,was a pretty full ship and so it's a lot of people in a small space and I'm sure this goes for any cruise. So we were kind
+ears,read,9089,F,target,9089-05,1,11.12,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9089,F,target,9089-06,1,10.96,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9090,M,ref,9090-00,1,12.72,yes it's called the book of Clarence and it's about just an average guy it's down on his luck and he's living in the time of Jesus and he
+ears,unscripted,9090,M,target,9090-01,1,8.87,I think I think it should be pretty good but I just don't want to see Kansas City win again they've won way too many times now and
+ears,unscripted,9090,M,target,9090-02,1,7.61,I'm heading over to heading over to my friend Dennis's after this because he's
+ears,unscripted,9090,M,target,9090-03,1,10.66,sure if it'll be helpful for him but but our friend Andre's he's a good tap dancer and so he's gonna tap in the program and that should be fun to see
+ears,unscripted,9090,M,target,9090-04,1,7.13,Pro Bowl in there in the week between and so you got to wait two weeks still for the Super Bowl
+ears,read,9090,M,target,9090-05,1,12.49,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9090,M,target,9090-06,1,13.57,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,reference,9091,M,ref,9091-00,1,13.44,"go, you know, in late evenings. But sometimes I get home from work and I'm just so exhausted and so tired I just don't really feel like going. So that makes it a little challenging. But on the days when I can go or days off,"
+ears,unscripted,9091,M,target,9091-01,1,6.42,guess the next step is finding the new job first and then maybe we could get back on track with the gym and
+ears,unscripted,9091,M,target,9091-02,1,5.75,curricular activities. I also really do love to travel though.
+ears,unscripted,9091,M,target,9091-03,1,5.94,I don't always get to have that consistent time to probably make practices and whatnot. So that might make that tricky.
+ears,unscripted,9091,M,target,9091-04,1,9.99,"anywhere where it's warm, I like to go to. Big fan of, you know, Florida or going south or out west to California somewhere maybe out there"
+ears,read,9091,M,target,9091-05,1,12.63,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,read,9091,M,target,9091-06,1,11.64,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9092,F,ref,9092-00,1,12.16,always has been like I am vampire and he can't resist Suki's blood and the sheriff of Louisiana I believe it is
+ears,unscripted,9092,F,target,9092-01,1,11.11,bit weird and but she's posing as a social worker and making like a whole thing that she's like this good person but secretly she's like living this other
+ears,unscripted,9092,F,target,9092-02,1,6.93,world building that we have for True Blood. The books are very similar
+ears,unscripted,9092,F,target,9092-03,1,6.3,a prison that believes that they had power back in Greek times
+ears,unscripted,9092,F,target,9092-04,1,7.58,the first couple books like kind of follow the same as like season one but then the books and the TV show
+ears,read,9092,F,target,9092-05,1,12.91,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9092,F,target,9092-06,1,12.77,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9093,F,ref,9093-00,1,13.54,"on a long-term basis. I love the city, I love good restaurants, that's a big favorite. I'm a bit of a foodie. I love"
+ears,unscripted,9093,F,target,9093-01,1,6.91,1900 so they're going to close that soon for I think like two years and they're going to redo
+ears,unscripted,9093,F,target,9093-02,1,8.42,rock favorites and heroes are older than I am so a lot of these are their last show last show time around
+ears,unscripted,9093,F,target,9093-03,1,9.46,"And um, but we always get good seats like if we go down to PPG Paints Arena. So even though that's really big I would never sit like up in the top."
+ears,unscripted,9093,F,target,9093-04,1,7.44,auditorium the music hall section so it'll be much improved once that's done but that's a great place to see a show
+ears,read,9093,F,target,9093-05,1,13.04,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,read,9093,F,target,9093-06,1,10.33,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9094,M,ref,9094-00,1,11.99,"to Hawaii. It was really interesting. When I was looking at flights, I thought for sure that I would go to the island of Oahu because that's the most"
+ears,unscripted,9094,M,target,9094-01,1,5.46,my wife wasn't a fan of it that much. She thought it was a little too greasy.
+ears,unscripted,9094,M,target,9094-02,1,10.56,"dish they have is called Loco Moco, which is like rice with a hamburger patty and gravy on top and a fried egg."
+ears,unscripted,9094,M,target,9094-03,1,5.46,30 people on the boat for about an hour. And
+ears,unscripted,9094,M,target,9094-04,1,9.3,"smaller. They probably taste about the same, but it's really good. The local fruit that they have is really good."
+ears,read,9094,M,target,9094-05,1,10.43,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9094,M,target,9094-06,1,11.3,How could I have said it more directly? She remembered her oath. My kingdom for a drink! Have they caught the little girl and the boy? Then she gave him the dry bread.
+ears,reference,9095,M,ref,9095-00,1,14.13,"of an offense and a defense starts at the line of scrimmage. and if you can really dominate or take control of the interior line, whether it be offensively or defensively, you"
+ears,unscripted,9095,M,target,9095-01,1,10.1,push an offensive lineman off of you in a game. So you want to make sure that your bench is something that you're working on and trying improve and like I said the squat as well because you're
+ears,unscripted,9095,M,target,9095-02,1,6.97,constantly starting in that position and you want to explode forward the same way you do like
+ears,unscripted,9095,M,target,9095-03,1,5.84,as a defensive lineman and an offensive lineman would both be the squat.
+ears,unscripted,9095,M,target,9095-04,1,6.11,You definitely want to look into the bench because your hand movements with
+ears,read,9095,M,target,9095-05,1,9.33,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9095,M,target,9095-06,1,10.37,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9096,N,ref,9096-00,1,14.78,"Absolutely my top notch. I mean, my boyfriend also got me back into the show, which is great because I've been meaning to do that anyways because, you know when I was little and I stopped watching it and I was like, oh hey, I want to watch a show again And I was like, well I don't have any streaming platforms, right? Well"
+ears,unscripted,9096,N,target,9096-01,1,10.95,the current one I'm on because so far there's 13 regenerations and it's pretty cool you know if you don't know what regeneration is it's basically the person dies
+ears,unscripted,9096,N,target,9096-02,1,5.36,a brand person but he's not he's the same person he just has a new face
+ears,unscripted,9096,N,target,9096-03,1,6.8,"won't lie there were favorites of mine that I'm sad that are gone now, but like the current one I'm"
+ears,unscripted,9096,N,target,9096-04,1,10.91,"watching right now honestly, I like him a lot, and I think people should give him a try. I know some people like my friends like oh, well you know I quit watching after"
+ears,read,9096,N,target,9096-05,1,7.75,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9096,N,target,9096-06,1,10.47,"The lawyer was right about that. You are fond of fighting. Every word is so deep. So you were never in London before? Death is now, perhaps, striking a fourth blow."
+ears,reference,9097,M,ref,9097-00,1,11.13,"but that's alright. I got all the bills, but I got all the kids too, so, and the house. Kind of out of work for a while since the end of September, but"
+ears,unscripted,9097,M,target,9097-01,1,7.5,you manage. You manage to the expectations of Wall Street. You manage the expectations of the politicians. You don't lead anymore.
+ears,unscripted,9097,M,target,9097-02,1,9.84,"just goes all over the world and travels. And he works a lot with his persons. He has to be a good leader. And that's what's missing, I think, now, is"
+ears,unscripted,9097,M,target,9097-03,1,6.75,"And I think back then, again, what I referred to earlier, in corporations, you had a real pension."
+ears,unscripted,9097,M,target,9097-04,1,8.0,"So they had a good outlook on that, but it changed drastically. And the big discouragement was, well, you know,"
+ears,read,9097,M,target,9097-05,1,9.69,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9097,M,target,9097-06,1,9.99,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,reference,9098,F,ref,9098-00,1,12.75,"and the youngest is three, the oldest is 17. I helped raise eight of them. I have one that lives with me now and the other seven is"
+ears,unscripted,9098,F,target,9098-01,1,9.0,"talking about these planes, these doors, and that's now that's my big fear so I'm not sure what to do because I have places that I'm going to"
+ears,unscripted,9098,F,target,9098-02,1,9.59,meat store at the strip. Maybe a bottle of wine. Maybe just drive around Pittsburgh since I really don't do that that much so I'm running out of stuff to say
+ears,unscripted,9098,F,target,9098-03,1,6.64,I'm going to Daytona Beach in March and I'm going to Myrtle Beach in
+ears,unscripted,9098,F,target,9098-04,1,7.27,so that's great for me and my grandkids but it's expensive but it's worth it so i'm running out of stuff to say
+ears,read,9098,F,target,9098-05,1,11.34,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,read,9098,F,target,9098-06,1,13.89,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,reference,9099,F,ref,9099-00,1,11.81,"Just I always like to have stuff just for people to get together anyway So most likely I'll have a housewarming party so that might work so everybody can come over I'm not really missing anything so I don't really need people to bring a whole lot of stuff, but"
+ears,unscripted,9099,F,target,9099-01,1,5.29,"But yeah, I hurt myself in the right, ah, right in the arch of my"
+ears,unscripted,9099,F,target,9099-02,1,8.9,actually it's throbbing now but I'll be okay um yeah like I said it just right in the middle I got like six stitches
+ears,unscripted,9099,F,target,9099-03,1,9.39,"Wound up staying in the hospital for like six days because it was really, really bad. Like, you know, you got a lot of nerves and bones, like majority is all that's in your foot. So"
+ears,unscripted,9099,F,target,9099-04,1,9.73,"was like, oh my God, I'm not going to be able to walk. I could have sworn they was going to have to take my whole foot off or something. I was in so much pain. I'd never seen so much blood in my life. I thought I was going to pass out to be honest with you."
+ears,read,9099,F,target,9099-05,1,12.11,"The lawyer was right about that. You are fond of fighting. Every word is so deep. So you were never in London before? Death is now, perhaps, striking a fourth blow."
+ears,read,9099,F,target,9099-06,1,10.55,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9100,F,ref,9100-00,1,12.88,"Like being a little chilly, but then being able to be comfy. I'd rather be cold and bundled up than I would be really hot Because you can only take off so much and like whenever you get super sweaty,"
+ears,unscripted,9100,F,target,9100-01,1,10.67,"a little, a little dark. I like to go for the dark, not the cutesy side of it. So this is all I think points for fall being my favorite season."
+ears,unscripted,9100,F,target,9100-02,1,10.11,"whether or not you think clowns are creepy whenever it's a baby doll painted to have their face look like that, it is creepy. Like I think everybody would agree with that. So that worked out pretty well."
+ears,unscripted,9100,F,target,9100-03,1,5.38,took off some of the paint and now I have to do some touch up work. But it was totally worth it for the
+ears,unscripted,9100,F,target,9100-04,1,5.32,"So like nothing too expensive, just a bunch of tape cloths that I cut up and then"
+ears,read,9100,F,target,9100-05,1,11.77,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9100,F,target,9100-06,1,8.89,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9101,M,ref,9101-00,1,13.21,"treating yourself is next to Godness putting good things into your body, which is good food and good drink I was always told if you're gonna drink don't drink bottom drink top shelf, whatever you do be the best of it. So I believe in eating good and drinking good and"
+ears,unscripted,9101,M,target,9101-01,1,8.8,"we still communicate even though she can't hear. I was thinking about having that thought with my girlfriend. Is her quality of life, you know,"
+ears,unscripted,9101,M,target,9101-02,1,8.24,her quality of life is not what it used to be. She might be in pain. She can't talk She can't tell us where her bones are hurt really bad. So I don't know that's a big
+ears,unscripted,9101,M,target,9101-03,1,6.67,"But um, you know, I'm one of the people that moved here with pit bulls. I live in Clerichton country. You know,"
+ears,unscripted,9101,M,target,9101-04,1,10.5,"old by himself. Unfortunately, two years ago, I had to put my boy down at a little over 12. Old age, arthritis, quality of life,"
+ears,read,9101,M,target,9101-05,1,8.42,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9101,M,target,9101-06,1,10.57,"The lawyer was right about that. You are fond of fighting. Every word is so deep. So you were never in London before? Death is now, perhaps, striking a fourth blow."
+ears,reference,9102,M,ref,9102-00,1,11.24,Movie by Martin McDonagh who was a playwright in Ireland all that stuff. It was his first movie ever and he just knocked it out of the park like
+ears,unscripted,9102,M,target,9102-01,1,5.8,"you know, you do want to have some fun at the movies. That's why comedies are so popular. That's why"
+ears,unscripted,9102,M,target,9102-02,1,6.49,can never watch that movie again because there's so many just like awful things happening to all these people. There's
+ears,unscripted,9102,M,target,9102-03,1,10.13,if it gets a nomination that must mean it's really good not the case there are some Oscar nominees that I personally you know that I don't think are that good.
+ears,unscripted,9102,M,target,9102-04,1,6.75,"I don't need to be there like right there with you like I'm suffering alongside you. No, I-I"
+ears,read,9102,M,target,9102-05,1,10.12,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,read,9102,M,target,9102-06,1,10.92,"It is, nevertheless, conclusive to my mind. Give this to the countess. It is only a question of a few hours. No, we don't keep a cat. The cool evening air refreshed him."
+ears,reference,9103,P,ref,9103-00,1,12.11,putting it in little packages with ribbons and different things and using all kinds of creativity crafty work and that way I don't even have to pay for gifts because I've made them
+ears,unscripted,9103,P,target,9103-01,1,9.13,candies or nuts on the top I thought I just put all different kinds of things it would look great for the holidays but no
+ears,unscripted,9103,P,target,9103-02,1,10.37,long enough or I added too much of because it needed a little more butter and when I put it all together you lay it right on the crackers
+ears,unscripted,9103,P,target,9103-03,1,10.16,"some of those chocolate chips on there, nicely spread them, cool it, and then all you do is break it or cut it, and it's"
+ears,unscripted,9103,P,target,9103-04,1,6.55,cracker recipe which calls for salty crackers of any kind
+ears,read,9103,P,target,9103-05,1,13.42,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9103,P,target,9103-06,1,13.7,My head aches dreadfully now. Not to say every word. I have only found out. He is trying to discover something. I have done my duty.
+ears,reference,9104,F,ref,9104-00,1,12.49,and since then I've been in music for quite some time and I've explored the intersection between writing music and film and television. I've scored two movies and I'm scoring a third
+ears,unscripted,9104,F,target,9104-01,1,6.51,"cue the backgrounds when they see background, then they say action, and then they say,"
+ears,unscripted,9104,F,target,9104-02,1,6.27,"And it's really, really a fascinating process. So first they"
+ears,unscripted,9104,F,target,9104-03,1,6.24,stunt people. So we actually don't see the actors until the end of the final shooting.
+ears,unscripted,9104,F,target,9104-04,1,7.17,"local movies, and that process is also fascinating. You know, just to"
+ears,read,9104,F,target,9104-05,1,14.15,"Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows. Many complicated ideas about the rainbow have been formed."
+ears,read,9104,F,target,9104-06,1,13.34,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9105,M,ref,9105-00,1,8.6,"actually just recently, was the Bahamas. The Bahamas, we went down there a couple years ago."
+ears,unscripted,9105,M,target,9105-01,1,5.16,"but getting this, you know, different cultures, seeing the different cultures and"
+ears,unscripted,9105,M,target,9105-02,1,8.37,"types of different Sausages and I never knew why he loved it so much until I went over to Germany, and then I'm like oh Okay,"
+ears,unscripted,9105,M,target,9105-03,1,6.56,"Definitely knew how that by the end of it. I don't remember it now, but I remember how to I remembered how to ask for beer"
+ears,unscripted,9105,M,target,9105-04,1,5.67,My most adventurous thing that I ever done was joined the military
+ears,read,9105,M,target,9105-05,1,13.2,"I will not stay here. God, we simply must dress the character. Stay, stay, I will go myself. May one ask what it is for. He rushed to the window and opened the movable pane."
+ears,read,9105,M,target,9105-06,1,11.15,"When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors."
+ears,reference,9106,F,ref,9106-00,1,11.3,and I usually get in there early. I like being by myself and getting everybody fed. And there's about 30 cats that are in this building.
+ears,unscripted,9106,F,target,9106-01,1,9.74,"you know there is a little bit of sadness to it because You know, some of the older cats that are there, we do have a senior group, they don't"
+ears,unscripted,9106,F,target,9106-02,1,6.54,I'm doing the work that I'm doing because who gets to pet kittens all day at work? I do!
+ears,unscripted,9106,F,target,9106-03,1,11.1,"especially go into the kitten room. Yes, we have a kitten room that contains about 10 to 15, no, I wouldn't say 15 kittens. I would say maybe 10 kittens right now."
+ears,unscripted,9106,F,target,9106-04,1,10.89,They are all fed and looked after and they are given lots of attention because the location is open to public
+ears,read,9106,F,target,9106-05,1,13.95,You can well enjoy the evening now. We'll make up for it now. The weakness of a murderer. But they wouldn't leave me alone. The telegram was from his wife.
+ears,read,9106,F,target,9106-06,1,13.22,"These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end."
+ears,reference,9107,M,ref,9107-00,1,11.18,great then I'll just cycle more every day. I'm planning to like bike maybe 60 to 70 miles every day
+ears,unscripted,9107,M,target,9107-01,1,9.49,"Last time I didn't use some of them, so I'm gonna leave it and it will be easier, I'll be lighter this time."
+ears,unscripted,9107,M,target,9107-02,1,10.6,"instantly inform my wife and my friends that this happened. So they can call me, and if I'm for example unconscious, they can call 911."
+ears,unscripted,9107,M,target,9107-03,1,8.66,so she can take care of children so I don't have to worry about that and kids will be at school so most of the day
+ears,unscripted,9107,M,target,9107-04,1,6.78,"I'll be in a good shape. Well, I also got this new device,"
+ears,read,9107,M,target,9107-05,1,9.72,"They were all sitting in her room. So that's how it stands. He did not know why he embraced it. Why don't you speak, cousin? I didn't tell a tale."
+ears,read,9107,M,target,9107-06,1,11.9,Your sister is given to government. Water was being sprinkled on his face. The clumsy things are dear. He jumped up and sat on the sofa. How do you know her?
