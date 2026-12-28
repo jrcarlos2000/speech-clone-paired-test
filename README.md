@@ -13,7 +13,8 @@ A second experiment (anechoic speech, really played clips, networks trained with
 | `src/remedy.py`, `src/rooms_dose.py`, `src/window_check.py`, `src/fulllen.py`, `src/shift.py`, `src/shift_vctk.py`, `src/matched_fa.py` | exploratory, written after the test scores were opened: linear probe with and without rooms, room strength, short clips, whole clips, score shifts |
 | `src/itw_eval.py` | check of the re-implemented detectors against published error rates |
 | `src/figures.py`, `src/tables.py`, `src/macros.py` | figures, tables and every number quoted in the text, from `results/*.json` |
-| `reviews/` | earlier protocol versions and the reviews of protocol, code and draft |
+| `reviews/` | earlier protocol versions, and two reviews by other AI models: `protocol-agy.md` (plan) and `code-codex.md` (code) |
+| `src/gen_chatterbox.py`, `src/gen_f5.py`, `src/detectors.py`, `src/render.py`, `src/score.py` | first trials on a laptop, not used for any result; the scripts that made the clones and scores are in `box/` |
 | `cache/box/`, `cache/x2/` | scores, features and quality checks pulled from the GPU, first and second experiment |
 | `x2/` | second experiment: data, rendering, training, analysis, figure |
 
@@ -39,6 +40,8 @@ LibriSpeech comes from OpenSLR 12; `src/fetch_vctk.py` gets the VCTK sentences.
 
 The scripts that copy files to and from the GPU machine call `box/g.sh`, a small ssh and rsync helper that is specific to our machine and not included.
 
+**Read the shell scripts before you run them.** They are kept as they ran on our rented machine. `x2/go.sh` sets a timed shutdown and changes the owner of a folder, `box/run.sh` and `x2/box.sh` keep the machine awake, and `box/setup.sh` installs `uv` with a script from the internet. Several expect the folder `~/synthvoice-detect/study`. Model weights and data sets are downloaded without a checksum, mostly in their current version.
+
 ## Sources and their licences
 Our code is under the MIT licence, the paper and our results under CC BY 4.0. `LICENSE-DATA.md` has the list by part.
 Audio is not redistributed. Sentence lists, transcripts, metadata, scores and features derived from these sources keep the conditions of the source.
@@ -46,7 +49,7 @@ Audio is not redistributed. Sentence lists, transcripts, metadata, scores and fe
 | Source | Used for | Licence |
 |---|---|---|
 | LibriSpeech | genuine speech, first experiment | CC BY 4.0 |
-| VCTK | studio control (sentence texts in `manifest.csv`) | see the corpus page |
+| VCTK | studio control (sentence texts in `manifest.csv`, read from the copy `sanchit-gandhi/vctk`) | CC BY 4.0 |
 | EARS | genuine speech, second experiment (transcripts in `manifest2.csv`) | CC BY-NC 4.0 |
 | ReplayDF | played clips and impulse responses (metadata in `cache/x2/replay/`) | CC BY-NC 4.0 or CC BY-NC-SA 4.0, see `LICENSE-DATA.md` |
 | MIT impulse response survey, In-the-Wild, M-AILABS | rooms, detector check, unplayed originals | see the project pages |

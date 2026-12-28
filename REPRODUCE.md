@@ -28,7 +28,7 @@ Rendering also needs ffmpeg on the path: 4.4.2 rendered the first experiment, 6.
 mkdir -p cache/librispeech cache/models/aasist cache/x2/{ears,replay,root,train/win,log}
 for s in dev-clean dev-other test-clean test-other; do curl -L https://www.openslr.org/resources/12/$s.tar.gz | tar xz -C cache/librispeech; done
 python src/fetch_vctk.py                                            # rewrites manifest.csv: check with `git diff manifest.csv`
-curl -L -o /tmp/rirs.zip https://mcdermottlab.mit.edu/Reverb/IRMAudio/Audio.zip && unzip -j /tmp/rirs.zip '*.wav' -x '__MACOSX/*' -d cache/x2/root/rirs
+curl -fL -o cache/x2/rirs.zip https://mcdermottlab.mit.edu/Reverb/IRMAudio/Audio.zip && unzip -j cache/x2/rirs.zip '*.wav' -x '__MACOSX/*' -d cache/x2/root/rirs
 python -I x2/fetch_ears.py cache/x2/ears && python x2/fetch_read.py cache/x2/ears
 python x2/fetch_replay.py cache/x2/replay/rows.json cache/x2/replay
 for p in en_US en_UK; do python x2/fetch_originals.py $p cache/x2/replay/rows.json cache/x2/replay; done
@@ -56,6 +56,7 @@ The windows of the first experiment are rendered by `box/render.py`, `box/rooms.
 
 ## 4. Clones and scores
 First experiment: `box/setup.sh`, `box/weights.sh`, `box/run.sh`, `box/phase2.sh`. Second: `x2/go.sh start`, then `x2/go.sh release`. The scripts expect a machine reached through `box/g.sh`, which is specific to our setup and not included.
+`box/setup.sh` does not install Chatterbox. The scripts expect it, with its weights already downloaded, in a Python environment at `~/cbx-venv`.
 Speech synthesis samples at random and depends on the GPU and library versions, so new clones will differ in detail from ours. Use a scoring batch size of 64 to match the stored scores closely (`x2/README.md` explains why).
 
 ## What is not here

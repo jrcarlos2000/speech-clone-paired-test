@@ -3,8 +3,6 @@ __pycache__/
 tectonic
 # machine access and private or third-party material
 box/g.sh
-src/inhouse*.py
-inhouse_manifest.csv
 reviews/compare/
 reviews/draft*
 paper/*.log

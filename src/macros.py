@@ -1,7 +1,7 @@
 """Every number quoted in the text, as \\N{key}. usage: macros.py <results dir> <paper dir> [--gpu hours cost]"""
 import sys, json, pathlib, numpy as np
 RD, P = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2]); L = lambda k: json.load(open(RD / f"{k}.json")) if (RD / f"{k}.json").exists() else None
-R, DEV, NX, VC, IH, I = (L(k) for k in ("test", "dev", "test_noex", "vctk", "inhouse", "itw")); D = R["det"]; BB = ["w2vS", "w2vL", "mms300", "mms1b", "xlsr1b", "xlsr2b"]; N = {}
+R, DEV, NX, VC, I = (L(k) for k in ("test", "dev", "test_noex", "vctk", "itw")); D = R["det"]; BB = ["w2vS", "w2vL", "mms300", "mms1b", "xlsr1b", "xlsr2b"]; N = {}
 EV = ["clean", "pipeline", "mp3", "opus", "phone", "room"]; SY = ["chatterbox", "f5", "qwen"]; HARD = [2, 4, 5]
 p0 = lambda x: (lambda s: "0" if s == "-0" else s)(f"{100 * x:.0f}"); p1 = lambda x: f"{100 * x:.1f}"; f2 = lambda x: f"{x:.2f}"; f3 = lambda x: f"{x:.3f}"
 def put(k, e, f): N[k] = f(e["est"]); N[k + ".ci"] = f"{f(e['ci'][0])} to {f(e['ci'][1])}"
