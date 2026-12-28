@@ -39,4 +39,16 @@ LibriSpeech comes from OpenSLR 12; `src/fetch_vctk.py` gets the VCTK sentences.
 
 The scripts that copy files to and from the GPU machine call `box/g.sh`, a small ssh and rsync helper that is specific to our machine and not included.
 
-Audio is not redistributed. AntiDeepfake weights are CC-BY-NC-SA 4.0 (research use).
+## Sources and their licences
+Audio is not redistributed. Sentence lists, transcripts, metadata, scores and features derived from these sources keep the conditions of the source.
+
+| Source | Used for | Licence |
+|---|---|---|
+| LibriSpeech | genuine speech, first experiment | CC BY 4.0 |
+| VCTK | studio control (sentence texts in `manifest.csv`) | see the corpus page |
+| EARS | genuine speech, second experiment (transcripts in `manifest2.csv`) | CC BY-NC 4.0 |
+| ReplayDF | played clips and impulse responses (metadata in `cache/x2/replay/`) | CC BY-NC 4.0 |
+| MIT impulse response survey, In-the-Wild, M-AILABS | rooms, detector check, unplayed originals | see the project pages |
+| Chatterbox / Qwen3-TTS / F5-TTS weights | clones | MIT / Apache 2.0 / CC BY-NC 4.0 |
+| AntiDeepfake weights | detectors | CC BY-NC-SA 4.0 |
+| XLS-R-300M | features, fine-tuning | Apache 2.0 |

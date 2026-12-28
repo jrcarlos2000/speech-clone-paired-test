@@ -21,8 +21,8 @@ Then run the analysis commands in `README.md` ("Rebuild from the scores"). The r
 SHA-256 of the feature archives: `659b72eac59dec2230e213fe854aa592739da955f64a5f466f6a3c9a27c5ea92` (v1), `b12995e62c2c3a594b968584e0d4382d5de5b6e75c43fe463dc5252df8f38944` (v2).
 
 ## 2. Genuine audio and weights
+Rendering also needs ffmpeg on the path: 4.4.2 rendered the first experiment, 6.1.1 the second. Another version changes MP3 and Opus clips slightly.
 ```
-pip install -r requirements-audio.txt
 mkdir -p cache/librispeech cache/models/aasist cache/x2/{ears,replay,root,train/win,log}
 for s in dev-clean dev-other test-clean test-other; do curl -L https://www.openslr.org/resources/12/$s.tar.gz | tar xz -C cache/librispeech; done
 python src/fetch_vctk.py                                            # rewrites manifest.csv: check with `git diff manifest.csv`

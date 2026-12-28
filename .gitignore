@@ -5,7 +5,7 @@ tectonic
 box/g.sh
 src/inhouse*.py
 inhouse_manifest.csv
-reviews/baraa/
+reviews/compare/
 reviews/draft*
 paper/*.log
 paper/*.aux
