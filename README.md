@@ -2,7 +2,7 @@
 
 Paired test of speech-clone detectors: the same speakers and sentences, genuine and cloned by three systems, through the same recording chains.
 The paper is `paper/main.pdf`. The plan is `PROTOCOL.md`; its hash and the code hashes are in `results/freeze.json`.
-A second experiment (anechoic speech, really played clips, networks trained with rooms) has its own plan, `PROTOCOL-2.md`, published as release `plan-2` before scoring, and an amendment, `PROTOCOL-2-AMENDMENT.md`. Its code and notes are in `x2/`.
+A second experiment (anechoic speech, really played clips, networks trained with rooms) has its own plan, `PROTOCOL-2.md`, stored as the time-stamped release `plan-2` before scoring (the repository was private then), and an amendment, `PROTOCOL-2-AMENDMENT.md`. Its code and notes are in `x2/`.
 
 | Path | What |
 |---|---|
@@ -18,12 +18,12 @@ A second experiment (anechoic speech, really played clips, networks trained with
 | `x2/` | second experiment: data, rendering, training, analysis, figure |
 
 ## Rebuild from the scores (minutes, no GPU)
-The scores are in the repository. The XLS-R features (500 MB), which the linear probes need, are a release asset.
+`REPRODUCE.md` covers all levels, from this one to new clones. The scores are in the repository. The XLS-R features (1 GB), which the linear probes need, are release assets.
 ```
 python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
 gh release download features-v1 && tar xf xlsr300-frozen.tar -C cache/box/score
 gh release download features-v2 && tar xf xlsr300-frozen-x2.tar -C cache/x2/score
-mkdir -p cache/x2/root && cp manifest2.csv cache/x2/root/manifest.csv   # x2/analysis.py also needs the ReplayDF impulse responses in cache/x2/root/ir (x2/fetch_replay.py)
+mkdir -p cache/x2/root && cp manifest2.csv cache/x2/root/manifest.csv && python x2/fetch_ir.py
 python src/test_stats.py
 python src/analysis.py dev; python src/analysis.py test; python src/analysis.py test --no-exclusions; python src/analysis.py vctk
 python src/itw_eval.py; python src/remedy.py; python src/remedy.py --full; python src/rooms_dose.py; python src/window_check.py; python src/fulllen.py; python src/shift.py; python src/shift_vctk.py; python src/matched_fa.py

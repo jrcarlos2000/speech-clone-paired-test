@@ -1,0 +1,5 @@
+# In addition to requirements.txt, for fetching and rendering audio (Python 3.11, ffmpeg on the path).
+# ffmpeg 4.4.2 rendered the first experiment, 6.1.1 the second. Another version changes MP3 and Opus clips slightly.
+librosa==0.11.0
+soxr==1.2.0
+pandas==3.1.2
