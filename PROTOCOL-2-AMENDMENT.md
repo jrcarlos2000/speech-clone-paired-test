@@ -1,6 +1,6 @@
 # Amendment to the second plan
 
-Written 2026-12-28, 06:15 UTC, about ten minutes after `PROTOCOL-2.md` was published. `PROTOCOL-2.md` and its hashes stay as they are.
+Written 2026-12-28, about 06:13 UTC, nine minutes after `PROTOCOL-2.md` was published. `PROTOCOL-2.md` and its hashes stay as they are.
 
 ## What had been seen
 Scores of three public detectors (AASIST, wav2vec2-small and wav2vec2-large with augmentation) on ReplayDF and on the LibriSpeech test sentences with the loudspeaker chain, and the linear probe on ReplayDF. No EARS score, no other detector and no trained network.

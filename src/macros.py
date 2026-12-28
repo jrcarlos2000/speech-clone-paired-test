@@ -107,6 +107,38 @@ if I:
 if I and SH and "itw_full" in SH: rng("itwgap", [I[d]["published"] - v for d, v in SH["itw_full"].items()], lambda x: f"{x:.1f}")
 if VC: N["vctk:da.fa.clean.floor"] = str(int(float(N["vctk:da.fa.clean.min"]) // 5 * 5))
 QT = f"This left {N['kept.test']} of {N['all.test']} test sentences and {N['kept.dev']} of {N['all.dev']} development sentences" + (f", and {N['kept.vctk']} of {N['all.vctk']} from VCTK" if VC else "") + "; Appendix~\\ref{app:repl} repeats the tests without exclusions."
+# ---- second experiment
+X = L("x2")
+if X:
+    SG = lambda x: f"{100 * x:+.0f}"; EQ = {"clean", "room", "measured", "speaker"}
+    N["x2.n"], N["x2.all"], N["x2.spk"] = map(str, X["kept"]["ears"]); N["x2.unscripted"], N["x2.read"] = str(X["ears_kept_by_style"]["unscripted"][0]), str(X["ears_kept_by_style"]["read"][0])
+    for k, v in X["ears"].items():
+        for q, e in v.items(): put(f"x2.ears.{k}.{q}", e, p0)
+    for c, v in X["test"].items():
+        for k, e in v.items(): put(f"x2.test.{c}.{k}", e, p0); put(f"x2.test.{c}.{k}.missed", dict(est=1 - e["est"], ci=[1 - e["ci"][1], 1 - e["ci"][0]]), p0)
+    for k, e in X["matched"].items(): put(f"x2.mfa.{k}", e, p0)
+    R2 = X["replay"]; [put(f"x2.replay.{k}", R2[k], p0) for k in ("fa_played", "fa_original", "miss", "miss_at_original")]; [put(f"x2.replay.mfa.{round(100 * float(f))}", e, p0) for f, e in R2["miss_matched"].items()]; N["x2.replay.auc"], N["x2.replay.eer"], N["x2.replay.setups"], N["x2.replay.originals"] = f2(R2["auc_mean"]), p0(R2["eer_mean"]), str(R2["setups"]), f"{R2['originals']:,}"
+    put("x2.replay.samelength", R2["change_same_length"], p0); N["x2.replay.samelength.n"] = f"{R2['change_same_length']['n']:,}"; rng("x2.replay.byreader", [e["est"] for e in R2["change_by_reader"].values()], p0)
+    A2 = X["agreement"]; [put(f"x2.agree.{k}", A2[k], f2) for k in ("clones", "genuine", "genuine_change")]; [put(f"x2.agree.drr.{k}", e, f2) for k, e in A2["drr_only"].items()]; N["x2.agree.n"], N["x2.agree.ceiling"], N["x2.agree.real"], N["x2.agree.convolved"] = str(A2["n"]), f2(A2["reliability"]["ceiling"]), f2(A2["reliability"]["real"]), f2(A2["reliability"]["convolved"])
+    for n in ("clean", "no room", "six", "mit"):
+        q = X["probe"][n]; m = n.replace(" ", ""); put(f"x2.probe.{m}.auc", q["auc"], f2); [put(f"x2.probe.{m}.replay.{round(100 * float(f))}", e, p0) for f, e in q["replay"].items()]; [put(f"x2.probe.{m}.ears.{k}", e, p0) for k, e in q["ears"].items()]; put(f"x2.probe.{m}.test", q["test_speaker"], p0)
+    for n in ("clean", "noroom", "six", "mit"):
+        for k, e in X["net"][n].items():
+            if isinstance(e, dict) and "est" in e: put(f"x2.net.{n}.{k}", e, f2 if k == "auc" else p0)
+        [put(f"x2.net.{n}.replay.{round(100 * float(f))}", e, p0) for f, e in X["net"][n]["replay"].items()]; [put(f"x2.net.{n}.hold.{k}", e, p0) for k, e in X["net"][n]["hold"].items() if e["est"] == e["est"]]; rng(f"x2.net.{n}.seeds", X["net"][n]["by_seed"], p0)
+    for n, v in X["net"]["diff"].items():
+        m = n.replace(" ", ""); [put(f"x2.netdiff.{m}.{round(100 * float(f))}", e, p0) for f, e in v["replay"].items()]; put(f"x2.netdiff.{m}.auc", v["auc"], f2); [put(f"x2.netdiff.{m}.{k}", e, p0) for k, e in v["hold"].items() if e["est"] == e["est"]]
+    N["x2.net.seeds"], N["x2.net.holdseeds"] = str(len(X["net"]["seeds"])), str(len(X["net"]["hold_blocks"]) // 3)
+    for h, e in X["hyp"].items(): put(f"x2.{h}", e, f2 if h == "X5" else p0); N[f"x2.{h}.p"] = "<0.001" if e["p_holm"] < .001 else f"{e['p_holm']:.3f}"
+    for k, e in X["setup_sensitivity"].items(): put(f"x2.sens.{k}", e, p0)
+    for g in ("da", "nda"):
+        for k, i in dict(clean=0, room=5, measured=6, speaker=7).items():
+            for q in ("fa", "miss", "fa_local", "miss_local"): rng(f"x2:{g}.{q}.{k}", [X["ears_det"][d][q][i]["est"] for d in X["ears_det"] if d.endswith("-" + g)], p0)
+        for q in ("fa_played", "fa_original", "miss", "miss_matched"): rng(f"x2:{g}.replay.{q}", [X["replay_det"][d][q]["est"] for d in X["replay_det"] if d.endswith("-" + g)], p0)
+        rng(f"x2:{g}.cvr", [X["ears_det"][d]["CVR"]["est"] for d in X["ears_det"] if d.endswith("-" + g)], f2)
+    for s_ in ("unscripted", "read"):
+        for q in ("fa", "miss", "miss_room", "miss_matched_clean", "miss_matched_room"): N[f"x2.style.{s_}.{q}"] = p0(np.mean([X["ears_det"][d]["style"][s_][q]["est"] for d in X["ears_det"] if d.endswith("-da")]))
+    for c, v in X["quality"].items(): N[f"x2.q.{c}.wer"], N[f"x2.q.{c}.sim"], N[f"x2.q.{c}.other"] = p1(v["wer"]), f2(v["sim"]), f2(v["sim_other"])
 G = json.load(open(RD / "gpu.json")) if (RD / "gpu.json").exists() else dict(hours="??", cost="??")
 OLD = dict(nTest=N["kept.test"], nDet="17", keptText=QT.replace("\\\\", "\\"), cbxOrig="56", gpuHours=G["hours"], gpuCost=G["cost"])
 (P / "numbers.tex").write_text("".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in OLD.items()) + "\\makeatletter\\newcommand{\\N}[1]{\\@ifundefined{n@#1}{\\PackageError{numbers}{no value for #1}{}\\textbf{??}}{\\@nameuse{n@#1}}}\n"

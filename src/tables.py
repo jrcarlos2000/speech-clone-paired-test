@@ -92,3 +92,20 @@ if (RD / "fulllen.json").exists():
         if d in F["models"]: s += f"{nm(d)} & " + " & ".join(pc(F[k]["by_model"][F["models"].index(d)]) for k in KF) + " \\\\\n"
     s += "\\midrule\nMean & " + " & ".join(pc(F[k]["est"]) for k in KF) + " \\\\\n"; w("tab_full", s + "\\bottomrule\\end{tabular}")
 print("tables written:", sorted(p.name for p in P.glob("tab_*.tex")))
+# ---- second experiment
+if (RD / "x2.json").exists():
+    X = json.load(open(RD / "x2.json")); q0 = lambda x: f"{100 * x:.0f}"; HX = X["hyp"]; pX = lambda p: pv(p, X["draws"])
+    T7 = [("X1", "EARS, local threshold: misses (points), simulated room minus clean", pc), ("X2", "EARS, local threshold: misses (points), loudspeaker response minus clean", pc), ("X3", "LibriSpeech, fixed threshold: misses (points), loudspeaker response minus clean", pc), ("X4", "ReplayDF, fixed threshold: false alarms (points), played minus original", pc),
+          ("X5", "real recordings against convolution: rank correlation over setups", f2), ("X6", "ReplayDF, equal false alarms: misses (points), probe without minus with rooms", pc), ("X7", "ReplayDF, equal false alarms: misses (points), network without minus with rooms", pc)]
+    w("tab_x2hyp", "\\begin{tabular}{@{}llrll@{}}\\toprule\n & Contrast & Estimate [95\\% CI] & Holm $p$ & Verdict \\\\ \\midrule\n" + "".join(f"{k} & {t} & {cell(HX[k], f)} & {pX(HX[k]['p_holm'])} & {'supported' if HX[k]['p_holm'] < .05 and HX[k]['est'] > 0 else 'reversed' if HX[k]['p_holm'] < .05 else 'not supported'} \\\\\n" for k, t, f in T7) + "\\bottomrule\\end{tabular}")
+    VS = [("clean", "clean audio only", "clean"), ("no room", "five chains, no room", "noroom"), ("six", "the same and simulated rooms", "six"), ("mit", "the same and measured rooms", "mit")]; dash = lambda e: cell(e, q0) if e and e["est"] == e["est"] else "--"
+    s = "\\begin{tabular}{@{}llrrr@{}}\\toprule\n & & really played & \\multicolumn{2}{c}{loudspeaker response} \\\\ \\cmidrule(lr){3-3}\\cmidrule(l){4-5}\nDetector & Training audio & ReplayDF & LibriSpeech & EARS \\\\ \\midrule\n" + f"Public, six augmented & & {cell(X['replay']['miss_matched']['0.05'], q0)} & {{MF}} & {cell(X['matched']['speaker'], q0)} \\\\\n"
+    s = s.replace("{MF}", cell(X["matched_test_speaker"], q0) if "matched_test_speaker" in X else "--")
+    for j, (a, t, b) in enumerate(VS): s += ("\\addlinespace[2pt]Probe on frozen XLS-R" if j == 0 else "") + f" & {t} & {cell(X['probe'][a]['replay']['0.05'], q0)} & {cell(X['probe'][a]['test_speaker'], q0)} & {cell(X['probe'][a]['ears']['speaker'], q0)} \\\\\n"
+    for j, (a, t, b) in enumerate(VS): n = X["net"][b]; s += ("\\addlinespace[2pt]XLS-R, fine-tuned" if j == 0 else "") + f" & {t} & {cell(n['replay']['0.05'], q0)} & {dash(n['hold'].get('test_speaker'))} & {dash(n['hold'].get('ears_speaker'))} \\\\\n"
+    w("tab_x2rooms", s + "\\bottomrule\\end{tabular}")
+    s = "\\begin{tabular}{@{}l" + "r" * 11 + "@{}}\\toprule\n & \\multicolumn{5}{c}{EARS} & \\multicolumn{2}{c}{LibriSpeech, loudsp.} & \\multicolumn{4}{c}{ReplayDF} \\\\ \\cmidrule(lr){2-6}\\cmidrule(lr){7-8}\\cmidrule(l){9-12}\n & fixed & \\multicolumn{4}{c}{misses, local threshold} & \\multicolumn{2}{c}{fixed threshold} & \\multicolumn{2}{c}{false alarms} & \\multicolumn{2}{c}{misses} \\\\ \\cmidrule(lr){2-2}\\cmidrule(lr){3-6}\\cmidrule(lr){7-8}\\cmidrule(lr){9-10}\\cmidrule(l){11-12}\nDetector & FA & clean & room & meas. & loudsp. & FA & miss & original & played & fixed & equal FA \\\\ \\midrule\n"
+    for t, L in ((None, ["aasist"]), ("with augmentation", DA), ("without augmentation", ND)):
+        if t: s += f"\\addlinespace[2pt]\\multicolumn{{12}}{{@{{}}l}}{{\\emph{{AntiDeepfake, {t}}}}}\\\\\n"
+        for d in L: e, r, z = X["ears_det"][d], X["replay_det"][d], X["test_det"][d]; s += f"{nm(d)} & " + " & ".join(q0(v) for v in [e["fa"][0]["est"]] + [e["miss_local"][i]["est"] for i in (0, 5, 6, 7)] + [z["genuine"][1], 1 - np.mean([z[c][1] for c in ("chatterbox", "f5", "qwen")]), r["fa_original"]["est"], r["fa_played"]["est"], r["miss"]["est"], r["miss_matched"]["est"]]) + " \\\\\n"
+    w("tab_x2det", s + "\\bottomrule\\end{tabular}")
