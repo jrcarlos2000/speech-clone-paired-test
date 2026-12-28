@@ -20,7 +20,7 @@ Then run the analysis commands in `README.md` ("Rebuild from the scores"). The r
 
 Do not limit the number of threads (`OPENBLAS_NUM_THREADS`) for `x2/analysis.py`. The solver of the trained probe stops at a slightly different point with another thread count or another processor. With 2 threads instead of 8, 81 of the 4,177 values in `results/x2.json` moved, by at most 0.003, all of them probe results. In the paper that changes one bound in one table (25 becomes 24) and no conclusion.
 
-SHA-256 of the feature archives: `659b72eac59dec2230e213fe854aa592739da955f64a5f466f6a3c9a27c5ea92` (v1), `b12995e62c2c3a594b968584e0d4382d5de5b6e75c43fe463dc5252df8f38944` (v2).
+SHA-256 of the feature archives: `e4b30a935e438fda0567d3ef9fdf55ce8e4bc171666c31c8ec26b5579759dc65` (v1), `0560c31a3e9b912dd2601ef8ab72ca33c588a15e2fea4ca588d91511cbb8ea19` (v2).
 
 ## 2. Genuine audio and weights
 Rendering also needs ffmpeg on the path: 4.4.2 rendered the first experiment, 6.1.1 the second. Another version changes MP3 and Opus clips slightly.
