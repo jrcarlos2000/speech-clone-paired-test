@@ -79,13 +79,13 @@ Averaged over the six augmented models, hearing the whole clip lowers the misses
 
 \section{Implementation notes}\label{app:impl}
 \begin{itemize}
-\item All chains were rendered on one machine with one build of ffmpeg (4.4.2), because encoder versions differ and a version difference between classes would be a new shortcut.
+\item In the first experiment all chains were rendered on one machine with one build of ffmpeg (4.4.2), because encoder versions differ and a version difference between classes would be a new shortcut.
 \item Chatterbox was decoded in batches for speed. Against the original one-sentence decoder, over 120 steps, the largest difference in a logit was $3\times10^{-5}$ and every greedy choice agreed.
 The first \cbxOrig{} clips were made with the original decoder.
 \item The AntiDeepfake checkpoints were run through a re-implementation of the wav2vec~2.0 inference graph, with strict one-to-one loading of every weight.
 \item Detectors take 4.04 seconds. A shorter clip is repeated to fill the window, which happens for 4 to 18\% of the test clones and no genuine test clip, but for most VCTK sentences (only \N{win.vctk.full} of \N{win.vctk.kept} fill the window in all four versions). On the \N{win.test.full} test sentences in which all four versions fill the window, the augmented models miss \N{win.test.full.clean.miss}\% of clones on clean audio and \N{win.test.full.room.miss}\% in the room,
 against \N{win.test.kept.clean.miss}\% and \N{win.test.kept.room.miss}\% on all kept sentences.
 \item AASIST was fine-tuned for 6 epochs at $10^{-4}$ and XLS-R-300M for 3 epochs at $3\times10^{-5}$ for the encoder and $10^{-3}$ for the output layer (feature extractor frozen, mean pooling, one linear layer), with AdamW, batches of 32 and class weights 3:1. There was no early stopping. AASIST learned slowly when the chains were balanced: its final training loss was \N{loss.aasist.50.min} to \N{loss.aasist.50.max}, against \N{loss.aasist.95.min} to \N{loss.aasist.95.max} on linked data, so its AUC there (\N{aasist-ft.50.same} with both classes on one chain, \N{aasist-ft.50.swapped} with the pairing reversed) is not its ceiling. Both schedules were settled from training loss alone, after one trial run each, before any test score existed for a trained model that we had looked at.
-\item Generation, scoring and training took one NVIDIA L40S for \gpuHours{} hours, about \gpuCost{} US dollars.
+\item Generation, scoring and training for both experiments took one NVIDIA L40S for \gpuHours{} hours, about \gpuCost{} US dollars.
 \end{itemize}
 

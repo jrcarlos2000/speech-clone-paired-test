@@ -1,0 +1,13 @@
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+ & & ReplayDF & \multicolumn{2}{c}{EARS} & \multicolumn{2}{c}{LibriSpeech} \\ \cmidrule(lr){3-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Detector & Training audio & really played & sim. room & measured & sim. room & measured \\ \midrule
+\multicolumn{2}{@{}l}{Public, six augmented models} & 31 {\scriptsize[25, 38]} & 71 {\scriptsize[68, 74]} & 74 {\scriptsize[71, 76]} & 72 {\scriptsize[69, 74]} & 69 {\scriptsize[65, 73]} \\
+\addlinespace[2pt]Probe & clean audio only & 93 {\scriptsize[91, 94]} & 43 {\scriptsize[34, 48]} & 45 {\scriptsize[38, 51]} & 55 {\scriptsize[46, 61]} & 56 {\scriptsize[48, 61]} \\
+ & five chains, no room & 81 {\scriptsize[78, 83]} & 38 {\scriptsize[30, 44]} & 37 {\scriptsize[31, 42]} & 56 {\scriptsize[49, 63]} & 53 {\scriptsize[46, 58]} \\
+ & the same and simulated rooms & 84 {\scriptsize[82, 86]} & 25 {\scriptsize[19, 34]} & 23 {\scriptsize[15, 31]} & 44 {\scriptsize[34, 51]} & 39 {\scriptsize[33, 45]} \\
+ & the same and measured rooms & 84 {\scriptsize[82, 86]} & 26 {\scriptsize[20, 32]} & 19 {\scriptsize[14, 25]} & -- & -- \\
+\addlinespace[2pt]Fine-tuned & clean audio only & 83 {\scriptsize[79, 86]} & 53 {\scriptsize[46, 65]} & 65 {\scriptsize[58, 71]} & 60 {\scriptsize[51, 64]} & 75 {\scriptsize[65, 80]} \\
+ & five chains, no room & 82 {\scriptsize[79, 87]} & 61 {\scriptsize[57, 69]} & 70 {\scriptsize[63, 77]} & 73 {\scriptsize[64, 80]} & 78 {\scriptsize[72, 84]} \\
+ & the same and simulated rooms & 80 {\scriptsize[74, 86]} & 53 {\scriptsize[47, 63]} & 67 {\scriptsize[60, 72]} & 75 {\scriptsize[67, 82]} & 75 {\scriptsize[65, 80]} \\
+ & the same and measured rooms & 84 {\scriptsize[80, 88]} & 60 {\scriptsize[52, 66]} & 66 {\scriptsize[59, 70]} & 72 {\scriptsize[59, 79]} & 73 {\scriptsize[64, 83]} \\
+\bottomrule\end{tabular}

@@ -1,0 +1,20 @@
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+ & \multicolumn{4}{c}{ReplayDF} & \multicolumn{4}{c}{EARS} & \multicolumn{2}{c}{LibriSpeech,} \\
+ & \multicolumn{2}{c}{false alarms} & \multicolumn{2}{c}{misses, played} & fixed & \multicolumn{3}{c}{misses, local threshold} & \multicolumn{2}{c}{loudsp. colour} \\ \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-6}\cmidrule(lr){7-9}\cmidrule(l){10-11}
+Detector & original & played & fixed & equal FA & FA & clean & sim. room & measured & FA & miss \\ \midrule
+AASIST & 0 & 14 & 78 & 90 & 0 & 75 & 34 & 25 & 12 & 86 \\
+\addlinespace[2pt]\multicolumn{11}{@{}l}{\emph{AntiDeepfake, with augmentation}}\\
+wav2vec2-small & 6 & 31 & 7 & 40 & 89 & 61 & 99 & 94 & 9 & 29 \\
+wav2vec2-large & 7 & 50 & 1 & 21 & 87 & 31 & 99 & 81 & 11 & 21 \\
+MMS-300M & 5 & 30 & 10 & 40 & 61 & 20 & 92 & 72 & 15 & 26 \\
+MMS-1B & 4 & 21 & 7 & 28 & 98 & 29 & 91 & 73 & 13 & 24 \\
+XLS-R-1B & 5 & 17 & 15 & 31 & 97 & 30 & 93 & 71 & 7 & 26 \\
+XLS-R-2B & 1 & 7 & 21 & 26 & 69 & 20 & 93 & 75 & 3 & 28 \\
+\addlinespace[2pt]\multicolumn{11}{@{}l}{\emph{AntiDeepfake, without augmentation}}\\
+wav2vec2-small & 3 & 10 & 34 & 49 & 66 & 41 & 99 & 88 & 4 & 38 \\
+wav2vec2-large & 2 & 44 & 2 & 35 & 78 & 29 & 99 & 80 & 11 & 26 \\
+MMS-300M & 3 & 18 & 24 & 49 & 48 & 22 & 92 & 74 & 6 & 36 \\
+MMS-1B & 2 & 18 & 14 & 34 & 82 & 30 & 98 & 81 & 7 & 35 \\
+XLS-R-1B & 4 & 17 & 17 & 35 & 72 & 25 & 94 & 75 & 5 & 31 \\
+XLS-R-2B & 2 & 7 & 26 & 31 & 55 & 20 & 93 & 77 & 3 & 32 \\
+\bottomrule\end{tabular}

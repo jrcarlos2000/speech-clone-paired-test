@@ -2,6 +2,7 @@
 
 Paired test of speech-clone detectors: the same speakers and sentences, genuine and cloned by three systems, through the same recording chains.
 The paper is `paper/main.pdf`. The plan is `PROTOCOL.md`; its hash and the code hashes are in `results/freeze.json`.
+A second experiment (anechoic speech, really played clips, networks trained with rooms) has its own plan, `PROTOCOL-2.md`, published as release `plan-2` before scoring, and an amendment, `PROTOCOL-2-AMENDMENT.md`. Its code and notes are in `x2/`.
 
 | Path | What |
 |---|---|
@@ -13,21 +14,25 @@ The paper is `paper/main.pdf`. The plan is `PROTOCOL.md`; its hash and the code 
 | `src/itw_eval.py` | check of the re-implemented detectors against published error rates |
 | `src/figures.py`, `src/tables.py`, `src/macros.py` | figures, tables and every number quoted in the text, from `results/*.json` |
 | `reviews/` | earlier protocol versions and the reviews of protocol, code and draft |
-| `cache/box/` | scores, features and quality checks pulled from the GPU |
+| `cache/box/`, `cache/x2/` | scores, features and quality checks pulled from the GPU, first and second experiment |
+| `x2/` | second experiment: data, rendering, training, analysis, figure |
 
 ## Rebuild from the scores (minutes, no GPU)
 The scores are in the repository. The XLS-R features (500 MB), which the linear probes need, are a release asset.
 ```
 python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
 gh release download features-v1 && tar xf xlsr300-frozen.tar -C cache/box/score
+gh release download features-v2 && tar xf xlsr300-frozen-x2.tar -C cache/x2/score
+mkdir -p cache/x2/root && cp manifest2.csv cache/x2/root/manifest.csv   # x2/analysis.py also needs the ReplayDF impulse responses in cache/x2/root/ir (x2/fetch_replay.py)
 python src/test_stats.py
 python src/analysis.py dev; python src/analysis.py test; python src/analysis.py test --no-exclusions; python src/analysis.py vctk
 python src/itw_eval.py; python src/remedy.py; python src/remedy.py --full; python src/rooms_dose.py; python src/window_check.py; python src/fulllen.py; python src/shift.py; python src/shift_vctk.py; python src/matched_fa.py
-python src/macros.py results paper; python src/tables.py results paper; python src/figures.py results/test.json paper/figs
+python x2/analysis.py; python x2/colour_analysis.py; python x2/controls_analysis.py
+python src/macros.py results paper; python src/tables.py results paper; python src/figures.py results/test.json paper/figs; python x2/figure.py results/x2.json results/x2_colour.json results/test.json paper/figs
 cd paper && tectonic main.tex
 ```
 
-## Rebuild the scores (one 48 GB GPU, about 3 hours)
+## Rebuild the scores (one 48 GB GPU, about 3 hours; second experiment: 2 more, see `x2/README.md`)
 `box/setup.sh` and `box/weights.sh` build the environments, `box/run.sh` generates, `box/phase2.sh` renders, scores and trains.
 On one GPU that ran out of memory, so the run was finished with `phase3.sh`, `trx.sh`, `late.sh`, `swap.sh` and `swap2.sh`. They change the order of the jobs, not the jobs. `full.sh` and `full_room.py` score whole clips.
 LibriSpeech comes from OpenSLR 12; `src/fetch_vctk.py` gets the VCTK sentences.

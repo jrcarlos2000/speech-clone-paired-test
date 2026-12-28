@@ -1,0 +1,10 @@
+\begin{tabular}{@{}llrll@{}}\toprule
+ & Contrast & Estimate [95\% CI] & Holm $p$ & Verdict \\ \midrule
+X1 & EARS, local threshold: misses (points), simulated room minus clean & 62.8 {\scriptsize[61.1, 64.5]} & 0.001 & supported \\
+X2$^{\dagger}$ & EARS, local threshold: misses (points), loudspeaker response minus clean & 52.0 {\scriptsize[49.9, 54.1]} & 0.001 & supported \\
+X3$^{\dagger}$ & LibriSpeech, fixed threshold: misses (points), loudspeaker response minus clean & 18.0 {\scriptsize[13.7, 23.8]} & 0.001 & supported \\
+X4 & ReplayDF, fixed threshold: false alarms (points), played minus original & 21.0 {\scriptsize[14.7, 26.5]} & 0.001 & supported \\
+X5$^{\dagger}$ & real recordings against convolution: rank correlation over setups & 0.56 {\scriptsize[0.45, 0.64]} & 0.001 & supported \\
+X6 & ReplayDF, equal false alarms: misses (points), probe without minus with rooms & $-$3.4 {\scriptsize[$-$5.6, $-$1.4]} & 0.001 & reversed \\
+X7 & ReplayDF, equal false alarms: misses (points), network without minus with rooms & 2.7 {\scriptsize[$-$0.5, 5.6]} & 0.096 & not supported \\
+\bottomrule\end{tabular}

@@ -16,13 +16,14 @@ A detector of cloned speech is trained on recordings of people and on the output
 A classifier can learn that difference and never learn the voice. Such shortcuts \citep{geirhos2020} have been documented for leading silence \citep{muller2021}, clip length, loudness and content \citep{muller2026}, and non-speech intervals \citep{rubio2026}. Robustness studies show the other side: error rates grow when test audio is
 corrupted \citep{li2025robust,ali2024,proteus2026}, reverberant \citep{luong2024} or replayed \citep{replay2025}. Neither line of work says how large the influence of the recording chain is \emph{relative to the thing the detector should detect}, because genuine and synthetic clips are different speakers saying different sentences.
 
-We measure both influences on one scale. Every genuine sentence is cloned by three current zero-shot systems, in the same voice and with the same words, and all four versions go through the same recording chains (Figure~\ref{fig:design}). This answers three questions:
+We measure both influences on one scale. Every genuine sentence is cloned by three current zero-shot systems, in the same voice and with the same words, and all four versions go through the same recording chains (Figure~\ref{fig:design}). A second experiment tests the answers on another corpus and on clips that were really played by loudspeakers. We ask four questions:
 \begin{enumerate}
 \item \textbf{How far does the chain move a score, compared with replacing the person by a clone?} A simulated room moves two of the three kinds of clone most of the way to their speaker, while genuine audiobook speech hardly moves (Section~\ref{sec:room}).
 \item \textbf{Is the evidence gone, or do detectors not use it?} Both, in part. A linear probe misses fewer clones in rooms, including measured ones, once simulated rooms are in its training data. Most of the loss remains (Section~\ref{sec:probe}).
 \item \textbf{If training data link chain and label, how many counter-examples are needed?} More than one in twenty. Fine-tuned networks still follow the chain and fall far below chance when it is reversed (Section~\ref{sec:conf}).
+\item \textbf{Does this hold for unseen speech and real equipment?} In part. Clones hide in a room there too, but a real loudspeaker makes genuine speech look synthetic (Section~\ref{sec:real}).
 \end{enumerate}
-Seven hypotheses, their direction and the analysis code were fixed before the test scores were opened. Six are supported and one went against our prediction (Appendix~\ref{app:hyp}).
+The hypotheses of both experiments, their direction and the analysis code were fixed before the scores were opened. Of the fourteen, three turned out to rest on faulty impulse responses and allow no conclusion. Of the other eleven, eight are supported, two went against our prediction and one shows no clear effect (Appendices~\ref{app:hyp} and~\ref{app:x2}).
 
 \begin{figure}[t]\centering
 \begin{tikzpicture}[x=1.42cm,y=.5cm,font=\small,>={Stealth[length=4pt]}]
@@ -40,7 +41,7 @@ Seven hypotheses, their direction and the analysis code were fixed before the te
 \paragraph{Shortcuts.} \citet{muller2026} audited 20 corpora and found that duration, silence, loudness or content often separate the classes far better than chance. Closest to our third question, \citet{shim2023} planted cues such as MP3 or noise in one class and swapped them at test time; some detectors fell below chance. \citet{watermark2026} did the same with watermarks.
 Both studied a cue on every clip of a class or on none. Real collections sit in between, so we vary the share.
 
-\paragraph{Rooms, replay and codecs.} \citet{luong2024} added reverberation to synthetic clips only and doubled the error rate of a leading system; training with simulated rooms helped. \citet{replay2025} played and re-recorded clips over 109 pairs of loudspeaker and microphone. The best of six detectors went from 4.7\% to 18.2\% equal error rate (EER), and to 11.1\% after training with room responses. For the detector they analysed, only the synthetic clips suffered.
+\paragraph{Rooms, replay and codecs.} \citet{luong2024} added reverberation to synthetic clips only and doubled the error rate of a leading system; training with simulated rooms helped. \citet{replay2025} played and re-recorded clips over 109 pairs of loudspeaker and microphone. The best of six detectors went from 4.7\% to 18.2\% equal error rate (EER), and to 11.1\% after training with room responses. For the detector they analysed only the synthetic clips suffered, although models trained on older corpora called all replayed audio synthetic.
 \citet{li2025robust} found neural codecs especially harmful. We add the scale: the same sentences, the same speakers, and the effect of the voice itself as the unit.
 
 \paragraph{Detectors.} Models that do well on ASVspoof 2019 \citep{asvspoof2019} often fail on audio from elsewhere \citep{muller2022,li2024survey}. Large self-supervised encoders \citep{wav2vec2,xlsr,mms} and waveform augmentation such as RawBoost \citep{rawboost,tak2022} are the usual remedies. The AntiDeepfake release \citep{antideepfake} trains six such encoders on about 74{,}000 hours of speech, each with and without augmentation.
@@ -60,9 +61,13 @@ For \emph{linked training} on a pair of chains $A$ and $B$, a share $\rho$ of th
 
 \paragraph{Protocol.}\label{sec:protocol} The analysis code was developed on the development split. We then recorded SHA-256 hashes of protocol and code, and only after that opened the test scores. The same batch job had already written those scores on the GPU machine, and no outside party time-stamped the hashes, so the order rests on our own record. Intervals come from 10{,}000 bootstrap draws over speakers, including the development speakers that set the threshold. The seven hypotheses are Holm-corrected \citep{holm1979}.
 Exploratory results carry no tests; these are the exploratory chains, VCTK, the models' own zero thresholds, and everything added after the test scores were opened (Appendix~\ref{app:data}).
+
+\input{method2}
 \input{results}
+\input{res_x2}
 \input{discussion}
 
 \bibliographystyle{unsrtnat}\bibliography{refs}
 \appendix\input{appendix}
+\input{app_x2}
 \end{document}
