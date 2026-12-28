@@ -29,7 +29,7 @@ The hypotheses of both experiments, their direction and the analysis code were f
 \begin{figure}[t]\centering
 \begin{tikzpicture}[x=1.42cm,y=.5cm,font=\small,>={Stealth[length=4pt]}]
 \definecolor{gb}{HTML}{257de0}\definecolor{co}{HTML}{f47230}
-\foreach \c [count=\i] in {clean,pipeline,mp3,opus,phone,room} \node[font=\small] at (\i,0.1) {\c};
+\foreach \c [count=\i] in {clean,pipeline,mp3,opus,phone,room} \node[font=\small,anchor=base] at (\i,-.12) {\c};
 \foreach \r/\n/\k in {1/genuine recording/gb,2/Chatterbox clone/co,3/F5-TTS clone/co,4/Qwen3-TTS clone/co}{
  \node[anchor=east] at (.45,-\r) {\n};
  \foreach \i in {1,...,6} \fill[\k!28,rounded corners=1.5pt] (\i-.44,-\r-.38) rectangle (\i+.44,-\r+.38);}

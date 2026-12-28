@@ -40,9 +40,9 @@ Table~\ref{tab:quality} describes the test clones after levelling. Speaker simil
 and of the speaker's reference; the next column compares the clip with a fixed sample of other speakers' references.
 \begin{table}[H]\centering\small\input{tab_quality}\caption{Quality of the test material (sentences kept in the analysis).}\label{tab:quality}\end{table}
 
-\begin{figure}[H]\centering\includegraphics[width=.6\linewidth]{figs/era.pdf}
+\begin{figure}[!htb]\centering\includegraphics[width=.6\linewidth]{figs/era.pdf}
 \caption{Share of clean clips above each model's own zero threshold (\%). In-the-Wild \citep{muller2022} was published in 2022, our clones were made in December 2026.}\label{fig:era}\end{figure}
-The Qwen3-TTS clones pass most easily (Figure~\ref{fig:era}). Their word error rate is \N{wer.qwen}\%, against \N{wer.genuine}\% for the genuine recordings, and their speaker similarity to the reference is \N{sim.qwen}, against \N{sim.genuine}.
+The Qwen3-TTS clones pass most easily (Figure~\ref{fig:era}). Their word error rate is \N{wer.qwen}\%, against \N{wer.genuine}\% for the genuine recordings, and they are as close to the speaker's reference as the genuine recordings are (similarity \N{sim.qwen} and \N{sim.genuine}).
 
 \section{VCTK: a new corpus moves the scores of people more than any everyday chain}\label{app:vctk}
 VCTK was planned as a control for LibriSpeech's MP3 origin, and it exposed something larger. The threshold that flags 5\% of clean LibriSpeech development speech flags \N{vctk:da.fa.clean.min} to \N{vctk:da.fa.clean.max}\% of clean, genuine VCTK speech in the augmented models. The scores do not call these people fake: at the zero threshold the same

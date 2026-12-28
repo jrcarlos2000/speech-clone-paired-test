@@ -84,7 +84,7 @@ h, l = ax[0].get_legend_handles_labels(); f.legend(h[::-1], l[::-1], loc="upper 
 dp = pathlib.Path(sys.argv[1]).parent / "dose.json"
 if dp.exists():
     Z = json.load(open(dp)); LAB = {("test", "genuine", "clean"): "person", ("test", "genuine", "room"): "person, in a room", ("test", "genuine", "vocos"): "person, via vocoder", ("vctk", "genuine", "clean"): "person, studio (VCTK)", ("vctk", "genuine", "room"): "same, in a room",
-        ("test", "chatterbox", "clean"): "Chatterbox clone", ("test", "chatterbox", "room"): "same, in a room", ("test", "f5", "clean"): "F5-TTS clone", ("test", "f5", "room"): "same, in a room ", ("test", "qwen", "clean"): "Qwen3-TTS clone", ("test", "qwen", "room"): "same, in a room  "}
+        ("test", "chatterbox", "clean"): "Chatterbox clone", ("test", "chatterbox", "room"): "same, in a room", ("test", "f5", "clean"): "F5-TTS clone", ("test", "f5", "room"): "same, in a room", ("test", "qwen", "clean"): "Qwen3-TTS clone", ("test", "qwen", "room"): "same, in a room"}
     f, ax = plt.subplots(1, 3, figsize=(6.9, 2.75), gridspec_kw=dict(width_ratios=[1, 1, 1.3], wspace=.1)); YY = [0, 1, 2, 3.35, 4.35, 5.7, 6.7, 8.05, 9.05, 10.4, 11.4]
     for a, (d, q) in zip(ax, Z["strips"].items()):
         a.axvline(0, color=INK, lw=.8); a.axvline(q["threshold"], color=INK, lw=.8, ls=(0, (3, 2)))
@@ -93,6 +93,6 @@ if dp.exists():
         a.set_yticks(YY, [LAB[tuple(r[:3])] for r in q["rows"]] if a is ax[0] else [""] * len(YY)); a.tick_params(axis="y", length=0, labelcolor=INK, labelsize=7.8)
     a = ax[2]; po = a.get_position(); a.set_position([po.x0 + .075, po.y0, po.width - .075, po.height])
     for c, col, mk, lab, dy in (("f5", ORANGE, "s", "F5-TTS", 3), ("chatterbox", ORANGE, "o", "Chatterbox", -5), ("qwen", ORANGE, "^", "Qwen3-TTS", 1), ("genuine", BLUE, "o", "people", -4)):
-        v = np.array(Z["caught"][c]) * 100; a.plot(range(4), v[:, 0], "-", color=col, lw=1.3, marker=mk, ms=4.8, mec="white", mew=.6); a.vlines(range(4), v[:, 1], v[:, 2], color=col, lw=1.1, alpha=.6); a.annotate(lab, (3, v[3, 0]), xytext=(6, dy), textcoords="offset points", ha="left", va="center", fontsize=7.6, color=INK, annotation_clip=False)
+        v = np.array(Z["caught"][c]) * 100; a.plot(range(4), v[:, 0], "-", color=col, lw=1.3, marker=mk, ms=4.8, mec="white", mew=.6); a.vlines(range(4), v[:, 1], v[:, 2], color=col, lw=1.1, alpha=.6); a.annotate(lab, (3, v[3, 0]), xytext=(6, dy), textcoords="offset points", ha="left", va="center", fontsize=7.6, color=INK, annotation_clip=False, bbox=None if c == "genuine" else dict(fc="white", ec="none", pad=.6))
     a.set_xticks(range(4), ["<5", "5-10", "10-15", ">15"]); a.set_ylim(0, 104); a.set_xlim(-.25, 4.75); a.set_title("measured rooms, six models", fontsize=8.6, color=INK, pad=4); a.set_xlabel("direct / reverberant sound (dB)", x=.4); a.set_ylabel("flagged (%)", labelpad=1); a.grid(axis="y", color=GRID, lw=.5); a.set_axisbelow(True)
     save(f, "rooms")
