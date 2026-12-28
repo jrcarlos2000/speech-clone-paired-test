@@ -16,7 +16,9 @@ gh release download features-v1 && tar xf xlsr300-frozen.tar -C cache/box/score 
 gh release download features-v2 && tar xf xlsr300-frozen-x2.tar -C cache/x2/score && rm xlsr300-frozen-x2.tar
 python x2/fetch_ir.py && cp manifest2.csv cache/x2/root/manifest.csv
 ```
-Then run the analysis commands in `README.md` ("Rebuild from the scores"). The random seeds are fixed, so every value comes out the same (three files may list their entries in another order).
+Then run the analysis commands in `README.md` ("Rebuild from the scores"). The random seeds are fixed, so on 8 cores every value comes out the same (three files may list their entries in another order).
+
+Do not limit the number of threads (`OPENBLAS_NUM_THREADS`) for `x2/analysis.py`. The solver of the trained probe stops at a slightly different point with another thread count or another processor. With 2 threads instead of 8, 81 of the 4,177 values in `results/x2.json` moved, by at most 0.003, all of them probe results. In the paper that changes one bound in one table (25 becomes 24) and no conclusion.
 
 SHA-256 of the feature archives: `659b72eac59dec2230e213fe854aa592739da955f64a5f466f6a3c9a27c5ea92` (v1), `b12995e62c2c3a594b968584e0d4382d5de5b6e75c43fe463dc5252df8f38944` (v2).
 
