@@ -1,9 +1,0 @@
-\noindent Our contributions are:
-\begin{itemize}
-\item \textbf{A paired test} that puts the effect of the recording chain and the effect of the cloned voice on one scale, with the same speaker, sentence and random settings in every cell (Section~\ref{sec:protocol}).
-\item \textbf{The size of a known weakness.} Earlier work showed that replay and reverberation hide synthetic speech \citep{luong2024,replay2025}. We measure the shift in units of the voice effect, chain by chain, for 13 detectors and with the same sentences on both sides. A simulated room takes away most of the distance between a clone and its speaker (Section~\ref{sec:room}).
-\item \textbf{Evidence of what the detectors respond to:} genuine speech is flagged after a neural codec or vocoder, clones pass after a room, and genuine studio speech breaks a threshold tuned on home recordings (Figure~\ref{fig:rooms}).
-\item \textbf{Evidence that part of this is a training gap.} At equal false alarms, a linear probe misses fewer clones in simulated and measured rooms once simulated rooms are in its training data, also for cloning systems it never heard. Most of the loss remains (Section~\ref{sec:probe}).
-\item \textbf{A dose-response for linked chains.} We vary the share of training clips whose chain gives away the label, which earlier work left at all or nothing. With one counter-example in twenty, fine-tuned networks still follow the chain and fall far below chance when it is reversed (Section~\ref{sec:conf}).
-\end{itemize}
-All seven hypotheses, their direction and the analysis code were fixed before the test scores were opened. One of the seven went against our prediction, and we report it as such.

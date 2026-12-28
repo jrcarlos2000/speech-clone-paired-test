@@ -1,18 +1,16 @@
-"""Missed clones and false alarms: familiar speech, unseen speech, real recordings. usage: figure.py <test.json> <x2.json> <outdir>"""
+"""Real loudspeakers. usage: figure.py <x2.json> <x2_colour.json> <test.json> <outdir>
+Left: genuine ReplayDF clips flagged as synthetic before and after they were really played, per detector. Right: the LibriSpeech test sentences after the echo of a real room, the colour of a real loudspeaker, or both."""
 import sys, json, pathlib, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
-A, B, O = json.load(open(sys.argv[1])), json.load(open(sys.argv[2])), pathlib.Path(sys.argv[3]); INK, MUTED, GRID, BLUE, ORANGE = "#191919", "#666666", "#e4e4e4", "#257de0", "#f47230"
+A, B, G, O = json.load(open(sys.argv[1])), json.load(open(sys.argv[2])), json.load(open(sys.argv[3])), pathlib.Path(sys.argv[4]); INK, MUTED, GRID, BLUE, ORANGE = "#191919", "#666666", "#e4e4e4", "#257de0", "#f47230"
 plt.rcParams.update({"font.family": "serif", "font.serif": ["STIXGeneral"], "mathtext.fontset": "stix", "font.size": 8.5, "axes.edgecolor": MUTED, "axes.linewidth": .6, "axes.labelcolor": INK, "text.color": INK, "xtick.color": MUTED, "ytick.color": MUTED, "xtick.major.width": .5, "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False, "axes.spines.left": False})
-G = A["group"]["da"]["flagged"]; inv = lambda e: dict(est=1 - e["est"], ci=[1 - e["ci"][1], 1 - e["ci"][0]]); E, T, R = B["ears"], B["test"], B["replay"]
-P = [("LibriSpeech\n(speakers probably familiar)", [("clean audio", G["clean"]["genuine"], inv(G["clean"]["clones"])), ("simulated room", G["room"]["genuine"], inv(G["room"]["clones"])), ("measured rooms", G["measured"]["genuine"], inv(G["measured"]["clones"])), ("loudspeaker response", T["genuine"]["speaker"], inv(T["clones"]["speaker"]))]),
-     ("EARS\n(not in the training list)", [(l, E[k]["fa_local"], E[k]["miss_local"]) for l, k in (("clean audio", "clean"), ("simulated room", "room"), ("measured rooms", "measured"), ("loudspeaker response", "speaker"))]),
-     ("ReplayDF\n(really played and recorded)", [("before playing", R["fa_original"], None), ("after playing", R["fa_played"], R["miss"])])]
-f, ax = plt.subplots(1, 3, figsize=(6.7, 1.75), gridspec_kw=dict(wspace=.12))
-q = ax[2].get_position(); ax[2].set_position([q.x0 + .1, q.y0, q.width, q.height])
-for a, (t, rows) in zip(ax, P):
-    for i, (lab, fa, ms) in enumerate(rows):
-        y = 3 - i; a.axhline(y, color=GRID, lw=.6, zorder=0)
-        for e, c, m, o in ((fa, BLUE, "o", .13), (ms, ORANGE, "s", -.13)):
-            if e: a.plot([100 * v for v in e["ci"]], [y + o] * 2, color=c, lw=1.6, solid_capstyle="butt", zorder=2); a.plot(100 * e["est"], y + o, m, color=c, ms=5.2, mec="white", mew=.8, zorder=3, label={BLUE: "people flagged as synthetic", ORANGE: "clones accepted as genuine"}[c] if a is ax[0] and i == 0 else None)
-    a.set_yticks([3 - i for i in range(len(rows))], [r[0] if a is not ax[1] else "" for r in rows]); a.tick_params(axis="y", length=0, labelcolor=INK); a.set_xlim(0, 100); a.set_ylim(-.5, 3.5); a.set_xticks([0, 50, 100]); a.set_title(t, fontsize=8.5, color=INK, pad=4)
-f.supxlabel("share of clips (%), six augmented detectors", fontsize=8.5, y=-.1, color=INK); f.legend(*ax[0].get_legend_handles_labels(), loc="upper center", bbox_to_anchor=(.5, 1.27), ncol=2, frameon=False, handletextpad=.3)
+NM = dict(w2vS="wav2vec2-small", w2vL="wav2vec2-large", mms300="MMS-300M", mms1b="MMS-1B", xlsr1b="XLS-R-1B", xlsr2b="XLS-R-2B"); f, (a, b) = plt.subplots(1, 2, figsize=(6.7, 2.0), gridspec_kw=dict(wspace=.62))
+def mark(ax, e, y, c, m, face=None, **k): ax.plot([100 * v for v in e["ci"]], [y, y], color=c, lw=1.5, solid_capstyle="butt", zorder=2); ax.plot(100 * e["est"], y, m, mfc=face or c, mec=c if face else "white", mew=1.1 if face else .8, ms=5.4, zorder=3, ls="none", **k)
+for i, (k, t) in enumerate(NM.items()):
+    d = A["replay_det"][k + "-da"]; y = 5 - i; a.axhline(y, color=GRID, lw=.6, zorder=0); u, v = 100 * d["fa_original"]["est"], 100 * d["fa_played"]["est"]; mark(a, d["fa_original"], y, BLUE, "o", "white", label="original file" if i == 0 else None); mark(a, d["fa_played"], y, BLUE, "o", label="played and recorded" if i == 0 else None)
+a.set_yticks([5 - i for i in range(6)], list(NM.values())); a.set_ylim(-.6, 5.6); a.set_title("People flagged as synthetic, real recordings", fontsize=8.5, color=INK, pad=17)
+D = B["groups"]["da"]; g = G["group"]["da"]["flagged"]["room"]; inv = lambda e: dict(est=1 - e["est"], ci=[1 - e["ci"][1], 1 - e["ci"][0]])
+for i, (t, fa, ms) in enumerate((("clean audio", D["clean"]["fa"], D["clean"]["miss"]), ("simulated room", g["genuine"], inv(g["clones"])), ("real room", D["room"]["fa"], D["room"]["miss"]), ("loudspeaker colour", D["colour"]["fa"], D["colour"]["miss"]), ("real room and colour", D["both"]["fa"], D["both"]["miss"]))):
+    y = 4 - i; b.axhline(y, color=GRID, lw=.6, zorder=0); mark(b, fa, y + .13, BLUE, "o", label="people flagged as synthetic" if i == 0 else None); mark(b, ms, y - .13, ORANGE, "s", label="clones accepted as genuine" if i == 0 else None); b.text(-3, y, t, ha="right", va="center", color=INK, transform=b.transData)
+b.set_yticks([]); b.set_ylim(-.6, 4.6); b.set_title("Our own sentences, by part of the chain", fontsize=8.5, color=INK, pad=17)
+for x in (a, b): x.tick_params(axis="y", length=0, labelcolor=INK); x.set_xlim(0, 100); x.set_xticks([0, 25, 50, 75, 100]); x.set_xlabel("share of clips (%)", labelpad=2); x.legend(loc="lower center", bbox_to_anchor=(.5, .97), ncol=2, frameon=False, handletextpad=.1, columnspacing=1.0, fontsize=7.8, borderpad=0)
 f.savefig(O / "x2.pdf", bbox_inches="tight", pad_inches=.02); f.savefig(O / "x2.png", dpi=170, bbox_inches="tight", pad_inches=.02)

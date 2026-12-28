@@ -1,0 +1,5 @@
+#!/bin/bash
+# mms300-da failed the reproduction check of the plan (correlation 0.9936, required 0.995): scored in batches of 8 and 32 to save memory, while the first experiment used 64, and 16-bit rounding depends on the batch. All its windows are scored again in batches of 64.
+cd ~/svd; S=/opt/dlami/nvme/svd; export HF_HOME=$S/hf TMPDIR=$S/tmp SVD=$HOME/svd SVD_MODELS=$HOME/svd/models HF_HUB_DISABLE_PROGRESS_BARS=1 TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True CUDA_MPS_PIPE_DIRECTORY=$S/tmp/mps CUDA_MPS_LOG_DIRECTORY=$S/tmp/mpslog
+D=mms300-da; for w in win win3 win1 win4; do for k in 1 2 3 4 5 6 7 8; do until [ $(nvidia-smi --query-gpu=memory.free --format=csv,noheader,nounits) -gt 7000 ]; do sleep 2; done; OUT=score64 WIN=$w BATCH=64 envs/main/bin/python score.py $D >> log/re64_$w 2>&1 && break; sleep 4; [ $k = 8 ] && echo "GAVE UP $D $w 64" >> log/sched_fail; done; done
+if [ $(ls score64/$D | wc -l) = $(ls score/$D | wc -l) ]; then mkdir -p score_b8 && mv score/$D score_b8/$D && mv score64/$D score/$D && touch done/re64; else echo "re64 incomplete" >> log/sched_fail; fi

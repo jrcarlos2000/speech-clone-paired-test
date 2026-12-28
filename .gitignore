@@ -22,3 +22,17 @@ cache/box/score/xlsr300-frozen/
 !cache/box/score_itw_full/
 !cache/box/train/
 !cache/box/feat/
+!cache/x2/
+cache/x2/*
+!cache/x2/qc.jsonl
+!cache/x2/score/
+cache/x2/score/xlsr300-frozen/
+!cache/x2/score_b8/
+!cache/x2/score_rooms/
+!cache/x2/replay/
+cache/x2/replay/*
+!cache/x2/replay/rows.json
+!cache/x2/replay/orig_names.json
+!cache/x2/train/
+cache/x2/train/*
+!cache/x2/train/colour_filters.npz
