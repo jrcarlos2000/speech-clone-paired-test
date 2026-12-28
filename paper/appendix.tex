@@ -1,3 +1,72 @@
+\section{The seven hypotheses}\label{app:hyp}
+$p$-values are two-sided and Holm-corrected over the seven.
+\begin{itemize}
+\item \textbf{H1a--d}: for each trained detector, AUC under the reversed link is lower after training with $\rho=0.95$ than with $\rho=0.5$.
+\item \textbf{H2}: with the threshold fixed on clean audio, the six augmented models raise more false alarms on the other five chains than on clean audio.
+\item \textbf{H3}: augmentation lowers $C/V$, averaged over the six matched pairs.
+\item \textbf{H4} (added from development data): with the same threshold, the six augmented models miss more clones on mp3, phone and room than on clean audio.
+\end{itemize}
+\begin{table}[H]\centering\small\input{tab_hyp}\caption{The seven primary hypotheses on the test split.}\label{tab:hyp}\end{table}
+Most of the rise in H2 comes from Opus, where \N{da.opus.genuine}\% of genuine clips are flagged, and nearly all of the rise in H4 from the room. H3 goes the other way and is tiny: \N{H3.neg} (\N{H3.negci}). Augmentation raised both parts of the ratio slightly, $V$ from \N{nda.V.mean} to \N{da.V.mean} and $C$ from \N{nda.C.mean} to \N{da.C.mean} on average. RawBoost applies short random filters and noise and does not simulate rooms. It does help on the clone side: the augmented models miss \N{da.room.clones.miss}\% of clones in the room and the others \N{nda.room.clones.miss}\%. H3 concerns this one recipe, not augmentation in general.
+
+\paragraph{Do the findings depend on MP3-born speech or on the exclusions?}\label{app:repl}Keeping every sentence instead of dropping failed clones changes no conclusion (Table~\ref{tab:repl}). On VCTK, the H1 contrasts and H4 hold as well (H4: \N{vctk:H4} points, \N{vctk:H4.ci}). H3 is reversed there too, and by more (\N{vctk:H3.neg}). H2 changes sign there because clean studio speech is already flagged at the transferred threshold, so other chains can only lower the rate.
+
+\begin{table}[H]\centering\small\input{tab_repl}\caption{The seven primary contrasts on the test split, on the test split with every sentence kept, and on VCTK (\N{kept.vctk} sentences kept,
+\N{spk.vctk} speakers, exploratory). For H1 the entry is the AUC under the reversed rule after 50\% training minus the same after 95\% training.}\label{tab:repl}\end{table}
+
+\section{Data, chains and protocol in detail}\label{app:data}
+\paragraph{Speech.} Development speakers come from \texttt{dev-clean} and \texttt{dev-other}, test speakers from \texttt{test-clean} and \texttt{test-other}. The reference comes from the same chapter as the sentences for all development speakers and for 436 of 438 test sentences. LibriSpeech was distributed as MP3 before it was a corpus, which is why VCTK was added.
+\paragraph{Exclusions.} A sentence was dropped, in all four versions, if the word error rate of any clone (Whisper medium.en \citep{whisper}) was more than 0.30 above that of the genuine recording, or its length was below half or above twice the original. Most exclusions are due to F5-TTS (\N{drop.f5} of \N{drop.test} on the test split). The kept test sentences come from \N{spk.test} speakers.
+\paragraph{Chains.} The pipeline changes the tempo by 0.92 to 1.07, normalises loudness, passes through 44.1~kHz and adds padding, which the second levelling removes. Opus runs in voice mode and EnCodec at 6~kbps. The phone line samples at 8~kHz. The three chains that take the room apart were added after the development scores showed how much the room mattered.
+\paragraph{Chain effect.} $C$ is the usual variance-component estimate: chain mean square minus residual mean square, over the number of sentences.
+\paragraph{Linked training.} The two linear detectors use all 30 ordered pairs of everyday chains. The two fine-tuned networks use three pairs (mp3/opus, clean/room, clean/phone) and three seeds.
+\paragraph{Protocol.} The first protocol was written before any clone of this study was scored, and revised after an adversarial review. Added after the test scores were opened: the analysis by room strength, the linear probe, the comparison at equal false alarms, the check on whole clips, the score shifts and the exploratory chains on VCTK.
+
+\section{Public detectors, one by one}\label{app:det}
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4.2pt}\input{tab_detectors}
+\caption{Public detectors on the test split. False alarms and misses use one threshold per detector, set to 5\% false alarms on clean genuine development speech. The EER is the mean over chains, with a threshold re-tuned for each. ``Worst mix'' is the lowest AUC over the 36 pairings of a chain for
+genuine clips with a chain for clones: what a detector meets when people and clones arrive by different routes.}\label{tab:detectors}\end{table}
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{figs/errors.pdf}
+\caption{Errors on each everyday chain at the threshold set on clean development speech. Left: genuine recordings flagged as synthetic. Right: clones accepted as genuine, averaged over the three systems.}\label{fig:errors}\end{figure}
+With the best threshold for the room chain, the EER of the augmented models is still \N{da.eer.room.min} to \N{da.eer.room.max}\%, against \N{da.eer.clean.min} to \N{da.eer.clean.max}\% on clean audio. At their own zero threshold they flag \N{da.zero.chatterbox.clean.min} to \N{da.zero.chatterbox.clean.max}\% of Chatterbox clones on clean audio and \N{da.zero.chatterbox.room.min} to \N{da.zero.chatterbox.room.max}\% in the room, and \N{da.zero.f5.clean.min} to \N{da.zero.f5.clean.max}\%
+of F5-TTS clones on clean audio and \N{da.zero.f5.room.min} to \N{da.zero.f5.room.max}\% in the room. Against Qwen3-TTS clones alone, which score close to people, a typical change of chain moves a genuine score by \N{da.cvr.qwen.min} to \N{da.cvr.qwen.max} of the voice effect.
+
+\section{Exploratory chains}\label{app:neural}
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4.5pt}\input{tab_neural}\caption{False alarms and misses at the fixed threshold when both classes pass a neural codec, a vocoder round trip, a watermark, or one part of the room chain. ``Measured'' is reverberation recorded in real places.}\label{tab:neural}\end{table}
+The watermark has little effect on either error.
+
+\section{Clone quality}\label{app:quality}
+Table~\ref{tab:quality} describes the test clones after levelling. Speaker similarity is the cosine between WavLM speaker embeddings \citep{wavlm} of a clip
+and of the speaker's reference; the next column compares the clip with a fixed sample of other speakers' references.
+\begin{table}[H]\centering\small\input{tab_quality}\caption{Quality of the test material (sentences kept in the analysis).}\label{tab:quality}\end{table}
+
+\begin{figure}[H]\centering\includegraphics[width=.6\linewidth]{figs/era.pdf}
+\caption{Share of clean clips above each model's own zero threshold (\%). In-the-Wild \citep{muller2022} was published in 2022, our clones were made in December 2026.}\label{fig:era}\end{figure}
+The Qwen3-TTS clones pass most easily (Figure~\ref{fig:era}). Their word error rate is \N{wer.qwen}\%, against \N{wer.genuine}\% for the genuine recordings, and their speaker similarity to the reference is \N{sim.qwen}, against \N{sim.genuine}.
+
+\section{VCTK: a new corpus moves the scores of people more than any everyday chain}\label{app:vctk}
+VCTK was planned as a control for LibriSpeech's MP3 origin, and it exposed something larger. The threshold that flags 5\% of clean LibriSpeech development speech flags \N{vctk:da.fa.clean.min} to \N{vctk:da.fa.clean.max}\% of clean, genuine VCTK speech in the augmented models. The scores do not call these people fake: at the zero threshold the same
+models flag \N{vctk:da.zero.genuine.clean.min} to \N{vctk:da.zero.genuine.clean.max}\%. But VCTK speech sits far closer to the boundary, \N{shift.corpus} voice effects from LibriSpeech (Figure~\ref{fig:rooms}), so a threshold tuned on LibriSpeech is useless there, and $C/V$ on VCTK rises to \N{vctk:da.cvr.min} to \N{vctk:da.cvr.max}. Clip length does not explain the shift. The \N{win.vctk.glong.n} genuine clips that fill the 4.04-second window are flagged \N{win.vctk.glong.min} to \N{win.vctk.glong.max}\% of the time, the \N{win.vctk.gshort.n} shorter ones \N{win.vctk.gshort.min} to \N{win.vctk.gshort.max}\%.
+
+One explanation is familiarity, since these models were trained on speech derived from LibriSpeech. It cannot be the whole story. Genuine clips from In-the-Wild, a corpus kept out of their training, raise \N{itwfa.min} to \N{itwfa.max}\% false alarms at the same threshold: more than LibriSpeech, far less than VCTK. Another explanation is the studio. The room chain moves VCTK scores to where LibriSpeech scores already are and cuts false alarms to \N{vctk:da.fa.room.min} to \N{vctk:da.fa.room.max}\%,
+and MP3 coding cuts them to \N{vctk:da.fa.mp3.min} to \N{vctk:da.fa.mp3.max}\%. Clean, dry, uncoded speech may resemble what synthesis systems produce. We did not plan this comparison and cannot separate the two explanations.
+
+In units of the voice effect on VCTK, MP3 moves genuine speech by \N{vshift.genuine.mp3}, the phone line by \N{vshift.genuine.phone} and the room by \N{vshift.genuine.room}. LibriSpeech scores may lie so close to the genuine end of the scale that a chain cannot lower them, while VCTK scores start higher.
+
+\section{The probe, system by system (exploratory)}\label{app:probe}
+Training and threshold use different halves of the development speakers. At a threshold fixed on clean speech, misses in the room fall from \N{probe.clean.mean.test:room.miss}\% to \N{probe.six.mean.test:room.miss}\% when rooms are added to the training data, while false alarms there rise from \N{probe.clean.mean.test:room.fa}\% to \N{probe.six.mean.test:room.fa}\% (Table~\ref{tab:remedy}). At 20\% false alarms in the room the gain is about as large as at 5\%, from \N{mfa.clean.room.20}\% to \N{mfa.six.room.20}\%.
+\begin{table}[H]\centering\small\input{tab_remedy}
+\caption{False alarms\,/\,missed clones (\%) at a threshold set to 5\% false alarms on clean genuine development speech. Each probe is tested on a cloning system it was not trained on; values are means over the three systems (Table~\ref{tab:probe} lists them one by one). ``Measured'' rooms are in no probe's training set.}\label{tab:remedy}\end{table}Performance differs by system. For Qwen3-TTS, held out, the six-chain probe misses \N{probe.six.qwen.test:clean.miss}\% on clean LibriSpeech audio, where the public models miss \N{probe.public.qwen.test:clean.miss}\%, but \N{probe.six.qwen.vctk:clean.miss}\% on clean VCTK, and it flags \N{probe.six.qwen.test:measured.fa}\% of genuine speech in measured rooms.
+
+Could the probe read something other than cloning? Clip length and window repetition are not the reason: on sentences in which all four versions fill the window it misses \N{probefull.six.mean.test:room.miss}\% in the room. LibriSpeech's old MP3 coding is not the reason either, since on VCTK, which never had any, the AUC is \N{probe.six.mean.vctk:clean.auc}. A cleaner background in synthetic speech is a possible cue, but the noise chain covers it, and
+there the probe misses \N{probe.six.mean.test:noise.miss}\%.
+
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}\input{tab_probe}\caption{False alarms\,/\,missed clones (\%) for each cloning system. Each probe was trained on the other two systems. ``Vocos'' is genuine or cloned speech after the vocoder round trip.}\label{tab:probe}\end{table}
+
+\section{Linked training: further values}\label{app:train}
+At $\rho=95\%$ the signal-feature model scores \N{signal.95.aligned} with the link kept and \N{signal.95.swapped} with it reversed, which is chance. The model on frozen XLS-R features scores \N{xlsr-frozen.95.aligned} and \N{xlsr-frozen.95.swapped}, and falls to \N{xlsr-frozen.99.swapped} at 99\%. For the signal features one counter-example in four is not enough (\N{signal.75.swapped}); only balanced chains remove the gap. On the three chain pairs used for fine-tuning, the linear layer on frozen XLS-R features keeps \N{pairs3.xlsr-frozen}.
+An encoder that is free to adapt seems to adapt to the chain as well, although the two set-ups also differ in the layers they read and in regularisation. With both classes on one chain, frozen XLS-R drops only from \N{xlsr-frozen.50.same} to \N{xlsr-frozen.95.same}. AASIST had not finished learning on balanced chains (Appendix~\ref{app:impl}), so its drop is probably an underestimate. All values are in the repository.
+
 \section{Check of the re-implemented detectors}\label{app:check}
 We drew 500 genuine and 500 fake clips of In-the-Wild at random. Scored at full length, as in the original evaluation \citep{antideepfake}, the six augmented models reach \N{itwfull.min} to \N{itwfull.max}\% EER (Table~\ref{tab:itw}; we ran the other models with the window only). Each value is \N{itwgap.min} to \N{itwgap.max} points below the published one. That is within the sampling error of 1{,}000 clips, and since all six models heard the same clips, one easy draw lowers them together. The order of the models is the published one. We take the re-implementation to be sound.
 Our 4.04-second window costs accuracy on this corpus, because \N{itwlen.short}\% of its clips are shorter than that and are repeated to fill it. This is rare in our test set (Appendix~\ref{app:impl}), and the main result also holds on whole clips (Appendix~\ref{app:full}).
@@ -7,28 +76,6 @@ Our 4.04-second window costs accuracy on this corpus, because \N{itwlen.short}\%
 We scored every second test sentence again with nothing cut and nothing repeated (\N{full.n} sentences after exclusions), on clean audio and in the room. The threshold again gives 5\% false alarms, now on whole clean development clips.
 Averaged over the six augmented models, hearing the whole clip lowers the misses on clean audio from \N{full.window.clean.miss}\% to \N{full.whole.clean.miss}\% and in the room from \N{full.window.room.miss}\% to \N{full.whole.room.miss}\% (Table~\ref{tab:full}). Longer clips help, but the room still hides most clones. The models miss \N{full.whole.clean.miss_chatterbox}\% of whole Chatterbox clips on clean audio and \N{full.whole.room.miss_chatterbox}\% in the room.
 \begin{table}[H]\centering\small\input{tab_full}\caption{False alarms and missed clones (\%) at a fixed threshold with the 4.04-second window and with whole clips, on the same sentences.}\label{tab:full}\end{table}
-
-\section{Clone quality}\label{app:quality}
-Table~\ref{tab:quality} describes the test clones after levelling. Speaker similarity is the cosine between WavLM speaker embeddings \citep{wavlm} of a clip
-and of the speaker's reference; the next column compares the clip with a fixed sample of other speakers' references.
-\begin{table}[H]\centering\small\input{tab_quality}\caption{Quality of the test material (sentences kept in the analysis).}\label{tab:quality}\end{table}
-
-\section{Discrimination by chain and by synthesis system}\label{app:auc}
-\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4.5pt}\input{tab_auc}\caption{Test AUC when genuine and cloned clips share a chain.}\label{tab:auc}\end{table}
-
-\section{Exploratory chains}\label{app:neural}
-\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4.5pt}\input{tab_neural}\caption{False alarms and misses at the fixed threshold when both classes pass a neural codec, a vocoder round trip, a watermark, or one part of the room chain. ``Measured'' is reverberation recorded in real places.}\label{tab:neural}\end{table}
-
-\section{The probe, system by system (exploratory)}\label{app:probe}
-\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}\input{tab_probe}\caption{False alarms\,/\,missed clones (\%) for each cloning system. Each probe was trained on the other two systems. ``Vocos'' is genuine or cloned speech after the vocoder round trip.}\label{tab:probe}\end{table}
-
-\section{Confounded training, all values}\label{app:train}
-\begin{table}[H]\centering\small\input{tab_train}\caption{Test AUC [95\% CI] behind Figure~\ref{fig:confounded}.}\label{tab:train}\end{table}
-
-\section{Do the findings depend on MP3-born speech or on the exclusions?}\label{app:repl}
-\begin{table}[H]\centering\small\input{tab_repl}\caption{The seven primary contrasts on the test split, on the test split with every sentence kept, and on VCTK (\N{kept.vctk} sentences kept,
-\N{spk.vctk} speakers, exploratory). For H1 the entry is the AUC under the reversed rule after 50\% training minus the same after 95\% training.}\label{tab:repl}\end{table}
-\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4.5pt}\input{tab_vctk}\caption{Public detectors on VCTK. Same columns as Table~\ref{tab:detectors}. The threshold still comes from LibriSpeech development speech.}\label{tab:vctk}\end{table}
 
 \section{Implementation notes}\label{app:impl}
 \begin{itemize}
