@@ -10,3 +10,4 @@ Plan: `../PROTOCOL-2.md`. Order of work:
 ## What differed from the plan while running
 - The GPU machine has four processor cores, too few to render EARS beside the cloning. All four versions of every EARS sentence were therefore rendered on the other machine (`render.py` unchanged), still genuine and cloned speech together, with one build of ffmpeg (6.1.1; the first experiment used 4.4.2). This was decided before any EARS clip was scored.
 - While the cloning systems held most of the GPU memory, part of the scoring ran in batches of 8 instead of 64. Batch size only changes rounding.
+- `box.sh`'s scoring lanes and `train.sh` ran out of GPU memory beside the cloning systems and brought two of them down. They were replaced during the run by `sched.sh`, in which every job waits for free memory. Commands, models and data are the same.
