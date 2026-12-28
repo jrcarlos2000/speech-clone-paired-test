@@ -1,7 +1,7 @@
 # The voice or the recording chain? Code and results
 
 Paired test of speech-clone detectors: the same speakers and sentences, genuine and cloned by three systems, through the same recording chains.
-The paper is `paper/main.pdf`. The plan is `PROTOCOL.md`; its hash and the code hashes are in `results/freeze.json`.
+The paper is `paper/main.pdf`, [doi:10.5281/zenodo.25719846](https://doi.org/10.5281/zenodo.25719846). The plan is `PROTOCOL.md`; its hash and the code hashes are in `results/freeze.json`.
 A second experiment (anechoic speech, really played clips, networks trained with rooms) has its own plan, `PROTOCOL-2.md`, stored as the time-stamped release `plan-2` before scoring (the repository was private then), and an amendment, `PROTOCOL-2-AMENDMENT.md`. Its code and notes are in `x2/`.
 
 | Path | What |
@@ -40,6 +40,7 @@ LibriSpeech comes from OpenSLR 12; `src/fetch_vctk.py` gets the VCTK sentences.
 The scripts that copy files to and from the GPU machine call `box/g.sh`, a small ssh and rsync helper that is specific to our machine and not included.
 
 ## Sources and their licences
+Our code is under the MIT licence, the paper and our results under CC BY 4.0. `LICENSE-DATA.md` has the list by part.
 Audio is not redistributed. Sentence lists, transcripts, metadata, scores and features derived from these sources keep the conditions of the source.
 
 | Source | Used for | Licence |
@@ -47,7 +48,7 @@ Audio is not redistributed. Sentence lists, transcripts, metadata, scores and fe
 | LibriSpeech | genuine speech, first experiment | CC BY 4.0 |
 | VCTK | studio control (sentence texts in `manifest.csv`) | see the corpus page |
 | EARS | genuine speech, second experiment (transcripts in `manifest2.csv`) | CC BY-NC 4.0 |
-| ReplayDF | played clips and impulse responses (metadata in `cache/x2/replay/`) | CC BY-NC 4.0 |
+| ReplayDF | played clips and impulse responses (metadata in `cache/x2/replay/`) | CC BY-NC 4.0 or CC BY-NC-SA 4.0, see `LICENSE-DATA.md` |
 | MIT impulse response survey, In-the-Wild, M-AILABS | rooms, detector check, unplayed originals | see the project pages |
 | Chatterbox / Qwen3-TTS / F5-TTS weights | clones | MIT / Apache 2.0 / CC BY-NC 4.0 |
 | AntiDeepfake weights | detectors | CC BY-NC-SA 4.0 |

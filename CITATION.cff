@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this work, please cite the paper.
+title: "The Voice or the Recording Chain? A Paired Test of Speech-Clone Detectors"
+type: software
+authors:
+  - family-names: Ramos
+    given-names: Carlos
+repository-code: https://github.com/jrcarlos2000/speech-clone-paired-test
+license: MIT
+preferred-citation:
+  type: article
+  title: "The Voice or the Recording Chain? A Paired Test of Speech-Clone Detectors"
+  authors:
+    - family-names: Ramos
+      given-names: Carlos
+  year: 2026
+  month: 12
+  doi: 10.5281/zenodo.25719846
+  publisher:
+    name: Zenodo
